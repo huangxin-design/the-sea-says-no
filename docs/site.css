@@ -442,3 +442,6 @@ nav .book{color:var(--teal)}
 
 .brief-open{display:inline-block;color:var(--acid);font-size:clamp(15px,1.22vw,20px);line-height:1.6;font-weight:750;padding:5px 0;border-bottom:2px solid currentColor;margin-top:17px}
 .brief-open:hover{color:var(--teal)}
+
+#receipt{scroll-margin-top:calc(var(--bar) + 16px)}
+#surface[hidden]+#loading{bottom:8px;left:12px;max-width:calc(100% - 24px)}

@@ -333,7 +333,10 @@ function route(){
  const index=dest==='gun'?arms.findIndex(a=>a.code===id):0
  arm(Math.max(0,index))
  zone(dest==='port'&&zones[+id-1]?Number(id)-1:0)
- if(dest==='lab'&&list('[data-spec]').some(b=>b.dataset.spec===id))lab(id)
+ if(dest==='lab'&&list('[data-spec]').some(b=>b.dataset.spec===id)){
+   lab(id)
+   for(const pic of [$('before'),$('after')]){pic.fetchPriority='high';pic.loading='eager'}
+ }
  if(dest==='process'&&model?.group)processSheet(id)
  if(dest==='receipt')requestAnimationFrame(()=>scroll($('receipt')))
  if(dest==='watch'){reel();return}
