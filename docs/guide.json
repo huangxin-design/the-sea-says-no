@@ -1,0 +1,1660 @@
+{
+  "items": [
+    {
+      "id": "carrier",
+      "group": 0,
+      "name": [
+        "寄居蟹 · 中继装配",
+        "Hermit crab · Relay rig"
+      ],
+      "note": [
+        "一只活的寄居蟹，背着一座会开火的垃圾场。拖开外壳，看左右两把不同大小的液压钳、天线和炉筒怎样包住身体。",
+        "An entire scrapyard rides on a living crab. Pull the shell apart to see how the mismatched pincers, dishes and furnace stacks enclose its body."
+      ],
+      "link": [
+        "leviathan",
+        "carapace",
+        "crusher"
+      ],
+      "scene": "gallery/rage",
+      "start": [
+        19,
+        12
+      ],
+      "mesh": 149132,
+      "original": null,
+      "bytes": 19006492,
+      "sources": [
+        "Surge/SM_T_Leviathan.fbx",
+        "Surge/SM_T_Carapace.fbx",
+        "Fireline/SM_F_Rack_1.fbx",
+        "Fireline/SM_F_Rack_2.fbx",
+        "Fireline/SM_F_Rack_3.fbx",
+        "Fireline/SM_F_Eye_L.fbx",
+        "Surge/SM_S_Femur.fbx",
+        "Surge/SM_T_Crusher.fbx",
+        "Surge/SM_S_Cuff.fbx",
+        "Surge/SM_S_Carapace.fbx",
+        "Surge/SM_S_Dish.fbx",
+        "Surge/SM_S_Furnace.fbx",
+        "Fireline/SM_F_Eye_R.fbx"
+      ],
+      "nodes": 18,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "port-1",
+      "group": 0,
+      "name": [
+        "01  碎屏场",
+        "01  CRT breaker yard"
+      ],
+      "note": [
+        "整捆旧电视堆成矮墙。破碎机在路边，坡道在另一侧。玩家可以从上方入场，也能故意把追兵引到机器旁。",
+        "Bales of discarded TVs form cover. A ramp offers high ground, or you can lure pursuers into the shredder’s kickback."
+      ],
+      "link": [
+        "baler",
+        "shredder"
+      ],
+      "scene": "gallery/shred",
+      "start": [
+        51,
+        28
+      ],
+      "mesh": 270834,
+      "original": null,
+      "bytes": 13786456,
+      "sources": [
+        "Quay/SM_Q_Breakers.fbx",
+        "Quay/SM_Q_Baler.fbx",
+        "Quay/SM_Q_Shredder.fbx"
+      ],
+      "nodes": 11,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "port-2",
+      "group": 0,
+      "name": [
+        "02  过滤潮池",
+        "02  Filter pools"
+      ],
+      "note": [
+        "沿海侧绕到盾后，或从横桥去开净水阀。拖船在右侧水面，绿色过滤钟给玩家标出可以操作的方向。",
+        "Flank the guard from the seaward side, or take the bridge to the valve. The green filter bells mark the crossing."
+      ],
+      "link": [
+        "bell",
+        "skiff"
+      ],
+      "scene": "gallery/works",
+      "start": [
+        55,
+        28
+      ],
+      "mesh": 262272,
+      "original": null,
+      "bytes": 16773832,
+      "sources": [
+        "Quay/SM_Q_Intake.fbx",
+        "Quay/SM_Q_Baler.fbx",
+        "Quay/SM_Q_Bell.fbx",
+        "Quay/SM_Q_Skiff.fbx"
+      ],
+      "nodes": 12,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "port-3",
+      "group": 0,
+      "name": [
+        "03  吊装区",
+        "03  Crane yard"
+      ],
+      "note": [
+        "头顶的抓斗也能当武器。吊车下是落区，左侧是操作台。叉车的朝向和方捆的高度一起切断长距离视线。",
+        "A suspended claw turns the loading lane into a trap. The forklift and stacked bales break long sight lines to the console."
+      ],
+      "link": [
+        "fork",
+        "claw",
+        "baler"
+      ],
+      "scene": "gallery/gantry",
+      "start": [
+        54,
+        28
+      ],
+      "mesh": 285822,
+      "original": null,
+      "bytes": 18583332,
+      "sources": [
+        "Quay/SM_Q_Gantry.fbx",
+        "Quay/SM_Q_Fork.fbx",
+        "Quay/SM_Q_Baler.fbx",
+        "Quay/SM_Q_Skiff.fbx",
+        "Quay/SM_Q_Claw.fbx"
+      ],
+      "nodes": 12,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "port-4",
+      "group": 0,
+      "name": [
+        "04  七号闸门",
+        "04  Gate 07"
+      ],
+      "note": [
+        "从整座码头的网格里提取入口，单独保留门板、钢架、电视和地坪。为了看清结构，截短了底座。转到正面，就能对照最初那幅 07 原画。",
+        "A cutaway from the pier mesh isolates the sign, steelwork, TVs and pavement. The base is shortened for display. Turn to the front to compare it with the original Gate 07 drawing."
+      ],
+      "link": [
+        "scout",
+        "pump"
+      ],
+      "scene": "gallery/gate-study",
+      "start": [
+        26,
+        18
+      ],
+      "mesh": 83192,
+      "original": null,
+      "bytes": 18454756,
+      "sources": [
+        "Print/SM_Run_Pier.fbx"
+      ],
+      "nodes": 9,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "arm-k7",
+      "group": 0,
+      "name": [
+        "K7 断流",
+        "K7 Cutoff"
+      ],
+      "note": [
+        "回收泵偏装在机匣左侧。黄色漆面上两道黑线，让换弹时掠过视野的弹匣仍然醒目。",
+        "A pump hangs off the left side of the receiver. Twin black stripes break up the industrial yellow as the magazine comes into view."
+      ],
+      "link": [
+        "k7"
+      ],
+      "scene": "gallery/sight-0",
+      "start": [
+        -68,
+        12
+      ],
+      "mesh": 42214,
+      "original": null,
+      "bytes": 8903388,
+      "sources": [
+        "Surge/SM_S_Carbine_Frame.fbx",
+        "Surge/SM_T_K7.fbx",
+        "Surge/SM_S_Carbine_Mag.fbx",
+        "Breakers/SM_B_AimK7.fbx"
+      ],
+      "nodes": 4,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "arm-12",
+      "group": 0,
+      "name": [
+        "破堤者 12",
+        "12 Breacher"
+      ],
+      "note": [
+        "把左右分流阀和弹鼓分别移开。枪体的大空隙给近身目标留出视野，铜色鼓圈让换弹方向一眼可读。",
+        "Pull the diverter and drum away from the frame. The brass ring marks the feed direction and the open sight helps track close targets."
+      ],
+      "link": [
+        "choke"
+      ],
+      "scene": "gallery/sight-1",
+      "start": [
+        -68,
+        12
+      ],
+      "mesh": 42912,
+      "original": null,
+      "bytes": 9184628,
+      "sources": [
+        "Surge/SM_S_Scatter_Frame.fbx",
+        "Surge/SM_T_Choke.fbx",
+        "Surge/SM_S_Scatter_Mag.fbx",
+        "Breakers/SM_B_Aim12.fbx"
+      ],
+      "nodes": 4,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "arm-m42",
+      "group": 0,
+      "name": [
+        "远潮 M42",
+        "M42 Far Tide"
+      ],
+      "note": [
+        "冷蓝搪瓷与测距目镜把它和近战枪区分开。侧面短匣避开瞄准线，击发后机身沿枪轴短跳。",
+        "Cool blue enamel and a rangefinder set the marksman rifle apart. Its short magazine slides in from the side, clear of the sight line."
+      ],
+      "link": [
+        "survey"
+      ],
+      "scene": "gallery/sight-2",
+      "start": [
+        -68,
+        12
+      ],
+      "mesh": 49456,
+      "original": null,
+      "bytes": 10545844,
+      "sources": [
+        "Surge/SM_S_Marksman_Frame.fbx",
+        "Surge/SM_T_Survey.fbx",
+        "Surge/SM_S_Marksman_Mag.fbx",
+        "Breakers/SM_B_AimM42.fbx"
+      ],
+      "nodes": 4,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "arm-t9",
+      "group": 0,
+      "name": [
+        "引雷栓 T9",
+        "T9 Lightning Rod"
+      ],
+      "note": [
+        "白瓷、铜绕组和青绿电芯把电路留在外面。观察左右电极和斜向插入的电芯位置。",
+        "White ceramics, copper windings and a teal power cell expose the circuit. Look for the paired electrodes and angled feed."
+      ],
+      "link": [
+        "inductor"
+      ],
+      "scene": "gallery/sight-3",
+      "start": [
+        -68,
+        12
+      ],
+      "mesh": 52508,
+      "original": null,
+      "bytes": 11036092,
+      "sources": [
+        "Surge/SM_S_Tesla_Frame.fbx",
+        "Surge/SM_T_Inductor.fbx",
+        "Surge/SM_S_Tesla_Mag.fbx",
+        "Breakers/SM_B_AimT9.fbx"
+      ],
+      "nodes": 4,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "arm-f6",
+      "group": 0,
+      "name": [
+        "熔炉 F6",
+        "F6 Kiln"
+      ],
+      "note": [
+        "蓝灰隔热漆包着热端，散热器横置。按下扳机先听到点火声，持续喷射后松手会泄压。",
+        "Heat-stained insulation frames a transverse radiator. A valve cracks on ignition and vents as you stop firing."
+      ],
+      "link": [
+        "radiator"
+      ],
+      "scene": "gallery/sight-4",
+      "start": [
+        -68,
+        12
+      ],
+      "mesh": 50770,
+      "original": null,
+      "bytes": 10771736,
+      "sources": [
+        "Surge/SM_S_Kiln_Frame.fbx",
+        "Surge/SM_T_Radiator.fbx",
+        "Surge/SM_S_Kiln_Mag.fbx",
+        "Breakers/SM_B_AimF6.fbx"
+      ],
+      "nodes": 4,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "arm-p8",
+      "group": 0,
+      "name": [
+        "铆钉 P8",
+        "P8 Riveter"
+      ],
+      "note": [
+        "从 Tripo 枪身继续拆分底座与滑套，再配瞄具和弹匣。打空换弹时，滑套前送会多响一次。",
+        "The generated frame becomes a separate base and slide. The sight and magazine complete it. Reloading from empty adds a distinct closing click."
+      ],
+      "link": [
+        "pistol"
+      ],
+      "scene": "gallery/sight-5",
+      "start": [
+        -70,
+        10
+      ],
+      "mesh": 20598,
+      "original": null,
+      "bytes": 5395592,
+      "sources": [
+        "Foundry/SM_V_P8Base.fbx",
+        "Foundry/SM_V_P8Top.fbx",
+        "Breakers/SM_B_Pistol_Mag.fbx",
+        "Breakers/SM_B_AimP8.fbx"
+      ],
+      "nodes": 4,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "arm-r4",
+      "group": 0,
+      "name": [
+        "破港 R4",
+        "R4 Breakwater"
+      ],
+      "note": [
+        "橄榄绿筒身、朱红尾锥和黄色斜纹落在不同的受力面上。独立的装填筒从侧面就位。",
+        "Olive paint, a red cone and yellow hazard stripes mark different sections of the tube. The refill canister slots in from the side."
+      ],
+      "link": [
+        "rocket"
+      ],
+      "scene": "gallery/sight-6",
+      "start": [
+        -64,
+        15
+      ],
+      "mesh": 26732,
+      "original": null,
+      "bytes": 6500424,
+      "sources": [
+        "Breakers/SM_B_Rocket_Frame.fbx",
+        "Breakers/SM_B_Rocket_Mag.fbx",
+        "Breakers/SM_B_AimR4.fbx"
+      ],
+      "nodes": 3,
+      "rays": null,
+      "material": null,
+      "raw": null
+    },
+    {
+      "id": "guard",
+      "group": 1,
+      "name": [
+        "盾牌手",
+        "Shield guard"
+      ],
+      "note": [
+        "蓝甲和正面透镜都集中在机体前方。它负责给同伴挡枪。绕到侧后，或换闪电武器拆盾。",
+        "Its blue armour and lens face the threat. The guard shelters its squad. Get behind it or use an arc weapon to break the shield."
+      ],
+      "link": [],
+      "scene": "gallery/guard",
+      "start": [
+        28,
+        13
+      ],
+      "mesh": 14948,
+      "original": 61464,
+      "bytes": 1604216,
+      "sources": [
+        "Surge/SM_T_Guard.fbx"
+      ],
+      "nodes": 1,
+      "rays": 146840,
+      "material": "Surge/T_S_Crew",
+      "raw": "dock07-guard-e605da10"
+    },
+    {
+      "id": "spider",
+      "group": 1,
+      "name": [
+        "裂线蛛",
+        "Wire spider"
+      ],
+      "note": [
+        "低矮机芯藏在橙色外壳下。它贴地突进，近身变红后进入自爆倒计时。打电芯可以中止引爆。",
+        "A low motor hides under the orange hood. The spider charges, turns red and arms its fuse. Hit the cell to stop the detonation."
+      ],
+      "link": [],
+      "scene": "gallery/spider",
+      "start": [
+        36,
+        18
+      ],
+      "mesh": 13696,
+      "original": 63288,
+      "bytes": 1848152,
+      "sources": [
+        "Surge/SM_T_Spider.fbx"
+      ],
+      "nodes": 1,
+      "rays": 135560,
+      "material": "Surge/T_S_Crew",
+      "raw": "dock07-spider-c97408b8"
+    },
+    {
+      "id": "scout",
+      "group": 1,
+      "name": [
+        "CRT 侦察机",
+        "CRT scout"
+      ],
+      "note": [
+        "一台旧电视盯上了你。它趁你换弹压近，再横着飞出准星。模型只展示机身，旋翼在游戏里单独驱动。",
+        "A discarded monitor advances during reloads and cuts across your aim. The web study isolates its housing from the moving rotors."
+      ],
+      "link": [
+        "port-4"
+      ],
+      "scene": "gallery/sight-0",
+      "start": [
+        28,
+        11
+      ],
+      "mesh": 10600,
+      "original": 56354,
+      "bytes": 1278920,
+      "sources": [
+        "Surge/SM_T_Scout.fbx"
+      ],
+      "nodes": 1,
+      "rays": 105760,
+      "material": "Surge/T_S_Crew",
+      "raw": "dock07-scout-712139a9"
+    },
+    {
+      "id": "spire",
+      "group": 1,
+      "name": [
+        "针塔狙击手",
+        "Needle sniper"
+      ],
+      "note": [
+        "把远射威胁收成一个红色镜头和一根高杆。它射完会换位置，别在同一个掩体外等第二发。",
+        "One red lens and a tall post give away the sniper. It changes perch after firing."
+      ],
+      "link": [],
+      "scene": "photos/sniper",
+      "start": [
+        22,
+        9
+      ],
+      "mesh": 12200,
+      "original": 63704,
+      "bytes": 1420632,
+      "sources": [
+        "Surge/SM_T_Spire.fbx"
+      ],
+      "nodes": 1,
+      "rays": 121320,
+      "material": "Surge/T_S_Crew",
+      "raw": "dock07-spire-516ca2c2"
+    },
+    {
+      "id": "mill",
+      "group": 1,
+      "name": [
+        "绞线兽",
+        "Winch beast"
+      ],
+      "note": [
+        "旧电缆卷盘变成牵引工具。盯住它伸出的缆线，再从绳索方向横向脱身。",
+        "An old cable winch becomes a tether. Watch the cable extend and move sideways to get free."
+      ],
+      "link": [],
+      "scene": "gallery/study-035-2",
+      "start": [
+        31,
+        17
+      ],
+      "mesh": 15200,
+      "original": 61324,
+      "bytes": 1608068,
+      "sources": [
+        "Surge/SM_T_Mill.fbx"
+      ],
+      "nodes": 1,
+      "rays": 151120,
+      "material": "Surge/T_S_Cable",
+      "raw": "dock07-mill-1c4a3269"
+    },
+    {
+      "id": "ray",
+      "group": 1,
+      "name": [
+        "断翼鳐",
+        "Broken-wing ray"
+      ],
+      "note": [
+        "光伏板与残损金属翼压低了飞行轮廓。断翼鳐俯冲后拉高，酸液逼玩家离开原来的射位。",
+        "A broken solar wing cuts a flat silhouette. It dives, climbs and leaves corrosive pools that force you to move."
+      ],
+      "link": [],
+      "scene": "gallery/growth",
+      "start": [
+        47,
+        27
+      ],
+      "mesh": 15500,
+      "original": 74882,
+      "bytes": 1601124,
+      "sources": [
+        "Surge/SM_T_Ray.fbx"
+      ],
+      "nodes": 1,
+      "rays": 154800,
+      "material": "Surge/T_S_Cable",
+      "raw": "dock07-ray-edb8ad31"
+    },
+    {
+      "id": "medic",
+      "group": 1,
+      "name": [
+        "双罐治疗机",
+        "Twin-tank medic"
+      ],
+      "note": [
+        "绿色双罐和正面十字标明它的职责。顺着维修线找回治疗机，先切断支援。",
+        "Twin green tanks and a white cross identify the medic. Follow the repair line back to its source."
+      ],
+      "link": [],
+      "scene": "gallery/growth",
+      "start": [
+        18,
+        13
+      ],
+      "mesh": 15498,
+      "original": 53088,
+      "bytes": 1789432,
+      "sources": [
+        "Rescue/SM_T_Medic.fbx"
+      ],
+      "nodes": 1,
+      "rays": 370896,
+      "material": "Rescue/T_S_Medic",
+      "raw": "dock07-medic-18fa878e"
+    },
+    {
+      "id": "brood",
+      "group": 1,
+      "name": [
+        "机械幼蟹",
+        "Crab drone"
+      ],
+      "note": [
+        "抢修蟹与放电蟹复用这副小甲壳。抢修蟹会靠近中继。打中背部电池，能把它的修复动作变成反噬。",
+        "Repair and shock drones share this shell. Shoot the battery of a repair drone to turn its service run against the relay."
+      ],
+      "link": [],
+      "scene": "gallery/crablings",
+      "start": [
+        20,
+        16
+      ],
+      "mesh": 12148,
+      "original": 55262,
+      "bytes": 1608788,
+      "sources": [
+        "Surge/SM_T_Brood.fbx"
+      ],
+      "nodes": 1,
+      "rays": 120160,
+      "material": "Surge/T_S_Cable",
+      "raw": "dock07-brood-8e80e2b1"
+    },
+    {
+      "id": "leviathan",
+      "group": 1,
+      "name": [
+        "寄居蟹本体",
+        "Hermit crab"
+      ],
+      "note": [
+        "橙红色节肢承托上方的废铁。海堤战要拆掉它背上的控制设备，最后按下停泵开关，让它回海里。",
+        "Orange legs carry a weight of scrap. Disable the control gear on its back, then stop the pump so the animal can return to sea."
+      ],
+      "link": [
+        "carrier"
+      ],
+      "scene": "photos/end",
+      "start": [
+        -34,
+        12
+      ],
+      "mesh": 35700,
+      "original": 143798,
+      "bytes": 2542492,
+      "sources": [
+        "Surge/SM_T_Leviathan.fbx"
+      ],
+      "nodes": 1,
+      "rays": 355120,
+      "material": "Surge/T_S_Wreck",
+      "raw": "dock07-leviathan-fa2e9b2b"
+    },
+    {
+      "id": "carapace",
+      "group": 1,
+      "name": [
+        "电子垃圾背壳",
+        "E-waste shell"
+      ],
+      "note": [
+        "一层层机箱把寄居蟹的家变成了武器平台。炮座、发光中继与天线在运行时另外装配。",
+        "Stacked appliance housings have turned the animal’s home into a weapons platform. Turrets, lit relays and antennae are separate parts."
+      ],
+      "link": [
+        "carrier"
+      ],
+      "scene": "photos/arrival",
+      "start": [
+        -46,
+        18
+      ],
+      "mesh": 30750,
+      "original": 122234,
+      "bytes": 2217056,
+      "sources": [
+        "Surge/SM_T_Carapace.fbx"
+      ],
+      "nodes": 1,
+      "rays": 306380,
+      "material": "Surge/T_S_Wreck",
+      "raw": "dock07-carapace-ea3fad8e"
+    },
+    {
+      "id": "crusher",
+      "group": 1,
+      "name": [
+        "液压重钳",
+        "Hydraulic pincer"
+      ],
+      "note": [
+        "两侧复用同一个网格，在关节处调整角度和大小。重钳拍下时，玩家要跳过贴地的冲击波。",
+        "Both sides reuse this mesh at different scales and angles. Jump over the low wave when the larger claw strikes."
+      ],
+      "link": [
+        "carrier"
+      ],
+      "scene": "photos/relay",
+      "start": [
+        -88,
+        17
+      ],
+      "mesh": 17800,
+      "original": 79890,
+      "bytes": 1592320,
+      "sources": [
+        "Surge/SM_T_Crusher.fbx"
+      ],
+      "nodes": 1,
+      "rays": 177600,
+      "material": "Surge/T_S_Wreck",
+      "raw": "dock07-crusher-cf6c6f80"
+    },
+    {
+      "id": "k7",
+      "group": 2,
+      "name": [
+        "K7 回收泵",
+        "K7 pump"
+      ],
+      "note": [
+        "带表盘和提手的小型泵组，装在 K7 左侧。把它从整枪取下，就能单看壳体接缝和边缘掉漆。",
+        "A compact pump, gauge and handle sit on the left of the K7. Inspect the seams and chipped edges on the isolated housing."
+      ],
+      "link": [
+        "arm-k7"
+      ],
+      "scene": "gallery/sight-0",
+      "start": [
+        -57,
+        14
+      ],
+      "mesh": 10778,
+      "original": 46956,
+      "bytes": 1340812,
+      "sources": [
+        "Surge/SM_T_K7.fbx"
+      ],
+      "nodes": 1,
+      "rays": 107060,
+      "material": "Surge/T_S_Wreck",
+      "raw": "dock07-k7-b7ef3b47"
+    },
+    {
+      "id": "choke",
+      "group": 2,
+      "name": [
+        "双室分流阀",
+        "Twin diverter"
+      ],
+      "note": [
+        "一黄一橙的双管模块装在破堤者前段。霰弹每次击发八粒，近身可以把轻型机体击飞。",
+        "A pair of yellow and orange cylinders mounts on the Breacher. Its eight pellets can throw a light machine at close range."
+      ],
+      "link": [
+        "arm-12"
+      ],
+      "scene": "gallery/sight-1",
+      "start": [
+        -55,
+        18
+      ],
+      "mesh": 10332,
+      "original": 51016,
+      "bytes": 1457304,
+      "sources": [
+        "Surge/SM_T_Choke.fbx"
+      ],
+      "nodes": 1,
+      "rays": 102840,
+      "material": "Surge/T_S_Mods",
+      "raw": "dock07-choke-cbe4a7bc"
+    },
+    {
+      "id": "survey",
+      "group": 2,
+      "name": [
+        "测距目镜",
+        "Rangefinder"
+      ],
+      "note": [
+        "大面积红玻璃配小型外壳，用于远潮 M42 的测距模块。枪上的主瞄具另有网格。",
+        "A red lens fills the M42 ranging module. The main sight has its own mesh."
+      ],
+      "link": [
+        "arm-m42"
+      ],
+      "scene": "gallery/sight-2",
+      "start": [
+        -57,
+        15
+      ],
+      "mesh": 8116,
+      "original": 51496,
+      "bytes": 1255428,
+      "sources": [
+        "Surge/SM_T_Survey.fbx"
+      ],
+      "nodes": 1,
+      "rays": 80840,
+      "material": "Surge/T_S_Mods",
+      "raw": "dock07-survey-9f3fe26f"
+    },
+    {
+      "id": "inductor",
+      "group": 2,
+      "name": [
+        "陶瓷感应器",
+        "Ceramic inductor"
+      ],
+      "note": [
+        "绕组夹在两圈绝缘套之间。青蓝色导线接到 T9，电弧命中后沿目标表面继续跳动。",
+        "Insulators flank the winding. Blue conductors lead into the T9, whose arcs continue to dance across a struck target."
+      ],
+      "link": [
+        "arm-t9"
+      ],
+      "scene": "gallery/sight-3",
+      "start": [
+        -65,
+        15
+      ],
+      "mesh": 10788,
+      "original": 51668,
+      "bytes": 1636248,
+      "sources": [
+        "Surge/SM_T_Inductor.fbx"
+      ],
+      "nodes": 1,
+      "rays": 107360,
+      "material": "Surge/T_S_Mods",
+      "raw": "dock07-inductor-8ea0d6e0"
+    },
+    {
+      "id": "radiator",
+      "group": 2,
+      "name": [
+        "蓄热散热器",
+        "Heat exchanger"
+      ],
+      "note": [
+        "熔炉 F6 用一圈放射状散热片区分热端和握持部位。红褐色从扇心一直延伸到包边。",
+        "A radial heat exchanger separates the hot end of the F6 from the grip. Rust red runs from the hub to the rim."
+      ],
+      "link": [
+        "arm-f6"
+      ],
+      "scene": "gallery/sight-4",
+      "start": [
+        -59,
+        13
+      ],
+      "mesh": 11682,
+      "original": 50634,
+      "bytes": 1517420,
+      "sources": [
+        "Surge/SM_T_Radiator.fbx"
+      ],
+      "nodes": 1,
+      "rays": 116260,
+      "material": "Surge/T_S_Mods",
+      "raw": "dock07-radiator-5e27fc8a"
+    },
+    {
+      "id": "pistol",
+      "group": 2,
+      "name": [
+        "铆钉 P8 枪身",
+        "P8 frame"
+      ],
+      "note": [
+        "这里看的是减面后的整体枪身。整枪版进一步把滑套分离，空仓和留弹换匣因此有两种收尾。",
+        "This is the reduced frame. The assembled study splits off the slide to support two reload endings."
+      ],
+      "link": [
+        "arm-p8"
+      ],
+      "scene": "gallery/metal",
+      "start": [
+        -73,
+        10
+      ],
+      "mesh": 13198,
+      "original": 50634,
+      "bytes": 1781844,
+      "sources": [
+        "Breakers/SM_B_Pistol_Frame.fbx"
+      ],
+      "nodes": 1,
+      "rays": 315216,
+      "material": "Breakers/T_B_Pistol",
+      "raw": "dock07-pistol-9ba9ae02"
+    },
+    {
+      "id": "rocket",
+      "group": 2,
+      "name": [
+        "破港 R4 外筒",
+        "R4 tube"
+      ],
+      "note": [
+        "两枚弹量的基础弹仓需要很清楚的装填轮廓。黑黄警示斜纹在奔跑和切枪时仍然可辨。",
+        "The base load is two rounds. Black and yellow hazard bands make the launcher easy to identify on the move."
+      ],
+      "link": [
+        "arm-r4"
+      ],
+      "scene": "gallery/tube",
+      "start": [
+        -63,
+        12
+      ],
+      "mesh": 15200,
+      "original": 66552,
+      "bytes": 1521424,
+      "sources": [
+        "Breakers/SM_B_Rocket_Frame.fbx"
+      ],
+      "nodes": 1,
+      "rays": 364032,
+      "material": "Breakers/T_B_Rocket",
+      "raw": "dock07-rocket-c4f86232"
+    },
+    {
+      "id": "shredder",
+      "group": 3,
+      "name": [
+        "双辊破碎机",
+        "Twin-roll shredder"
+      ],
+      "note": [
+        "往常用来吃掉旧电视，今天用来打断追兵。玩家可以在黄棚下停机，顺带补充两把枪的弹药。",
+        "Yesterday it ate old televisions. Today its kickback interrupts pursuers and tops up both weapons."
+      ],
+      "link": [
+        "port-1"
+      ],
+      "scene": "gallery/shred",
+      "start": [
+        -48,
+        21
+      ],
+      "mesh": 14566,
+      "original": 62354,
+      "bytes": 1595972,
+      "sources": [
+        "Quay/SM_Q_Shredder.fbx"
+      ],
+      "nodes": 1,
+      "rays": 229728,
+      "material": "Quay/T_Q_Haul",
+      "raw": "quay-shredder-a7d2b85b"
+    },
+    {
+      "id": "baler",
+      "group": 3,
+      "name": [
+        "压缩电视方捆",
+        "Baled TVs"
+      ],
+      "note": [
+        "把金属捆带和屏幕一起压成方块。单个可做矮掩体，堆叠后就能分割射线。",
+        "Steel straps compress broken screens into a block. One gives low cover. Stack two to break a sight line."
+      ],
+      "link": [
+        "port-1",
+        "port-3"
+      ],
+      "scene": "gallery/shred",
+      "start": [
+        25,
+        15
+      ],
+      "mesh": 25198,
+      "original": 60084,
+      "bytes": 2494032,
+      "sources": [
+        "Quay/SM_Q_Baler.fbx"
+      ],
+      "nodes": 1,
+      "rays": 381600,
+      "material": "Quay/T_Q_Haul",
+      "raw": "quay-baler-aec3f0a0"
+    },
+    {
+      "id": "fork",
+      "group": 3,
+      "name": [
+        "电缆叉车",
+        "Cable forklift"
+      ],
+      "note": [
+        "叉车停在吊装区的通路旁。明黄门架框出视野，长货叉则把方向指向下一处掩体。",
+        "The yellow mast frames the loading lane. Its forks point toward the next piece of cover."
+      ],
+      "link": [
+        "port-3"
+      ],
+      "scene": "gallery/gantry",
+      "start": [
+        146,
+        13
+      ],
+      "mesh": 19288,
+      "original": 59658,
+      "bytes": 2147612,
+      "sources": [
+        "Quay/SM_Q_Fork.fbx"
+      ],
+      "nodes": 1,
+      "rays": 303424,
+      "material": "Quay/T_Q_Haul",
+      "raw": "quay-fork-076851e5"
+    },
+    {
+      "id": "claw",
+      "group": 3,
+      "name": [
+        "龙门吊抓斗",
+        "Gantry claw"
+      ],
+      "note": [
+        "吊钩正下方的黄线就是落区。把敌机引进去，自己退到线外，再从控制台把它放下来。",
+        "The yellow marks show the drop zone. Lure enemies in, step outside, then release the claw at the console."
+      ],
+      "link": [
+        "port-3"
+      ],
+      "scene": "gallery/gantry",
+      "start": [
+        -28,
+        6
+      ],
+      "mesh": 13226,
+      "original": 63636,
+      "bytes": 1718176,
+      "sources": [
+        "Quay/SM_Q_Claw.fbx"
+      ],
+      "nodes": 1,
+      "rays": 208928,
+      "material": "Quay/T_Q_Haul",
+      "raw": "quay-claw-798f0798"
+    },
+    {
+      "id": "bell",
+      "group": 3,
+      "name": [
+        "潮池过滤钟",
+        "Filter bell"
+      ],
+      "note": [
+        "阀门与大罐都用绿色。玩家在高架就能找到净水点，绕过去还能救出第一条鱼。",
+        "The valve shares the tank’s green paint. Spot it from the walkway and take the detour to rescue the first fish."
+      ],
+      "link": [
+        "port-2"
+      ],
+      "scene": "gallery/works",
+      "start": [
+        25,
+        15
+      ],
+      "mesh": 9352,
+      "original": 63504,
+      "bytes": 956184,
+      "sources": [
+        "Quay/SM_Q_Bell.fbx"
+      ],
+      "nodes": 1,
+      "rays": 149056,
+      "material": "Quay/T_Q_Sea",
+      "raw": "quay-bell-282617d6"
+    },
+    {
+      "id": "skiff",
+      "group": 3,
+      "name": [
+        "搁浅拖船",
+        "Beached tug"
+      ],
+      "note": [
+        "老拖船露在堤岸外侧。红色驾驶室、青色船壳和一圈轮胎给空旷水面留下尺度参照。",
+        "Beyond the quay, a red wheelhouse, teal hull and ring of tyres give the open water a sense of scale."
+      ],
+      "link": [
+        "port-2"
+      ],
+      "scene": "img/shore",
+      "start": [
+        35,
+        15
+      ],
+      "mesh": 19692,
+      "original": 62282,
+      "bytes": 2074668,
+      "sources": [
+        "Quay/SM_Q_Skiff.fbx"
+      ],
+      "nodes": 1,
+      "rays": 304960,
+      "material": "Quay/T_Q_Sea",
+      "raw": "quay-skiff-45d53135"
+    },
+    {
+      "id": "pump",
+      "group": 3,
+      "name": [
+        "泄压泵组",
+        "Pressure pump"
+      ],
+      "note": [
+        "二层弹射板的供压部件。经过七号闸门时，用升降板换高度，能绕开正面的火力网。",
+        "This pump powers the launch pad. Use it beyond Gate 07 to change elevation and bypass the frontal crossfire."
+      ],
+      "link": [
+        "port-4"
+      ],
+      "scene": "gallery/door",
+      "start": [
+        26,
+        15
+      ],
+      "mesh": 13026,
+      "original": 63136,
+      "bytes": 1449744,
+      "sources": [
+        "Surge/SM_T_Pump.fbx"
+      ],
+      "nodes": 1,
+      "rays": 128860,
+      "material": "Surge/T_S_Cable",
+      "raw": "dock07-pump-601e380a"
+    }
+  ],
+  "frames": [
+    {
+      "id": "entrance",
+      "time": 1.9,
+      "name": [
+        "07 号入口",
+        "Gate 07"
+      ]
+    },
+    {
+      "id": "crt",
+      "time": 4.55,
+      "name": [
+        "雪花屏起飞",
+        "Airborne CRT"
+      ]
+    },
+    {
+      "id": "gate",
+      "time": 65.5,
+      "name": [
+        "门架下交火",
+        "Crossfire"
+      ]
+    },
+    {
+      "id": "scout",
+      "time": 68.4,
+      "name": [
+        "向海侧推进",
+        "Push along the seawall"
+      ]
+    },
+    {
+      "id": "gun",
+      "time": 72.23,
+      "name": [
+        "紫色掉落箱",
+        "Purple drop"
+      ]
+    },
+    {
+      "id": "jump",
+      "time": 75.31,
+      "name": [
+        "近身拦截",
+        "Close encounter"
+      ]
+    },
+    {
+      "id": "shield",
+      "time": 83.85,
+      "name": [
+        "蓝盾正面",
+        "Shield face"
+      ]
+    },
+    {
+      "id": "sight",
+      "time": 95.87,
+      "name": [
+        "霰弹瞄窗",
+        "Open sight"
+      ]
+    },
+    {
+      "id": "target",
+      "time": 101.51,
+      "name": [
+        "穿过门架",
+        "Beyond the gate"
+      ]
+    },
+    {
+      "id": "sniper",
+      "time": 110.34,
+      "name": [
+        "远潮目镜",
+        "Through the M42"
+      ]
+    },
+    {
+      "id": "flame",
+      "time": 123.48,
+      "name": [
+        "火线与护盾",
+        "Fire versus shield"
+      ]
+    },
+    {
+      "id": "reload",
+      "time": 126.93,
+      "name": [
+        "压低枪身换弹",
+        "Reload under pressure"
+      ]
+    },
+    {
+      "id": "fire",
+      "time": 133.43,
+      "name": [
+        "路障另一侧",
+        "Past the barrier"
+      ]
+    },
+    {
+      "id": "arrival",
+      "time": 185.21,
+      "name": [
+        "海堤初见",
+        "First sight"
+      ]
+    },
+    {
+      "id": "relay",
+      "time": 198.56,
+      "name": [
+        "一号中继",
+        "Relay one"
+      ]
+    },
+    {
+      "id": "fan",
+      "time": 202.33,
+      "name": [
+        "双盘展开",
+        "Dishes deployed"
+      ]
+    },
+    {
+      "id": "brood",
+      "time": 207.34,
+      "name": [
+        "幼蟹入场",
+        "Crab drones"
+      ]
+    },
+    {
+      "id": "beam",
+      "time": 218.63,
+      "name": [
+        "护盾承压",
+        "Under pressure"
+      ]
+    },
+    {
+      "id": "storm",
+      "time": 235.5,
+      "name": [
+        "狂暴阶段",
+        "Overdrive"
+      ]
+    },
+    {
+      "id": "cannon",
+      "time": 241.08,
+      "name": [
+        "锁定主炮",
+        "Centre mass"
+      ]
+    },
+    {
+      "id": "weak",
+      "time": 248.58,
+      "name": [
+        "中继直击",
+        "Direct relay hit"
+      ]
+    },
+    {
+      "id": "end",
+      "time": 260.3,
+      "name": [
+        "退货完成",
+        "Return accepted"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "name": [
+        "碎屏场",
+        "Breaker yard"
+      ],
+      "count": 9,
+      "cap": "5",
+      "attack": "2",
+      "title": [
+        "暴露在黄棚下的破碎机",
+        "A shredder under yellow canvas"
+      ],
+      "text": [
+        "正面旧电视把你的视线钉在路中央。听右边的爪声，往左侧坡道退。等裂线蛛冲进来，按 E 让破碎机反冲，同时补弹。",
+        "A CRT holds your attention down the lane. Listen for claws on the right, retreat up the left ramp, then trigger the shredder with E to stagger the spider and reload."
+      ],
+      "picture": "gallery/shred",
+      "ex": "port-1",
+      "cue": "glass",
+      "radio": [
+        "旧电视已停播。里面的铅，还在往海里漏。",
+        "The old television has gone off the air. Its lead is still leaking into the sea."
+      ],
+      "x": 10.67
+    },
+    {
+      "name": [
+        "过滤潮池",
+        "Filter pools"
+      ],
+      "count": 9,
+      "cap": "6",
+      "attack": "2",
+      "title": [
+        "绕过蓝盾的那一条横桥",
+        "The bridge behind the shield"
+      ],
+      "text": [
+        "高架能绕开正面盾牌。沿着绿罐找到阀门，松开瞄准按 E，打断防护和治疗、补满护盾，还能开闸救出第一条鱼。",
+        "Flank from the walkway, find the green tank and use E at the valve. Interrupt support, refill your shield and let the first fish through."
+      ],
+      "picture": "gallery/works",
+      "ex": "port-2",
+      "cue": "sample",
+      "radio": [
+        "本港水质检测合格。取样地点，饮水机。",
+        "Port water has passed inspection. Sample taken from the office water cooler."
+      ],
+      "x": 29.9
+    },
+    {
+      "name": [
+        "吊装区",
+        "Crane yard"
+      ],
+      "count": 9,
+      "cap": "6",
+      "attack": "2",
+      "title": [
+        "让敌人替你站在黄线里",
+        "Put the patrol in the drop zone"
+      ],
+      "text": [
+        "先从门架下穿过，再往左侧控制台绕。追兵进了黄线才放抓斗。砸下去的那一刻，区域内的你也会受伤。",
+        "Cut through the gantry, then circle to the left console. Release the claw when pursuers cross the yellow line. The drop can hurt you too."
+      ],
+      "picture": "gallery/gantry",
+      "ex": "port-3",
+      "cue": "cable",
+      "radio": [
+        "这卷废电缆，曾经缠住三只海龟。",
+        "This coil of cable once trapped three sea turtles."
+      ],
+      "x": 47.51
+    },
+    {
+      "name": [
+        "七号闸门",
+        "Gate 07"
+      ],
+      "count": 9,
+      "cap": "6",
+      "attack": "2",
+      "title": [
+        "一块挡板，两种开路办法",
+        "Two routes past a barricade"
+      ],
+      "text": [
+        "打碎挡板走中线，或踏上升降板抢先换高度。板前右侧能找到引雷栓，过板后左侧有熔炉。你只能带走两把枪。",
+        "Break the barricade or launch onto the upper route. The T9 sits to the right before the lift and the F6 to the left beyond it. Only two weapons fit."
+      ],
+      "picture": "gallery/door",
+      "ex": "port-4",
+      "cue": "gate",
+      "radio": [
+        "七号码头，只拦船。旧电视，免检通行。",
+        "Dock 07 only stops ships. Old televisions are cleared without inspection."
+      ],
+      "x": 62.87
+    },
+    {
+      "name": [
+        "干船坞",
+        "Drydock"
+      ],
+      "count": 15,
+      "cap": "7",
+      "attack": "3",
+      "title": [
+        "找出那条绿色维修线",
+        "Follow the green repair line"
+      ],
+      "text": [
+        "针塔打完会换射位。利用这个间隙切掉治疗支援，再从掩体侧面射击蓝盾后方的机身。",
+        "The sniper moves after firing. Use the pause to cut off repairs and get an angle on the guard behind its shield."
+      ],
+      "picture": "gallery/upper",
+      "ex": "medic",
+      "cue": "pipe",
+      "radio": [
+        "排污管已延长两公里。现在，岸上闻不到了。",
+        "We have extended the sewer pipe by two kilometres. You can no longer smell it from shore."
+      ],
+      "x": 75.12
+    },
+    {
+      "name": [
+        "吊车栈桥",
+        "Crane pier"
+      ],
+      "count": 15,
+      "cap": "8",
+      "attack": "3",
+      "title": [
+        "离开回切的齿轮轨迹",
+        "Leave the gear’s return path"
+      ],
+      "text": [
+        "齿轮飞盘会飞回来，掩体后也有追上来的侧翼。换匣前先看脚下，给自己留出第二次横移的位置。",
+        "The gear disc comes back and flankers press into cover. Check your footing and leave space for a second sidestep before reloading."
+      ],
+      "picture": "gallery/cross",
+      "ex": "mill",
+      "cue": "city",
+      "radio": [
+        "请勿向海里丢弃旧家电。这项业务，本市专营。",
+        "Do not dump appliances into the sea. The city holds the exclusive right to do so."
+      ],
+      "x": 85.84
+    },
+    {
+      "name": [
+        "海堤",
+        "Seawall"
+      ],
+      "count": 0,
+      "cap": "0",
+      "attack": "0",
+      "title": [
+        "把外壳拆掉，留下它的命",
+        "Break the shell. Spare the animal."
+      ],
+      "text": [
+        "重钳的低浪要跳，主炮的高扫要蹲。三段依次瞄准 1、3、2 号中继。留意抢修、放电和冰冻幼蟹。最后按 E 停泵，寄居蟹回到海里。",
+        "Jump over low waves and crouch under the cannon sweep. Target relays 1, 3 and 2 in order. Watch repair, shock and frost drones. Stop the pump with E and send the crab home."
+      ],
+      "picture": "gallery/boss",
+      "ex": "carrier",
+      "cue": "shell",
+      "radio": [
+        "小螃蟹换了六次壳。每次，都是我们的旧家电。",
+        "This little crab has changed shells six times. Each one was an old appliance of ours."
+      ],
+      "x": 95.07
+    }
+  ],
+  "arms": [
+    {
+      "code": "k7",
+      "mag": "22",
+      "weak": "1.70",
+      "type": [
+        "自动卡宾步枪",
+        "Automatic carbine"
+      ],
+      "action": [
+        "直匣从下方推入。六发连射先向右爬，再往左收。",
+        "The magazine seats from below. A six-round burst climbs right, then pulls back left."
+      ],
+      "hit": [
+        "开局闪电弹让机身轻摇，触点上跳出短弧。",
+        "The starting arc rounds rock the target and spark on contact."
+      ],
+      "find": [
+        "开局 1 号位",
+        "Starting slot 1"
+      ],
+      "interval": 111
+    },
+    {
+      "code": "12",
+      "mag": "6",
+      "weak": "1.35",
+      "type": [
+        "霰弹枪",
+        "Shotgun"
+      ],
+      "action": [
+        "掀开仓扣换弹鼓。击发后，低频重击跟着抽壳机构再响一次。",
+        "Lift the latch and fit a new drum. A heavy thump is followed by the extractor."
+      ],
+      "hit": [
+        "六米内，同一发至少三粒打进轻型机，才有机会把它击飞。",
+        "Land three pellets from the same shot inside six metres to launch a light target."
+      ],
+      "find": [
+        "碎屏场 · 主力重装拆解机",
+        "Breaker yard · Heavy"
+      ],
+      "interval": 550
+    },
+    {
+      "code": "m42",
+      "mag": "7",
+      "weak": "2.50",
+      "type": [
+        "精确步枪",
+        "Marksman rifle"
+      ],
+      "action": [
+        "短匣从侧面入位。枪声锐利，随后能听见棘轮回位。",
+        "A short magazine slots in sideways. Listen for the ratchet just after the sharp report."
+      ],
+      "hit": [
+        "穿板声短而尖，机身被弹着点带向一侧。",
+        "A sharp crack as the shot twists the chassis to one side."
+      ],
+      "find": [
+        "过滤潮池 · 主力针塔",
+        "Filter pools · Sniper"
+      ],
+      "interval": 500
+    },
+    {
+      "code": "t9",
+      "mag": "15",
+      "weak": "1.55",
+      "type": [
+        "闪电步枪",
+        "Arc rifle"
+      ],
+      "action": [
+        "断开触点，将电芯沿斜轨推入。开火时两侧电极交替放电。",
+        "Disconnect the contacts, slide the cell along the angled rail and alternate between electrodes."
+      ],
+      "hit": [
+        "短时间连续三次直击，普通目标会短暂瘫痪，电弧跟随机体抽动。",
+        "Three quick direct hits can stun a normal target. Arcs move with the twitching housing."
+      ],
+      "find": [
+        "七号闸门 · 升降板前右侧",
+        "Gate 07 · Right of the lift"
+      ],
+      "interval": 182
+    },
+    {
+      "code": "f6",
+      "mag": "32",
+      "weak": "1.30",
+      "type": [
+        "喷火器",
+        "Flamethrower"
+      ],
+      "action": [
+        "换罐先关阀。点火后保持压力，松手时最后一声是泄压。",
+        "Close the valve to change tanks. Pressure builds on ignition and vents on release."
+      ],
+      "hit": [
+        "漆面爆开。停火后，余烬每 0.4 秒烧一次，最多叠三层。",
+        "Paint blisters. Embers keep ticking every 0.4 seconds, up to three stacks."
+      ],
+      "find": [
+        "七号闸门 · 升降板后左侧",
+        "Gate 07 · Left beyond the lift"
+      ],
+      "interval": 167
+    },
+    {
+      "code": "p8",
+      "mag": "10",
+      "weak": "2.35",
+      "type": [
+        "半自动手枪",
+        "Semi-auto pistol"
+      ],
+      "action": [
+        "留一发换匣只需轻压。打空后换弹，最后会多响一次滑套闭锁。",
+        "With one round left, a light tap seats the magazine. From empty, the slide closes with an extra click."
+      ],
+      "hit": [
+        "命中时机体单侧弹开。听铆击，再听清脆的金属回声。",
+        "A direct hit snaps one side back. A metallic ring follows the rivet strike."
+      ],
+      "find": [
+        "开局 2 号位",
+        "Starting slot 2"
+      ],
+      "interval": 245
+    },
+    {
+      "code": "r4",
+      "mag": "2",
+      "weak": "1.20",
+      "type": [
+        "火箭发射器",
+        "Rocket launcher"
+      ],
+      "action": [
+        "后盖解锁，弹筒侧入。先短顶，再来一次更沉的肩部反冲。",
+        "Open the rear latch and insert the canister from the side. A short kick precedes a heavier one."
+      ],
+      "hit": [
+        "爆风推开轻型机体。直击与近处的溅射分别计算。",
+        "The blast pushes light machines away. Direct and splash damage are resolved separately."
+      ],
+      "find": [
+        "吊装区 · 主力重装拆解机",
+        "Crane yard · Heavy"
+      ],
+      "interval": 1100
+    }
+  ]
+}

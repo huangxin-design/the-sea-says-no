@@ -1,0 +1,68 @@
+[
+  {
+    "k": "Shredder",
+    "name": "碎屏场双辊破碎机",
+    "task_id": "H35-Shredder",
+    "status": "success",
+    "credits": 50,
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "dir": "quay-shredder-a7d2b85b",
+    "sha256": "7792c514e4d004f52ce65da199cfa5aa2e6aa158c8db379e1f9bffbd9808ef10"
+  },
+  {
+    "k": "Baler",
+    "name": "压缩电视方捆",
+    "task_id": "H35-Baler",
+    "status": "success",
+    "credits": 50,
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "dir": "quay-baler-aec3f0a0",
+    "sha256": "1b3e8dee5ff9f63662ea4cfd7ca24e425be2ff95f4b75a69123f3e112af771e3"
+  },
+  {
+    "k": "Fork",
+    "name": "电缆搬运叉车",
+    "task_id": "H35-Fork",
+    "status": "success",
+    "credits": 50,
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "dir": "quay-fork-076851e5",
+    "sha256": "d20f57e5b089e1e5b3eba89cae00729e307f14106bf0223d403ec808df95699d"
+  },
+  {
+    "k": "Bell",
+    "name": "潮池过滤钟",
+    "task_id": "H35-Bell",
+    "status": "success",
+    "credits": 50,
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "dir": "quay-bell-282617d6",
+    "sha256": "587bde2f10411fcee6876bc2300b93d06a1b0c503ba6c6eb85c847e2fa6d0fbd"
+  },
+  {
+    "k": "Skiff",
+    "name": "搁浅拖船",
+    "task_id": "H35-Skiff",
+    "status": "success",
+    "credits": 50,
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "dir": "quay-skiff-45d53135",
+    "sha256": "cfa450d4cf7041a674c3e7a36d40e615dfc1e8e8c7440fc444e0b1bc9932d10d"
+  },
+  {
+    "k": "Claw",
+    "name": "龙门吊抓斗",
+    "task_id": "H35-Claw",
+    "status": "success",
+    "credits": 50,
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "dir": "quay-claw-798f0798",
+    "sha256": "8b9886e88d9a174c3c9712d173eb1df87316268d18b6942119958386cf14db46"
+  }
+]

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b24">
+<meta name="description" content="The Sea Says No is an FPS about e-waste. Watch the original gameplay, take apart a giant hermit crab and seven weapons, and follow 25 Tripo models into Blender and Unreal Engine.">
+<meta property="og:title" content="The Sea Says No — Stormbreak">
+<meta property="og:image" content="https://huangxin-design.github.io/the-sea-says-no/img/title.jpg">
+<link rel="icon" href="stamp.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="preload" as="image" href="img/title.jpg">
+<title>The Sea Says No — Stormbreak · huangxin-design</title>
+</head>
+<body>
+<a class="skip" href="#brief">Skip to project</a>
+<div class="bar">
+<header class="rail">
+<a class="brand" href="#top"><img src="stamp.svg" width="37" height="37" alt="07"><b>MARINE RETURNS</b></a>
+<nav id="nav" aria-label="Main navigation">
+<a href="#film">Gameplay</a><a href="#models">3D gallery</a><a href="#making">Materials</a><a href="#map">Level</a><a href="#guns">Weapons</a><a href="#team">Credits</a>
+</nav>
+<div class="rightnav">
+<a id="lang" class="mono" href="index.html">中文</a>
+<a class="hub" href="https://github.com/huangxin-design/the-sea-says-no">GitHub <span>↗</span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Navigation"><i></i><i></i></button>
+</div>
+</header>
+</div>
+<main id="top">
+<div class="wrap">
+<div class="poster">
+<h1><img src="img/title.jpg" width="2176" height="1224" fetchpriority="high" alt="The Sea Says No · Stormbreak. A dock worker faces a giant hermit crab carrying an entire scrapyard into the sunset."></h1>
+<div class="poster-cta">
+<small class="mono">THE SEA SAYS NO　/　FPS</small>
+<button class="primary" data-play><span class="play"></span>Play reel<span class="length">01:00</span></button>
+<a class="play-link" href="#get">Windows build <b>↓</b></a>
+</div>
+<span class="print mono">D07—01　 /　 STORMBREAK</span>
+</div>
+<section class="lede" id="brief">
+<div><p class="serial">MISSION 01　 /　 RETURNS</p>
+<h2>The sea has a return to make.</h2></div>
+<div class="brief"><p>Treasure City announced that no electronics go to landfill. The port authority left out the part about the sea. Now a customer has climbed onto the pier with two hundred tonnes of old appliances. You work the returns desk.</p>
+<p>Take two weapons across six combat zones. Disable three relays, shut the outfall pump and send the hermit crab back to sea alive.</p>
+</div>
+</section>
+<section id="film" class="block">
+<div class="head">
+<div><p class="serial">01　 /　 GAMEPLAY</p><h2>From Gate 07 to the seawall</h2></div>
+<button class="outline" data-play><span class="play"></span> Watch reel <span class="mono">60 S</span></button>
+</div>
+<div class="filmstrip" id="stills">
+<a href="photos/entrance.jpg"><img src="photos/entrance.jpg" loading="lazy" alt="Gate 07 gameplay"></a>
+</div>
+<div class="caption"><span>Author capture · v0.5.6　/　1920 × 1080　/　Original HUD and sound</span><button class="under" id="showframes">All 22 frames　↗</button></div>
+</section>
+<section id="models" class="block">
+<div class="head"><div><p class="serial">02　 /　 MODEL SHOP</p><h2>Take the harbour apart</h2></div>
+<p class="hint">25 Tripo parts and 12 assemblies. Drag to orbit and scroll to zoom. Web previews use compressed maps.</p></div>
+<div class="tableau">
+<div class="modelbox" id="desk">
+<div class="stage" id="stage">
+<div class="model-tools choice" id="shading">
+<button data-shade="pbr" aria-pressed="true">PBR</button><button data-shade="clay">Clay</button><button data-shade="flat">Colour</button><button data-shade="wire">Wire</button>
+</div>
+<div class="crosses" aria-hidden="true"></div>
+<img src="plates/carrier.webp" alt="" class="understudy" id="study" loading="lazy">
+<canvas id="surface" tabindex="0" role="img" aria-label="3D model. Use arrows to rotate, plus and minus to zoom and zero to reset."></canvas>
+<div id="loading" role="status"></div>
+<div class="model-tools transport" id="transport">
+<button id="spin" aria-pressed="false">Orbit</button>
+<button id="zoomout" aria-label="Zoom out">−</button><button id="zoomin" aria-label="Zoom in">+</button>
+<button id="home">Reset</button>
+<button id="fullscreen" aria-label="Expand stage" title="Expand stage">⛶</button>
+</div>
+</div>
+<div class="explode" id="explode">
+<label for="spread">Built</label><input id="spread" aria-label="Exploded view" type="range" min="0" max="100" value="0"><button id="pull">Explode　↗</button>
+</div>
+</div>
+<div class="model-info">
+<div id="model-info" aria-live="polite"></div>
+<div class="model-actions"><a id="getmodel" class="primary" download href="builds/carrier.glb">Download GLB ↓</a><button id="copyperma" class="under">Copy link</button></div>
+</div>
+</div>
+<div class="shelves">
+<div class="filters choice" id="filters"></div><div class="shelf" id="shelf"></div>
+</div>
+<p class="smallnote">The exhibits use project meshes. The crab study shows all three relays alongside the deployed shell for inspection. Exploded distances are illustrative.</p>
+</section>
+</div>
+<section id="making" class="paper">
+<div class="wrap">
+<div class="head">
+<div><p class="serial">03　 /　 SURFACE STUDY</p>
+<h2>Fewer triangles, same scars</h2></div>
+<p class="hint">25 parts went from 1,638,898 to 388,482 triangles. Drag the divider to compare the clay or base colour pass with the final Blender render.</p>
+</div>
+<div class="lab">
+<div>
+<div id="compare" class="compare">
+<img src="plates/guard.webp" loading="lazy" id="after" alt="PBR render">
+<img src="plates/guard-clay.webp" loading="lazy" id="before" alt="Clay render">
+<div class="divider"><i>‹ ›</i></div><div class="flag pair choice"><button data-pass="clay" aria-pressed="true">Clay</button><button data-pass="color" aria-pressed="false">Base</button></div><span class="flag right">PBR</span>
+<input id="wipe" type="range" min="0" max="100" value="46" aria-label="Move material comparison divider"></div>
+<div class="specimens choice" id="specimens"></div>
+</div>
+<div class="technical" id="technical"></div>
+</div>
+<div class="steps">
+<div><h3><b>01</b> Tripo H3.5</h3><p>Start with a separate brief for each housing, claw or receiver. Keep the prompts, output GLBs and previews with the corresponding part.</p></div>
+<div><h3><b>02</b> Blender</h3><p>Match scale, axes and pivots. Protect boundaries during reduction, sample occlusion against the original geometry, then bake recesses and wear.</p></div>
+<div><h3><b>03</b> Unreal Engine</h3><p>Assemble FBXs and texture sets. The slide, magazine and sight can move independently. Check collision, sight lines and routes separately.</p></div>
+</div>
+<div class="figures">
+<button data-plate="gallery/gate-study"><img src="gallery/gate-study.jpg" loading="lazy" alt="">Gate 07 · Four maps <span>↗</span></button>
+<button data-plate="gallery/metal"><img src="gallery/metal.jpg" loading="lazy" alt="">P8 · Paint and wear <span>↗</span></button>
+<button data-plate="gallery/study-037-2"><img src="gallery/study-037-2.jpg" loading="lazy" alt="">Hermit crab · Shell fit <span>↗</span></button>
+</div>
+</div>
+</section>
+<div class="wrap">
+<section id="map" class="block">
+<div class="head"><div><p class="serial">04　 /　 PORT AUTHORITY</p><h2>Make the harbour a weapon</h2></div>
+<div class="hint">Pick a stop for tactics and the port authority’s take on pollution. The plan uses actual collision surfaces with a schematic route.</div></div>
+<div class="mapboard"><img src="img/port-plan.svg" width="2090" height="490" loading="lazy" alt="Overhead plan from the breaker yard to the seawall"><div id="pins"></div></div>
+<div class="zones choice" id="zones"></div>
+<div class="zonebody"><div id="zonepic"></div><div id="zone"></div></div>
+<p class="smallnote">v0.6.0 R6.1 has 22 leaders and 44 flankers, plus the boss and crab drones. Offline review images. Port announcements use a synthetic Mandarin voice.</p>
+</section>
+<section id="guns" class="block">
+<div class="head"><div><p class="serial">05　 /　 FIELD ARMOURY</p><h2>Seven weapons. Two slots.</h2></div><div class="hint">Select a weapon. Listen to a shot and reload, then to its impact. Arc beats shields, corrosion beats armour, heat beats cores.</div></div>
+<div id="gun-tabs" class="gun-tabs choice"></div>
+<div class="gun-detail"><div id="weapon"></div><div id="sounds"></div></div>
+<p class="smallnote">Base values precede loot rolls and modifiers. Auditions use project sound effects arranged at their event timings.</p>
+<div class="figures">
+<button data-plate="img/handling"><img src="img/handling.jpg" loading="lazy" alt="">Recoil curves <span>↗</span></button>
+<button data-plate="img/reload"><img src="img/reload.jpg" loading="lazy" alt="">Reload poses <span>↗</span></button>
+<button data-plate="img/muzzle"><img src="img/muzzle.jpg" loading="lazy" alt="">Four impact types <span>↗</span></button>
+</div>
+</section>
+<section id="team" class="block">
+<div class="head"><div><p class="serial">06　 /　 CREDITS</p><h2>Who signed the receipt?</h2></div></div>
+<div class="credits">
+<div><h3><a href="https://github.com/huangxin-design">huangxin-design ↗</a></h3>
+<p>Creative direction, game design and art direction. Chose e-waste as the theme and made recycling and rescue count in the final receipt. Defined the visual reference, two-slot tradeoff, enemy roles, boss phases and pacing. Playtested and recorded the gameplay.</p></div>
+<div><h3>AI-assisted production</h3>
+<p>Tripo H3.5 supplied 25 initial meshes. AI assisted with concept illustrations, Blender scripting, baking, UE logic, offline checks, editing and this site. Sound contributed synthetic announcements and selected effects.</p></div>
+</div>
+<figure class="finish">
+<button data-plate="gallery/receipt"><img src="gallery/receipt.jpg" loading="lazy" alt="Action receipt UI study"></button>
+<figcaption><strong>One job remains after the last shot.</strong>
+<p>Batteries and dismantled guns count separately. The first three batteries power release gates. A fourth fish waits in the pool. The final receipt has a line for rescued animals.</p><small>UI study with sample totals.</small></figcaption>
+</figure>
+</section>
+<section id="get" class="checkout">
+<div><p class="serial">PUBLIC BUILD　/　WINDOWS X64</p><h2>Your shift starts here.</h2><p>Extract the ZIP and start Dock07_Windows / Dock07Run.exe manually.</p></div>
+<div class="checkout-actions"><a id="windows" class="primary" href="https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip">Download game <span>R6.1　↓</span></a><a class="under" href="files-en.html">UE project, originals and process archive　↗</a></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026　huangxin-design</span><a href="https://github.com/huangxin-design/the-sea-says-no/blob/main/CREDITS.md">Credits &amp; rights ↗</a><a href="#top">Back to top ↑</a></div></footer>
+<dialog id="lightbox"><div class="dialog-top"><strong id="caption"></strong><button id="close" aria-label="Close">×</button></div><div id="large"></div><div id="lightfoot"></div></dialog>
+<audio id="player" preload="none"></audio>
+<noscript><p>Enable JavaScript to use the 3D viewer. <a href="film/stormbreak.mp4">Play MP4</a> · <a href="https://github.com/huangxin-design/the-sea-says-no">GitHub</a></p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

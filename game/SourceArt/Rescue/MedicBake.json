@@ -1,0 +1,73 @@
+{
+ "basis": {
+  "hardened": [
+   4640,
+   5183
+  ],
+  "uv16": 22,
+  "uv32": 0,
+  "min_axis": 0.9999997615814209,
+  "corners": 46494
+ },
+ "name": "SM_T_Medic",
+ "group": "Medic",
+ "cell": 0,
+ "source": "dock07-medic-18fa878e",
+ "original": 53088,
+ "reduced": 15498,
+ "triangles_saved_pct": 70.81,
+ "rays": 370896,
+ "radius": 0.09401,
+ "boundary_before": 6547,
+ "boundary_after": 6547,
+ "uv_min": [
+  0.0,
+  0.0
+ ],
+ "uv_max": [
+  1.0,
+  1.0
+ ],
+ "dimensions": [
+  1.158928632736206,
+  0.7322671413421631,
+  1.190000057220459
+ ],
+ "center": [
+  -0.0005356669425964355,
+  -0.0018295049667358398,
+  0.0
+ ],
+ "ao": [
+  0.13,
+  0.507,
+  0.8309,
+  0.9985,
+  1.0
+ ],
+ "dist_percent": [
+  0.0,
+  0.10952,
+  0.42548,
+  1.33642
+ ],
+ "emissivePixels": 11536,
+ "meanRoughness": 0.4135,
+ "dimensionsPx": [
+  2048,
+  2048
+ ],
+ "sourcePx": [
+  4096,
+  4096
+ ],
+ "normal": "DirectX",
+ "lampUE": [
+  -36,
+  0,
+  -22
+ ],
+ "id": "H35-Medic",
+ "glb_sha256": "397f734eee09eca2d684fb466a00c7e23eeb49d5b551f096ae2e38d181e12cd5",
+ "fbx_sha256": "63a9af1b73c573199cae9879c1d7f831b007ae9ae0838075e9386ede02781647"
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "k": "Guard",
+    "name": "盾牌手重装机体",
+    "type": "text_to_model",
+    "task_id": "H35-Guard",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-guard-e605da10"
+  },
+  {
+    "k": "Spire",
+    "name": "针塔狙击手光学机体",
+    "type": "text_to_model",
+    "task_id": "H35-Spire",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-spire-516ca2c2"
+  },
+  {
+    "k": "Spider",
+    "name": "裂线蛛背壳和腹部机芯",
+    "type": "text_to_model",
+    "task_id": "H35-Spider",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-spider-c97408b8"
+  },
+  {
+    "k": "Carapace",
+    "name": "寄居蟹背部电子垃圾装甲",
+    "type": "text_to_model",
+    "task_id": "H35-Carapace",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-carapace-ea3fad8e"
+  },
+  {
+    "k": "Scout",
+    "name": "入口 CRT 侦察机身",
+    "type": "text_to_model",
+    "task_id": "H35-Scout",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-scout-712139a9"
+  },
+  {
+    "k": "Mill",
+    "name": "绞线兽双卷盘主机",
+    "type": "text_to_model",
+    "task_id": "H35-Mill",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-mill-1c4a3269"
+  },
+  {
+    "k": "Ray",
+    "name": "断翼鳐腐蚀翼身",
+    "type": "text_to_model",
+    "task_id": "H35-Ray",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-ray-edb8ad31"
+  },
+  {
+    "k": "Pump",
+    "name": "二层泄压弹射板泵组",
+    "type": "text_to_model",
+    "task_id": "H35-Pump",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-pump-601e380a"
+  },
+  {
+    "k": "Leviathan",
+    "name": "寄居蟹本体与足甲",
+    "type": "text_to_model",
+    "task_id": "H35-Leviathan",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-leviathan-fa2e9b2b"
+  },
+  {
+    "k": "Crusher",
+    "name": "非对称重型液压钳",
+    "type": "text_to_model",
+    "task_id": "H35-Crusher",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-crusher-cf6c6f80"
+  },
+  {
+    "k": "Brood",
+    "name": "抢修蟹与放电蟹共用蟹甲",
+    "type": "text_to_model",
+    "task_id": "H35-Brood",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-brood-8e80e2b1"
+  },
+  {
+    "k": "K7",
+    "name": "K7 步枪回收泵",
+    "type": "text_to_model",
+    "task_id": "H35-K7",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-k7-b7ef3b47"
+  },
+  {
+    "k": "Choke",
+    "name": "破堤者双室分流阀",
+    "type": "text_to_model",
+    "task_id": "H35-Choke",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-choke-cbe4a7bc"
+  },
+  {
+    "k": "Survey",
+    "name": "远潮测距目镜",
+    "type": "text_to_model",
+    "task_id": "H35-Survey",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-survey-9f3fe26f"
+  },
+  {
+    "k": "Inductor",
+    "name": "引雷栓陶瓷感应器",
+    "type": "text_to_model",
+    "task_id": "H35-Inductor",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-inductor-8ea0d6e0"
+  },
+  {
+    "k": "Radiator",
+    "name": "熔炉蓄热散热器",
+    "type": "text_to_model",
+    "task_id": "H35-Radiator",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-radiator-5e27fc8a"
+  },
+  {
+    "k": "Medic",
+    "name": "治疗机双罐机体",
+    "type": "text_to_model",
+    "task_id": "H35-Medic",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-medic-18fa878e"
+  },
+  {
+    "k": "Pistol",
+    "name": "铆钉 P8 半自动手枪",
+    "type": "text_to_model",
+    "task_id": "H35-Pistol",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-pistol-9ba9ae02"
+  },
+  {
+    "k": "Rocket",
+    "name": "破港 R4 火箭炮",
+    "type": "text_to_model",
+    "task_id": "H35-Rocket",
+    "model": "v3.5-20261108",
+    "version": "H3.5",
+    "credits": 50,
+    "status": "success",
+    "dir": "dock07-rocket-c4f86232"
+  }
+]

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下载目录 · 大海拒收</title>
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="archive.css"><link rel="icon" href="stamp.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="bar"><header class="rail">
+<a class="brand" href="index.html"><img src="stamp.svg" alt="07" width="36" height="36">返回废港</a>
+<div class="rightnav"><a id="lang" class="mono" href="files-en.html">EN</a><a class="hub" href="https://github.com/huangxin-design/the-sea-says-no">GitHub ↗</a></div>
+</header></div>
+<main class="wrap">
+<section id="record">
+<div class="serial">D07　/　ARCHIVE　·　V0.6.0 R6.1</div>
+<h1>公开制作档案</h1>
+<p>想玩游戏，只需下载 Windows 包。想看模型，可以搜“Spider”“Pistol”或“.blend”。索引也能查到压缩包里的原始文件名。</p>
+<div id="summary"></div>
+</section>
+<section class="picker" aria-label="筛选">
+<div class="finder"><input type="search" placeholder="查找文件、模型、贴图…" aria-label="查找文件" id="query"><button type="button" id="clear">清除 ×</button></div>
+<div class="downloadtabs choice" id="types"></div>
+</section>
+<section class="listing">
+<div class="subtitle"><h2 id="sub"></h2><span id="match" class="mono" aria-live="polite"></span></div>
+<div id="note"></div>
+<div id="files"></div>
+</section>
+<section class="howto">
+<h2>怎样还原 UE 工程</h2>
+<p>用 Unreal Engine 5.8.4 和对应的 C++ 工具链。手动下载 UE-01 到 UE-05 并解压到同一空目录，可以得到工程源码、配置、地图和 Content。继续解压 UE-06 至 UE-14 的全部文件，可补齐制作原件和评审资料。</p>
+<p>已克隆仓库时，也可在仓库根目录用 Python 3.11 或更新版本按组下载。脚本会检查 SHA-256，保留已存在的不同文件，不会启动游戏。</p>
+<pre>python tools/fetch.py --set project --extract</pre>
+<p>分卷编号只表示收纳顺序。每个 ZIP 都能独立解压。旧版本影像和技术记录保留当时的版本号。</p>
+<div class="refs"><a href="catalog/SHA256SUMS.txt" download>SHA-256 ↘</a><a href="catalog/members.json" download>文件索引 ↘</a><a href="https://github.com/huangxin-design/the-sea-says-no/releases">GitHub Releases ↗</a></div>
+</section></main>
+<footer><div class="wrap"><span>© 2026　huangxin-design</span><a href="https://github.com/huangxin-design/the-sea-says-no/blob/main/CREDITS.md">署名与权利说明 ↗</a><a href="#record">回到顶部 ↑</a></div></footer>
+<script type="module" src="files.js"></script>
+</body></html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b24">
+<meta name="description" content="《大海拒收 · 雷潮》是一款关于电子垃圾的第一人称射击游戏。观看作者录制的关卡，立体拆解巨型寄居蟹、码头和七把武器，查看从 Tripo 到 Blender 再到虚幻引擎的制作过程。">
+<meta property="og:title" content="大海拒收 · 雷潮｜07 号废港">
+<meta property="og:image" content="https://huangxin-design.github.io/the-sea-says-no/img/title.jpg">
+<link rel="icon" href="stamp.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="preload" as="image" href="img/title.jpg">
+<title>大海拒收 · 雷潮｜07 号废港 · huangxin-design</title>
+</head>
+<body>
+<a class="skip" href="#brief">跳至正文</a>
+<div class="bar">
+<header class="rail">
+<a class="brand" href="#top"><img src="stamp.svg" width="37" height="37" alt="07"><b>海洋退运处</b></a>
+<nav id="nav" aria-label="主导航">
+<a href="#film">实机</a><a href="#models">三维资产</a><a href="#making">材质工艺</a><a href="#map">港区地图</a><a href="#guns">枪械</a><a href="#team">创作分工</a>
+</nav>
+<div class="rightnav">
+<a id="lang" class="mono" href="en.html">EN</a>
+<a class="hub" href="https://github.com/huangxin-design/the-sea-says-no">GitHub <span>↗</span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="打开导航"><i></i><i></i></button>
+</div>
+</header>
+</div>
+<main id="top">
+<div class="wrap">
+<div class="poster">
+<h1><img src="img/title.jpg" width="2176" height="1224" fetchpriority="high" alt="大海拒收 · 雷潮。回收员站在夕阳里的码头，与背负旧家电的巨型寄居蟹对峙。"></h1>
+<div class="poster-cta">
+<small class="mono">UE 5.8.4　 /　 环保主题 FPS</small>
+<button class="primary" data-play><span class="play"></span>观看实机<span class="length">01:00</span></button>
+<a class="play-link" href="#get">下载试玩 <b>↓</b></a>
+</div>
+<span class="print mono">D07—01　 /　 STORMBREAK</span>
+</div>
+<section class="lede" id="brief">
+<div><p class="serial">行动 01　 /　 退货窗口</p>
+<h2>大海送来一张退货单。</h2></div>
+<div class="brief"><p>宝藏之城宣布实现了电子垃圾零填埋。港务局没提那片海。今天，一位背着两百吨家电的顾客爬回码头，轮到你处理退货了。</p>
+<p>带两把枪穿过六个交战区。拆掉蟹背的三座中继，关停排污泵，让寄居蟹活着回到海里。</p>
+</div>
+</section>
+<section id="film" class="block">
+<div class="head">
+<div><p class="serial">01　 /　 GAMEPLAY</p><h2>从 07 号门打到海堤</h2></div>
+<button class="outline" data-play><span class="play"></span> 实机短片 <span class="mono">60 S</span></button>
+</div>
+<div class="filmstrip" id="stills">
+<a href="photos/entrance.jpg"><img src="photos/entrance.jpg" loading="lazy" alt="07 号入口实机"></a>
+</div>
+<div class="caption"><span>作者录制 · v0.5.6　/　1920 × 1080　/　保留原始 HUD 与现场声音</span><button class="under" id="showframes">全部 22 帧　↗</button></div>
+</section>
+<section id="models" class="block">
+<div class="head"><div><p class="serial">02　 /　 MODEL SHOP</p><h2>把废港拆开看</h2></div>
+<p class="hint">25 件 Tripo 部件和 12 组装配。拖动旋转，滚轮缩放。网页版本使用压缩贴图。</p></div>
+<div class="tableau">
+<div class="modelbox" id="desk">
+<div class="stage" id="stage">
+<div class="model-tools choice" id="shading">
+<button data-shade="pbr" aria-pressed="true">材质</button><button data-shade="clay">白模</button><button data-shade="flat">底色</button><button data-shade="wire">线框</button>
+</div>
+<div class="crosses" aria-hidden="true"></div>
+<img src="plates/carrier.webp" alt="" class="understudy" id="study" loading="lazy">
+<canvas id="surface" tabindex="0" role="img" aria-label="三维模型。方向键旋转，加减号缩放，数字 0 复位。"></canvas>
+<div id="loading" role="status"></div>
+<div class="model-tools transport" id="transport">
+<button id="spin" aria-pressed="false">自动旋转</button>
+<button id="zoomout" aria-label="缩小">−</button><button id="zoomin" aria-label="放大">+</button>
+<button id="home">复位</button>
+<button id="fullscreen" aria-label="放大展台" title="放大展台">⛶</button>
+</div>
+</div>
+<div class="explode" id="explode">
+<label for="spread">组装</label><input id="spread" aria-label="拆解程度" type="range" min="0" max="100" value="0"><button id="pull">拆解　↗</button>
+</div>
+</div>
+<div class="model-info">
+<div id="model-info" aria-live="polite"></div>
+<div class="model-actions"><a id="getmodel" class="primary" download href="builds/carrier.glb">下载 GLB ↓</a><button id="copyperma" class="under">复制链接</button></div>
+</div>
+</div>
+<div class="shelves">
+<div class="filters choice" id="filters"></div><div class="shelf" id="shelf"></div>
+</div>
+<p class="smallnote">这里展示的是项目网格。巨蟹将三座中继和展开的背架放在同一视图，便于核对装配。拆解距离仅供观察。</p>
+</section>
+</div>
+<section id="making" class="paper">
+<div class="wrap">
+<div class="head">
+<div><p class="serial">03　 /　 SURFACE STUDY</p>
+<h2>少掉的三角面，留下的磨痕</h2></div>
+<p class="hint">25 件部件从 1,638,898 个三角面减至 388,482 个。拖动竖线，对照同机位的白模、底色与 Blender 材质渲染。</p>
+</div>
+<div class="lab">
+<div>
+<div id="compare" class="compare">
+<img src="plates/guard.webp" loading="lazy" id="after" alt="完整材质">
+<img src="plates/guard-clay.webp" loading="lazy" id="before" alt="白模">
+<div class="divider"><i>‹ ›</i></div><div class="flag pair choice"><button data-pass="clay" aria-pressed="true">白模</button><button data-pass="color" aria-pressed="false">底色</button></div><span class="flag right">PBR</span>
+<input id="wipe" type="range" min="0" max="100" value="46" aria-label="材质比较分界线"></div>
+<div class="specimens choice" id="specimens"></div>
+</div>
+<div class="technical" id="technical"></div>
+</div>
+<div class="steps">
+<div><h3><b>01</b> Tripo H3.5</h3><p>把盾手、外壳、抓斗和枪身拆成单件委托。保留输入提示词、输出 GLB 和预览图，让每个部件都能追溯。</p></div>
+<div><h3><b>02</b> Blender</h3><p>按项目尺寸摆正轴向与装配点，保护边界再减面。用原始几何计算遮蔽，把边缘磨损和凹槽信息留给贴图。</p></div>
+<div><h3><b>03</b> Unreal Engine</h3><p>按用途装配 FBX 和贴图。手枪滑套、弹匣和瞄具可以单独运动。码头的碰撞体、实用路线与遮挡另做检查。</p></div>
+</div>
+<div class="figures">
+<button data-plate="gallery/gate-study"><img src="gallery/gate-study.jpg" loading="lazy" alt="">07 门牌 · 四张贴图 <span>↗</span></button>
+<button data-plate="gallery/metal"><img src="gallery/metal.jpg" loading="lazy" alt="">手枪 · 漆面和磨损 <span>↗</span></button>
+<button data-plate="gallery/study-037-2"><img src="gallery/study-037-2.jpg" loading="lazy" alt="">寄居蟹 · 背壳装配 <span>↗</span></button>
+</div>
+</div>
+</section>
+<div class="wrap">
+<section id="map" class="block">
+<div class="head"><div><p class="serial">04　 /　 PORT AUTHORITY</p><h2>把地形也变成武器</h2></div>
+<div class="hint">选一个地点，查看路线和设备，听听港务局怎样解释污染。港区图根据碰撞面绘制，虚线为路线示意。</div></div>
+<div class="mapboard"><img src="img/port-plan.svg" width="2090" height="490" loading="lazy" alt="从碎屏场到海堤的港区俯视图"><div id="pins"></div></div>
+<div class="zones choice" id="zones"></div>
+<div class="zonebody"><div id="zonepic"></div><div id="zone"></div></div>
+<p class="smallnote">v0.6.0 R6.1 有 22 台主力机和 44 台侧翼机，海堤首领和幼蟹另计。区域图为项目离线评审画面，广播采用合成普通话配音。</p>
+</section>
+<section id="guns" class="block">
+<div class="head"><div><p class="serial">05　 /　 FIELD ARMOURY</p><h2>七把枪，只能带两把</h2></div><div class="hint">点选型号，试听开火与换弹，再单听命中声。蓝盾怕闪电，装甲怕腐蚀，核心怕火。</div></div>
+<div id="gun-tabs" class="gun-tabs choice"></div>
+<div class="gun-detail"><div id="weapon"></div><div id="sounds"></div></div>
+<p class="smallnote">数据取自基础型号。随机词条与品质会改变实际数值。试听使用项目原始音效按事件时点排布。</p>
+<div class="figures">
+<button data-plate="img/handling"><img src="img/handling.jpg" loading="lazy" alt="">后坐曲线 <span>↗</span></button>
+<button data-plate="img/reload"><img src="img/reload.jpg" loading="lazy" alt="">换弹动作 <span>↗</span></button>
+<button data-plate="img/muzzle"><img src="img/muzzle.jpg" loading="lazy" alt="">四种弹着效果 <span>↗</span></button>
+</div>
+</section>
+<section id="team" class="block">
+<div class="head"><div><p class="serial">06　 /　 CREDITS</p><h2>这份退货单由谁签字</h2></div></div>
+<div class="credits">
+<div><h3><a href="https://github.com/huangxin-design">huangxin-design ↗</a></h3>
+<p>创意、游戏设计与美术方向。决定以电子污染为题，把回收和救援写进结算。确定参考画风、两把枪的取舍、敌人分工、首领阶段与关卡节奏。亲自试玩、反馈并录制实机。</p></div>
+<div><h3>AI 辅助制作</h3>
+<p>Tripo H3.5 生成 25 件三维初模。AI 协助概念插画、Blender 脚本加工、贴图烘焙、UE 逻辑、离线检查、剪辑和网页制作。Sound 辅助制作广播与部分音效。</p></div>
+</div>
+<figure class="finish">
+<button data-plate="gallery/receipt"><img src="gallery/receipt.jpg" loading="lazy" alt="行动完成回执设计样张"></button>
+<figcaption><strong>最后一枪之后，还要关泵。</strong>
+<p>回收废电池和拆解武器分别记账。前三节电池给放生闸供电，潮池还藏着另一条鱼。结算单上，获救的动物有自己的一栏。</p><small>图为界面样张，数字仅作示例。</small></figcaption>
+</figure>
+</section>
+<section id="get" class="checkout">
+<div><p class="serial">公开版本　/　WINDOWS X64</p><h2>到你接班了。</h2><p>完整解压后手动打开 Dock07_Windows / Dock07Run.exe。</p></div>
+<div class="checkout-actions"><a id="windows" class="primary" href="https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip">下载试玩 <span>R6.1　↓</span></a><a class="under" href="files.html">UE 工程、原件和制作档案　↗</a></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026　huangxin-design</span><a href="https://github.com/huangxin-design/the-sea-says-no/blob/main/CREDITS.md">署名与权利说明 ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="lightbox"><div class="dialog-top"><strong id="caption"></strong><button id="close" aria-label="关闭">×</button></div><div id="large"></div><div id="lightfoot"></div></dialog>
+<audio id="player" preload="none"></audio>
+<noscript><p>交互部分需要 JavaScript。 <a href="film/stormbreak.mp4">直接播放</a> · <a href="https://github.com/huangxin-design/the-sea-says-no">GitHub</a></p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

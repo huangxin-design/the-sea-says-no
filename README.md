@@ -1,41 +1,112 @@
-# 大海拒收 · 雷潮  /  The Sea Says No — Stormbreak
+<p align="center"><a href="https://huangxin-design.github.io/the-sea-says-no/#watch"><img src="docs/img/title.jpg" width="100%" alt="大海拒收 · 雷潮，点开看 60 秒实机"></a></p>
 
-[![大海拒收 · 雷潮｜观看 60 秒实机剪辑](docs/img/title.jpg)](docs/film/stormbreak.mp4)
+<div align="center">
 
-**[▶ 60 秒实机成片](docs/film/stormbreak.mp4)　｜　[实机截图](docs/photos)　｜　[关卡布置](docs/img/route.jpg)　｜　[武器拆解](docs/img/arsenal.jpg)　｜　[UE5 源码](game/Source/Dock07Run)**
+# 大海拒收 · 雷潮
+
+**[▶ 60 秒实机 ](https://huangxin-design.github.io/the-sea-says-no/#watch)　 /　 [ Windows 试玩 ↓ ](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip)　 /　 [ 拆解 3D 模型 ](https://huangxin-design.github.io/the-sea-says-no/#model/carrier)　 /　 [ 制作档案 ](https://huangxin-design.github.io/the-sea-says-no/files.html)　 /　 [ English ](README.en.md)**
+
+[huangxin-design](https://github.com/huangxin-design)　 ·　 Unreal Engine 5.8.4　 ·　 Tripo H3.5　 ·　 Blender　 ·　 环保主题 FPS
+
+</div>
 
 > “欢迎来到宝藏之城。这里的每一件垃圾，都曾是您的梦想。”
 
-一只寄居蟹背着废电视和港机爬回了码头。你是海洋退运处派出的回收员。打穿六个作业区，拆掉蟹背的三座中继，关停排污泵。最后，**把活着的寄居蟹送回海里**。
+宝藏之城宣布，电子垃圾已经实现零填埋。没人提过那片海。直到一只寄居蟹，背着几代人淘汰的家电，爬回来退货。
 
-**huangxin-design**　·　Unreal Engine 5.8.4　·　Tripo H3.5　·　Blender　·　Windows x64
+你在海洋退运处上班。带两把枪穿过六个交战区，拆掉蟹背的三座中继，关停排污泵。最后一件工作，是让它活着回到海里。
 
-## 穿过 07 号门
+## 01　从 07 号门打到海堤
 
-![作者录制的实机画面，07 号入口](docs/photos/entrance.jpg)
+<a href="https://huangxin-design.github.io/the-sea-says-no/#watch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/photos/relay.jpg"><img src="media/dock-07.webp" width="100%" alt="实机预览，点开播放带现场声音和中英字幕的完整剪辑"></picture></a>
 
-![作者录制的横向火力和盾墙](docs/photos/flame.jpg)
+上图是静音预览。点击播放带原声的 60 秒成片，港务局会一本正经地提醒你配合安保人员的瞄准。
 
-![作者录制的海堤首领战](docs/photos/relay.jpg)
+| 入口的电视机 | 火焰穿过盾墙 |
+| --- | --- |
+| [![Gate 07](docs/photos/entrance.jpg)](https://huangxin-design.github.io/the-sea-says-no/#shot/1) | [![Flame](docs/photos/flame.jpg)](https://huangxin-design.github.io/the-sea-says-no/#shot/11) |
+| **远潮瞄准镜** | **寄居蟹展开双盘** |
+| [![M42](docs/photos/sniper.jpg)](https://huangxin-design.github.io/the-sea-says-no/#shot/10) | [![Seawall](docs/photos/relay.jpg)](https://huangxin-design.github.io/the-sea-says-no/#shot/15) |
 
-实机帧来自作者录制的 v0.5.6。当前关卡的代码版本为 v0.6.0 R6.1。六个区域共 66 台警戒机，持枪上限两把，首领与幼蟹另计。
+[**下载 1080p60 成片 · CC**](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Stormbreak-Gameplay-60s-CC.mp4)　·　[22 张无损帧](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Stormbreak-Frames-1080p-PNG.zip)　·　[逐帧出处与剪辑表](workshop/capture.md)　·　[制作纪实 · 1440p](https://huangxin-design.github.io/the-sea-says-no/files.html#film)
 
-[编队规则](game/Source/Dock07Run/Squad.h) · [枪械构成](game/Source/Dock07Run/Arsenal.h) · [动作与受击](game/Source/Dock07Run/HitResponse.cpp) · [烘焙脚本](game/SourceArt/Workbench) · [独立检查](game/Tests)
+**版本说明**　实机剪辑和截图取自 huangxin-design 录制的 v0.5.6。可玩的版本是 **v0.6.0 R6.1**。下方新版模型、装配图和布景图来自工程与 Blender 离线渲染。
 
-## 六个作业区，三座中继
+## 02　首领的外壳，玩家的目标
 
-![关卡开场与三机编队，离线场景摆放](docs/img/first-wing.jpg)
+[![Hermit crab · 18-node relay rig](media/relay-rig.jpg)](https://huangxin-design.github.io/the-sea-says-no/#model/carrier)
 
-当前版本的碎屏场。右方的裂线蛛逼你离开掩体，左上方的断翼鳐把酸液投向落点。上图采用关卡坐标和 Blender 离线布置。
+这只首领有两套轮廓。下面是活着的蟹，上面是能开火的废港。重钳制造贴地浪，双盘撒下浮雷，狂暴时主炮横扫。脚边还有抢修、放电和冰冻三种幼蟹。打身体也有效，想尽快停火，瞄准亮起的中继。
 
-![从单机到侧翼，点击查看 66 个驻点](docs/img/route.jpg)
+[**拖动滑杆拆开 18 个节点 ↗**](https://huangxin-design.github.io/the-sea-says-no/#model/carrier)　·　[本体](https://huangxin-design.github.io/the-sea-says-no/#model/leviathan)　·　[电子背壳](https://huangxin-design.github.io/the-sea-says-no/#model/carapace)　·　[液压钳](https://huangxin-design.github.io/the-sea-says-no/#model/crusher)　·　[机械幼蟹](https://huangxin-design.github.io/the-sea-says-no/#model/brood)
 
-## 七种武器只能带走两把
+<details>
+<summary><b>展开 25 件原始部件的游戏版图鉴</b></summary>
 
-![武器近景与换弹机构](docs/img/reload.jpg)
+[![25 assets](media/inventory.jpg)](workshop/assets.md)
 
-[拆看机匣](docs/img/arsenal.jpg)　·　[后坐轨迹](docs/img/handling.jpg)　·　[开镜视野](docs/img/sights.jpg)　·　[不同元素的命中](docs/img/muzzle.jpg)　·　[受击反馈](docs/img/damage.jpg)
+11 件生物与机体，7 件枪身与模组，7 件港机与道具。图鉴用减面后的模型渲染。每件都有原始提示词、GLB、FBX、贴图和 UE 资产路径。
 
-## 创作分工
+</details>
 
-**huangxin-design** 决定环保主题、第一人称玩法、怪物分工、枪械手感和关卡节奏，提供视觉参考与试玩反馈，录制实机素材。Tripo 生成三维初模。AI 辅助完成脚本建模、材质加工、C++ 逻辑、离线测试、插画、音效与资料整理。Git 中的 game 目录用于浏览程序与工具源码，构建还需要工程内容资源。
+## 03　先看泥模，再看蓝漆
+
+[![Shield guard · Clay, base colour, PBR and texture channels](media/guard-finish.jpg)](https://huangxin-design.github.io/the-sea-says-no/#lab/guard)
+
+盾牌手的提示词里，特意留出两侧平整的安装位。Tripo 只生成机体。旋翼、防盾和守护行为在后续装配与逻辑中完成。对照图的三栏使用同一个减面模型和机位，便于判断蓝漆、金属反光和凹槽各自贡献了什么。
+
+| 工序 | 制作决定 | 可核对的原件 |
+| --- | --- | --- |
+| Tripo H3.5 | 分件定义轮廓、结构和装配留口，保留 25 份文字输入与输出 |  [盾手制作单](https://huangxin-design.github.io/the-sea-says-no/#process/guard) |
+| Blender | 按设计尺寸匹配轴向和枢轴，保护边界减面，再回查原始网格烘焙遮蔽 | [RebakeTripo.py](game/SourceArt/Workbench/RebakeTripo.py) |
+| Unreal Engine | 导入 FBX 及底色、ORM 和法线，分开驱动可动部件 | [Rigging.cpp](game/Source/Dock07Run/Rigging.cpp) |
+
+**1,638,898 → 388,482** 个三角面，减少 **76.3%**。统计只覆盖这 25 件部件。
+
+[37 个交互模型图鉴](workshop/assets.md)　·　[减面与烘焙记录](workshop/surface.md)　·　[111 张透明 PNG](https://huangxin-design.github.io/the-sea-says-no/files.html#studio)　·　[原始模型和贴图](https://huangxin-design.github.io/the-sea-says-no/files.html#assets)
+
+## 04　码头本身就是一件武器
+
+[![Four port cutaway models](media/coast.jpg)](https://huangxin-design.github.io/the-sea-says-no/#map)
+
+碎屏场里，正前方的电视机先吸引你的视线。右边传来金属爪声，左上方的断翼鳐开始俯冲。你可以往高处退，也可以等它们钻进黄棚，松开瞄准，按 **E** 让破碎机反冲。
+
+R6.1 把 **22 台主力和 44 台侧翼** 放进六段相连的场地。每个区域分别限制接战数和同时起手的数量。海堤上的寄居蟹和它放出的幼蟹另计。
+
+[![Gate 07 · Prototype and baked paint](docs/gallery/gate-study.jpg)](docs/gallery/gate-study.jpg)
+
+同一处 07 号入口的两轮布景。门牌上的白字在钢板接缝处断开，地面箭头也会随水泥板磨损。
+
+[对照最初的美术参考](docs/gallery/reference.jpg)　·　[07 号门剖面](https://huangxin-design.github.io/the-sea-says-no/#model/port-4)　·　[66 个驻点](docs/img/route.jpg)　·　[逐区地图与广播](https://huangxin-design.github.io/the-sea-says-no/#map)
+
+## 05　带哪两把枪下一个船坞
+
+[![Seven weapons, feed systems and P8 slide assembly](media/weapons.jpg)](https://huangxin-design.github.io/the-sea-says-no/#guns)
+
+试试给铆钉 P8 留最后一发，按 **R** 换匣。再把它打空。第二次，滑套挂住，弹匣到位，最后多出一下清脆的闭锁声。换到 T9，斜着插入的是电芯。换到 F6，先关掉罐阀。
+
+[拆开 P8](https://huangxin-design.github.io/the-sea-says-no/#model/arm-p8)　·　[试听开火、换弹与命中](https://huangxin-design.github.io/the-sea-says-no/#gun/p8)　·　[各型号和路线](workshop/field.md)　·　[换弹动作](docs/img/reload.jpg)　·　[后坐轨迹](docs/img/handling.jpg)　·　[弹着效果](docs/img/muzzle.jpg)
+
+## 06　行动结束，海洋退运处开出回执
+
+[![Example of the recovery and animal rescue receipt](docs/gallery/receipt.jpg)](game/Source/Dock07Run/Shore.cpp)
+
+回收电池和拆解武器按件记账。前三节废电池给三扇放生闸供电，过滤潮池还有一条鱼。换枪不会重复计数。上图为结算界面样张，数字随本次行动改变。
+
+| 署名与分工 | 实际负责的工作 |
+| --- | --- |
+| [**huangxin-design**](https://github.com/huangxin-design) | 提出电子垃圾与海洋救援主题，确定视觉方向、战斗取舍、武器手感和敌人分工。亲自试玩、反馈并录制画面。 |
+| **Tripo H3.5** | 依据原创文字生成 25 件带材质的三维初模。 |
+| **AI 辅助制作** | 方案推敲、插画、Blender 加工脚本、材质烘焙、UE C++、离线校验、剪辑与展台。Sound 辅助制作广播和部分音效。 |
+
+[完整分工及权利说明](CREDITS.md)　·　[工程代码](game/Source/Dock07Run)　·　[制作脚本](game/SourceArt/Workbench)　·　[测试文件](game/Tests)
+
+---
+
+### 到你接班了
+
+**[下载 Windows x64 试玩包 · 1.11 GB](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip)**　　[下载 UE 工程与原件](https://huangxin-design.github.io/the-sea-says-no/files.html)　　[还原步骤](workshop/restore.md)　　[Release ↗](https://github.com/huangxin-design/the-sea-says-no/releases/tag/v0.6.0-r6.1)
+
+试玩只需 Windows ZIP。完整解压后手动打开 `Dock07_Windows/Dock07Run.exe`。Git 树可直接浏览源码和展台，UE 地图及大体积资产在 Releases 分包提供。
+
+试玩、实机成片、UE 核心工程和原始模型已就绪。早期制作档案正在分批上传，下载目录会标出尚未开放的文件。

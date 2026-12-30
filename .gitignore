@@ -10,3 +10,4 @@
 *.sln
 *.pdb
 .DS_Store
+/retrieved/

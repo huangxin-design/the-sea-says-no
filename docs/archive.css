@@ -1,0 +1,49 @@
+.wrap,.rail{max-width:1120px}
+#record{padding:62px 0 28px}
+#record h1{font-weight:900;font-size:clamp(38px,4.8vw,68px);line-height:1.16;letter-spacing:-.035em}
+#record p{max-width:730px;color:#cad0d1;margin-top:19px;font-size:17px}
+#summary{padding:12px 0 0;font:600 14px var(--mono);color:var(--teal);line-height:1.75}
+.finder{display:flex;align-items:center;gap:18px}
+#query{font-size:17px;flex:1;min-width:0;padding:13px 18px;border:1px solid #495961;background:#172731}
+#clear{font-size:15px;color:var(--acid)}
+.subtitle{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.downloadtabs{padding:17px 0 34px}
+.subtitle h2,.howto h2{font-size:29px}
+#match{font-size:14px;color:var(--teal)}
+#note{font-size:15px;color:#b9c3c8;margin-top:12px}
+#files{margin-top:20px;border-top:3px solid var(--acid)}
+article{padding:22px 1px;border-bottom:1px solid var(--rule)}
+article>div{display:flex;gap:14px;justify-content:space-between;align-items:center}
+article>div>div{min-width:0}
+article h3{font-size:18px;line-height:1.55}
+article h3,article small{overflow-wrap:anywhere}
+article small{font-size:13px}
+article a.primary,article .pending{font:700 14px var(--mono);padding:15px 17px}
+.pending{border:1px dashed var(--rule);color:#adc2c9;white-space:nowrap}
+article summary{font-size:13px;cursor:pointer;color:var(--teal);display:list-item}
+article details{margin-top:9px}
+.codes{font:13px var(--mono);color:var(--soft);padding:8px 0}
+.hash{display:flex;flex-wrap:wrap;gap:12px;padding:7px 0}
+.hash code{overflow-wrap:anywhere;color:#e3e4de}
+.hash button{font-weight:700;color:var(--acid)}
+.paths{background:#0d141c;max-height:325px;overflow:auto;padding:10px;scrollbar-color:#517081 #0e1a25}
+.paths li{display:flex;align-items:center;justify-content:space-between;gap:6px;list-style:none;padding:7px 10px;border-bottom:1px solid #24313a;font-size:13px}
+.paths span{color:#dfe9e7;overflow-wrap:anywhere}
+.paths li b{font-weight:500;color:#8eaaa9;white-space:nowrap}
+.howto{margin-top:56px;padding:35px;background:#eee7d5;color:var(--ink);line-height:1.75}
+.howto p{margin:14px 0}
+pre{background:#162732;color:#f9ce56;font-size:14px;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.refs{display:flex;flex-wrap:wrap;gap:18px;color:#086156;font-weight:bold;font-size:15px}
+.empty{padding:32px 0;color:var(--soft)}
+@media(max-width:660px){
+ #record{padding:34px 0 18px}
+ #record p{font-size:15px}
+ .downloadtabs{gap:5px}
+ .downloadtabs button{font-size:13px;padding:7px 11px}
+ article>div{align-items:flex-start;gap:11px}
+ article h3{font-size:16px}
+ article small{font-size:12px}
+ article a.primary,article .pending{font-size:13px;padding:12px 13px}
+ .howto{padding:23px}
+ .howto h2,.subtitle h2{font-size:24px}
+}

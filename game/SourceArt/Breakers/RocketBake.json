@@ -1,0 +1,65 @@
+{
+  "basis": {
+    "hardened": [],
+    "uv16": 18,
+    "uv32": 0,
+    "min_axis": 0.9999997615814209,
+    "corners": 45600
+  },
+  "name": "SM_B_Rocket_Frame",
+  "group": "Rocket",
+  "cell": 0,
+  "source": "dock07-rocket-c4f86232",
+  "original": 66552,
+  "reduced": 15200,
+  "triangles_saved_pct": 77.16,
+  "rays": 364032,
+  "radius": 0.05254,
+  "boundary_before": 3937,
+  "boundary_after": 3937,
+  "uv_min": [
+    0.0,
+    0.0
+  ],
+  "uv_max": [
+    1.0,
+    1.0
+  ],
+  "dimensions": [
+    0.18658766150474548,
+    0.6646854281425476,
+    0.31699177622795105
+  ],
+  "center": [
+    0.047614019364118576,
+    0.19815728068351746,
+    -0.2235022634267807
+  ],
+  "ao": [
+    0.13,
+    0.7159,
+    0.934,
+    1.0,
+    1.0
+  ],
+  "dist_percent": [
+    0.0,
+    0.07596,
+    0.1026,
+    0.13899
+  ],
+  "emissivePixels": 7754,
+  "meanRoughness": 0.5246,
+  "dimensionsPx": [
+    2048,
+    2048
+  ],
+  "sourcePx": [
+    4096,
+    4096
+  ],
+  "normal": "DirectX",
+  "id": "H35-Rocket",
+  "glb_sha256": "083f1c7cac6af7dd004206ebdf83e79c38231d56264883e77738483e162c009a",
+  "fbx_sha256": "c7a319f642b853fc5755a941dafaccee586fcd872cced2063accff507674ec8e"
+}

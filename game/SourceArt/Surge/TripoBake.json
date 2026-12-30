@@ -1,0 +1,763 @@
+{
+  "totals": {
+    "original": 1097106,
+    "reduced": 243264,
+    "rays": 2417880,
+    "reduction_pct": 77.83,
+    "cost": 800
+  },
+  "parts": {
+    "SM_T_Guard": {
+      "name": "SM_T_Guard",
+      "group": "Crew",
+      "cell": 0,
+      "source": "dock07-guard-e605da10",
+      "original": 61464,
+      "reduced": 14948,
+      "triangles_saved_pct": 75.68,
+      "rays": 146840,
+      "radius": 0.11534,
+      "boundary_before": 6287,
+      "boundary_after": 6287,
+      "uv_min": [
+        0.001953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.998046875
+      ],
+      "dimensions": [
+        1.4625635147094727,
+        1.339672565460205,
+        1.4659196138381958
+      ],
+      "center": [
+        0.00128173828125,
+        0.03803291916847229,
+        0.03342622518539429
+      ],
+      "ao": [
+        0.13,
+        0.2663,
+        0.7559,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.09141,
+        0.38775,
+        2.18929
+      ],
+      "id": "H35-Guard",
+      "glb_sha256": "e831087b3c91768fdd2f08cdd918d2da460027a8616e7725f892d7467d08b234",
+      "fbx_sha256": "afdb97e72c13d750aafa4c78780ded7ea054ac674c61d139afef4c8e3139f039"
+    },
+    "SM_T_Spire": {
+      "name": "SM_T_Spire",
+      "group": "Crew",
+      "cell": 1,
+      "source": "dock07-spire-516ca2c2",
+      "original": 63704,
+      "reduced": 12200,
+      "triangles_saved_pct": 80.85,
+      "rays": 121320,
+      "radius": 0.12877,
+      "boundary_before": 4094,
+      "boundary_after": 4094,
+      "uv_min": [
+        0.501953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.998046875
+      ],
+      "dimensions": [
+        0.6374162435531616,
+        0.6838414669036865,
+        1.6305627822875977
+      ],
+      "center": [
+        0.00029186904430389404,
+        -0.12297835946083069,
+        -0.2374277412891388
+      ],
+      "ao": [
+        0.13,
+        0.5826,
+        0.8891,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.0854,
+        0.14154,
+        0.23375
+      ],
+      "id": "H35-Spire",
+      "glb_sha256": "6528f1b759be8abdc89a75c657c7efe38a61c6b7b3d266835b94e09d2f85e8b6",
+      "fbx_sha256": "252d4e7be24d3fe452743f85bd8f580f71422c8e1f2106c5383409178094eb25"
+    },
+    "SM_T_Spider": {
+      "name": "SM_T_Spider",
+      "group": "Crew",
+      "cell": 2,
+      "source": "dock07-spider-c97408b8",
+      "original": 63288,
+      "reduced": 13696,
+      "triangles_saved_pct": 78.36,
+      "rays": 135560,
+      "radius": 0.08137,
+      "boundary_before": 5899,
+      "boundary_after": 5899,
+      "uv_min": [
+        0.001953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.498046875
+      ],
+      "dimensions": [
+        0.8982483148574829,
+        1.0293850898742676,
+        0.5661947727203369
+      ],
+      "center": [
+        0.003309309482574463,
+        0.029692530632019043,
+        -0.005597397685050964
+      ],
+      "ao": [
+        0.13,
+        0.454,
+        0.7888,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.11701,
+        0.42261,
+        1.58401
+      ],
+      "id": "H35-Spider",
+      "glb_sha256": "4058e374e20cf374f32b6f4e48676feefd18b3fb2de54a4bb2f886b2b51b845a",
+      "fbx_sha256": "17074529e243be7638c57263809d71944f0be90cf10d2744af3f897245c69403"
+    },
+    "SM_T_Carapace": {
+      "name": "SM_T_Carapace",
+      "group": "Wreck",
+      "cell": 1,
+      "source": "dock07-carapace-ea3fad8e",
+      "original": 122234,
+      "reduced": 30750,
+      "triangles_saved_pct": 74.84,
+      "rays": 306380,
+      "radius": 0.62015,
+      "boundary_before": 7626,
+      "boundary_after": 7626,
+      "uv_min": [
+        0.501953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.998046875
+      ],
+      "dimensions": [
+        7.243853569030762,
+        7.855622291564941,
+        7.530329704284668
+      ],
+      "center": [
+        0.44192659854888916,
+        1.6509124040603638,
+        4.763514995574951
+      ],
+      "ao": [
+        0.13,
+        0.5049,
+        0.8155,
+        0.9928,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.13852,
+        0.18285,
+        0.26806
+      ],
+      "id": "H35-Carapace",
+      "glb_sha256": "1e925c1c4ce3e4c645ca396eafdfa09d71aa461567dcb6062b80a97b4224b4e6",
+      "fbx_sha256": "a98ca3cc1179a6abcd45aced9d8cb62a571016274b1a05fe1b4c8b530693ec40"
+    },
+    "SM_T_Scout": {
+      "name": "SM_T_Scout",
+      "group": "Crew",
+      "cell": 3,
+      "source": "dock07-scout-712139a9",
+      "original": 56354,
+      "reduced": 10600,
+      "triangles_saved_pct": 81.19,
+      "rays": 105760,
+      "radius": 0.08216,
+      "boundary_before": 4342,
+      "boundary_after": 4342,
+      "uv_min": [
+        0.501953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.498046875
+      ],
+      "dimensions": [
+        0.9345499277114868,
+        1.035846471786499,
+        0.8149043917655945
+      ],
+      "center": [
+        0.0001742541790008545,
+        0.013792663812637329,
+        0.041236311197280884
+      ],
+      "ao": [
+        0.13,
+        0.5102,
+        0.9077,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.1496,
+        0.35437,
+        0.98366
+      ],
+      "id": "H35-Scout",
+      "glb_sha256": "147c2db654e54fe5a0e59346fc521f8299f52a214fa833e9e03f61bcd23f3147",
+      "fbx_sha256": "77be7386e36b8f44a3d6669de494c9fb9158229669fca644167f27da3d29c4aa"
+    },
+    "SM_T_Mill": {
+      "name": "SM_T_Mill",
+      "group": "Cable",
+      "cell": 0,
+      "source": "dock07-mill-1c4a3269",
+      "original": 61324,
+      "reduced": 15200,
+      "triangles_saved_pct": 75.21,
+      "rays": 151120,
+      "radius": 0.13983,
+      "boundary_before": 5404,
+      "boundary_after": 5404,
+      "uv_min": [
+        0.001953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.998046875
+      ],
+      "dimensions": [
+        1.416844367980957,
+        1.7685242891311646,
+        1.421633243560791
+      ],
+      "center": [
+        -0.0006369352340698242,
+        0.0007378458976745605,
+        0.0101834237575531
+      ],
+      "ao": [
+        0.13,
+        0.5148,
+        0.8748,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.17892,
+        0.30067,
+        0.58185
+      ],
+      "id": "H35-Mill",
+      "glb_sha256": "bfacad360758e42f7c62693e7e77f243f7101429d9b4b03772135af84538311f",
+      "fbx_sha256": "e2ba2f2c3874f900b4bba9c52d35b3d26f8746cd03d77c6198f417580b95512a"
+    },
+    "SM_T_Ray": {
+      "name": "SM_T_Ray",
+      "group": "Cable",
+      "cell": 1,
+      "source": "dock07-ray-edb8ad31",
+      "original": 74882,
+      "reduced": 15500,
+      "triangles_saved_pct": 79.3,
+      "rays": 154800,
+      "radius": 0.12403,
+      "boundary_before": 4256,
+      "boundary_after": 4256,
+      "uv_min": [
+        0.501953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.998046875
+      ],
+      "dimensions": [
+        1.5694894790649414,
+        1.3834683895111084,
+        0.5555589199066162
+      ],
+      "center": [
+        -0.0015825331211090088,
+        -0.03891262412071228,
+        0.004648759961128235
+      ],
+      "ao": [
+        0.13,
+        0.6881,
+        0.9447,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.06726,
+        0.10221,
+        0.14592
+      ],
+      "id": "H35-Ray",
+      "glb_sha256": "b83d61e2410ffb1d3ddf2a7e74975144877be1ab92a6fb46eacbdee7b199fe60",
+      "fbx_sha256": "693332813c86c365d2a0c559da0ad6d1adf2b9ce87554f2b121c312f02d98869"
+    },
+    "SM_T_Pump": {
+      "name": "SM_T_Pump",
+      "group": "Cable",
+      "cell": 3,
+      "source": "dock07-pump-601e380a",
+      "original": 63136,
+      "reduced": 13026,
+      "triangles_saved_pct": 79.37,
+      "rays": 128860,
+      "radius": 0.09243,
+      "boundary_before": 5729,
+      "boundary_after": 5729,
+      "uv_min": [
+        0.501953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.498046875
+      ],
+      "dimensions": [
+        0.7275004386901855,
+        0.9621586799621582,
+        1.1761099100112915
+      ],
+      "center": [
+        -0.0007559806108474731,
+        -0.00016714632511138916,
+        0.5966227650642395
+      ],
+      "ao": [
+        0.13,
+        0.5086,
+        0.8446,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.11387,
+        0.47266,
+        2.24569
+      ],
+      "id": "H35-Pump",
+      "glb_sha256": "2dc36c4fbb9d94e6352106b2637a62a3eeebefd3bf1ac862fc2dfdf7a04693f6",
+      "fbx_sha256": "cbc14a65309566f8239faae8b6f0b62291a65b34e26619e550ec6cb16a317db2"
+    },
+    "SM_T_Leviathan": {
+      "name": "SM_T_Leviathan",
+      "group": "Wreck",
+      "cell": 0,
+      "source": "dock07-leviathan-fa2e9b2b",
+      "original": 143798,
+      "reduced": 35700,
+      "triangles_saved_pct": 75.17,
+      "rays": 355120,
+      "radius": 0.92667,
+      "boundary_before": 9750,
+      "boundary_after": 9750,
+      "uv_min": [
+        0.001953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.998046875
+      ],
+      "dimensions": [
+        11.751581192016602,
+        5.694582939147949,
+        5.350497245788574
+      ],
+      "center": [
+        0.0010051727294921875,
+        -0.7131060361862183,
+        2.129457473754883
+      ],
+      "ao": [
+        0.13,
+        0.3568,
+        0.7461,
+        0.9883,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.07153,
+        0.09417,
+        0.15327
+      ],
+      "id": "H35-Leviathan",
+      "glb_sha256": "e2c8395fea807f394b6eeef9746094fc683a665275a7c491f675be281597c43c",
+      "fbx_sha256": "af7fe0464be3a54d87d65bad605166dbbdf55cfede6a3fae5c95f95d718429f0"
+    },
+    "SM_T_Crusher": {
+      "name": "SM_T_Crusher",
+      "group": "Wreck",
+      "cell": 2,
+      "source": "dock07-crusher-cf6c6f80",
+      "original": 79890,
+      "reduced": 17800,
+      "triangles_saved_pct": 77.72,
+      "rays": 177600,
+      "radius": 0.38173,
+      "boundary_before": 5134,
+      "boundary_after": 5134,
+      "uv_min": [
+        0.001953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.498046875
+      ],
+      "dimensions": [
+        2.439885139465332,
+        4.828921794891357,
+        4.023673057556152
+      ],
+      "center": [
+        -5.751848220825195e-05,
+        -1.6302562952041626,
+        -0.052836477756500244
+      ],
+      "ao": [
+        0.13,
+        0.5118,
+        0.8439,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.13771,
+        0.19932,
+        0.27145
+      ],
+      "id": "H35-Crusher",
+      "glb_sha256": "78fc9fe24726ad9fa53adc5125a0ae3ab575ad3e988a392b5dbf77e84ff83173",
+      "fbx_sha256": "e1f64a44648f76f85a11b671c79ee565c9f93dd8f4601e05fd0a5ab916e5e340"
+    },
+    "SM_T_Brood": {
+      "name": "SM_T_Brood",
+      "group": "Cable",
+      "cell": 2,
+      "source": "dock07-brood-8e80e2b1",
+      "original": 55262,
+      "reduced": 12148,
+      "triangles_saved_pct": 78.02,
+      "rays": 120160,
+      "radius": 0.06091,
+      "boundary_before": 5275,
+      "boundary_after": 5275,
+      "uv_min": [
+        0.001953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.498046875
+      ],
+      "dimensions": [
+        0.7684931755065918,
+        0.5589089393615723,
+        0.48588132858276367
+      ],
+      "center": [
+        0.0028999149799346924,
+        0.000674322247505188,
+        -0.01994066685438156
+      ],
+      "ao": [
+        0.13,
+        0.4637,
+        0.8283,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.13365,
+        0.4775,
+        1.00664
+      ],
+      "id": "H35-Brood",
+      "glb_sha256": "78ce576ab3267d13bdac8b30288106edc981373de20e8edb7fae654c16cd8c00",
+      "fbx_sha256": "b43da7c8767304fc63bd852ac96b0cf5b5eba7290592440a3b7c96c362d118be"
+    },
+    "SM_T_K7": {
+      "name": "SM_T_K7",
+      "group": "Wreck",
+      "cell": 3,
+      "source": "dock07-k7-b7ef3b47",
+      "original": 46956,
+      "reduced": 10778,
+      "triangles_saved_pct": 77.05,
+      "rays": 107060,
+      "radius": 0.01106,
+      "boundary_before": 4623,
+      "boundary_after": 4623,
+      "uv_min": [
+        0.501953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.498046875
+      ],
+      "dimensions": [
+        0.07022308558225632,
+        0.13953033089637756,
+        0.11095262318849564
+      ],
+      "center": [
+        -0.0002691783010959625,
+        0.00023483484983444214,
+        -2.4612993001937866e-05
+      ],
+      "ao": [
+        0.13,
+        0.4279,
+        0.8185,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.09041,
+        0.36601,
+        1.85767
+      ],
+      "id": "H35-K7",
+      "glb_sha256": "37c3a543744950aef0ca25cc2a5ad5c036bf6e154ee1d1a3e793f2068e247ed2",
+      "fbx_sha256": "d4d0a1cc8b69a58d98ccee3e7dc19091905d9b5f1e5a2a6cdf7d346515fab58d"
+    },
+    "SM_T_Choke": {
+      "name": "SM_T_Choke",
+      "group": "Mods",
+      "cell": 0,
+      "source": "dock07-choke-cbe4a7bc",
+      "original": 51016,
+      "reduced": 10332,
+      "triangles_saved_pct": 79.75,
+      "rays": 102840,
+      "radius": 0.01841,
+      "boundary_before": 4518,
+      "boundary_after": 4518,
+      "uv_min": [
+        0.001953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.998046875
+      ],
+      "dimensions": [
+        0.06392785906791687,
+        0.2324497103691101,
+        0.11323444545269012
+      ],
+      "center": [
+        1.8600374460220337e-05,
+        0.0005538761615753174,
+        7.508881390094757e-05
+      ],
+      "ao": [
+        0.13,
+        0.565,
+        0.8917,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.09147,
+        0.33719,
+        1.65492
+      ],
+      "id": "H35-Choke",
+      "glb_sha256": "9370fd0b9702d8c69fe837e4e49aa508bbc0f42fa6026048e808b30778a0f4e9",
+      "fbx_sha256": "ddce551138f562fa4580a28a7921f922830aa6e3f9aa595908e6e5732b968a78"
+    },
+    "SM_T_Survey": {
+      "name": "SM_T_Survey",
+      "group": "Mods",
+      "cell": 1,
+      "source": "dock07-survey-9f3fe26f",
+      "original": 51496,
+      "reduced": 8116,
+      "triangles_saved_pct": 84.24,
+      "rays": 80840,
+      "radius": 0.01928,
+      "boundary_before": 3569,
+      "boundary_after": 3569,
+      "uv_min": [
+        0.501953125,
+        0.501953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.998046875
+      ],
+      "dimensions": [
+        0.06865270435810089,
+        0.24320527911186218,
+        0.07028932124376297
+      ],
+      "center": [
+        -0.0003847014158964157,
+        -0.0005864426493644714,
+        -0.0005505010485649109
+      ],
+      "ao": [
+        0.13,
+        0.5205,
+        0.864,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.07097,
+        0.34432,
+        1.21857
+      ],
+      "id": "H35-Survey",
+      "glb_sha256": "b532ca5b8a7c715845e73e16e8c1c227804e83361d25764ff9e34ccdbb08d81a",
+      "fbx_sha256": "f9af20cdfa363ab842542561b89a0941edcc2ef528c6fbeb4d2b3a89ffbd9c38"
+    },
+    "SM_T_Inductor": {
+      "name": "SM_T_Inductor",
+      "group": "Mods",
+      "cell": 2,
+      "source": "dock07-inductor-8ea0d6e0",
+      "original": 51668,
+      "reduced": 10788,
+      "triangles_saved_pct": 79.12,
+      "rays": 107360,
+      "radius": 0.01928,
+      "boundary_before": 4739,
+      "boundary_after": 4739,
+      "uv_min": [
+        0.001953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.498046875,
+        0.498046875
+      ],
+      "dimensions": [
+        0.0795341432094574,
+        0.24400000274181366,
+        0.08506161719560623
+      ],
+      "center": [
+        -0.0005153864622116089,
+        0.0,
+        0.0005309320986270905
+      ],
+      "ao": [
+        0.13,
+        0.4143,
+        0.8166,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.09643,
+        0.38177,
+        1.92572
+      ],
+      "id": "H35-Inductor",
+      "glb_sha256": "6b75a5f5b3be98e7439a0d691bcc0b406ded6bc49e10e7581de4b09610534d2e",
+      "fbx_sha256": "b52fc9bfabfbd00e749d994e07f176dfa9438e6fd4ec2fa66d265697ede31c0d"
+    },
+    "SM_T_Radiator": {
+      "name": "SM_T_Radiator",
+      "group": "Mods",
+      "cell": 3,
+      "source": "dock07-radiator-5e27fc8a",
+      "original": 50634,
+      "reduced": 11682,
+      "triangles_saved_pct": 76.93,
+      "rays": 116260,
+      "radius": 0.01264,
+      "boundary_before": 5076,
+      "boundary_after": 5076,
+      "uv_min": [
+        0.501953125,
+        0.001953125
+      ],
+      "uv_max": [
+        0.998046875,
+        0.498046875
+      ],
+      "dimensions": [
+        0.16033414006233215,
+        0.08143101632595062,
+        0.08465522527694702
+      ],
+      "center": [
+        0.00016725435853004456,
+        8.870474994182587e-05,
+        0.0001062341034412384
+      ],
+      "ao": [
+        0.13,
+        0.387,
+        0.7623,
+        1.0,
+        1.0
+      ],
+      "dist_percent": [
+        0.0,
+        0.13819,
+        0.3979,
+        1.38281
+      ],
+      "id": "H35-Radiator",
+      "glb_sha256": "6703e5ffc64a47fc2a41dd617087d5ce447bb453fabc81e446b50c696739b1b8",
+      "fbx_sha256": "9b919ad2c3a22dd990a2feb5db1c12f977c363a5ab9b451ba027286c34efade5"
+    }
+  }
+}

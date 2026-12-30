@@ -1,0 +1,25 @@
+{
+  "size": 2048,
+  "triangles": 6724,
+  "bounds": [
+    0.00032670542714186013,
+    0.9996729493141174
+  ],
+  "zero_uv": 0,
+  "summed_area": 0.7798391661681288,
+  "filled_centres": 3269885,
+  "filled_percent": 77.96,
+  "multiple_centres": 0,
+  "pair_candidates": 7694,
+  "overlap_pairs": 0,
+  "examples": [],
+  "axis_tolerance": 1e-13,
+  "ao_percentiles": [
+    0.0,
+    0.0,
+    131.0,
+    255.0,
+    255.0
+  ],
+  "occupied_ao_sigma": 109.682
+}

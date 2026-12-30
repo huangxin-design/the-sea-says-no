@@ -1,0 +1,627 @@
+{
+  "brood": {
+    "name": [
+      "机械幼蟹",
+      "Crab drone"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. An ominous compact flat crab robot torso made from a battered vermilion power supply, very wide chitinous armored shell, black rubber seam, chalk white mandible tips, two small round black eye stalks fixed to front. A salvaged brass energy port recessed into the flat top, battery clamps on both sides. Body shell only, no walking legs, no arms, no large claws. This is an actual machine not a toy.",
+    "face_limit": 56000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-brood-8e80e2b1/model.glb",
+    "raw_sha256": "78ce576ab3267d13bdac8b30288106edc981373de20e8edb7fae654c16cd8c00",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Brood.fbx",
+    "fbx_sha256": "b43da7c8767304fc63bd852ac96b0cf5b5eba7290592440a3b7c96c362d118be",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Brood.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "f8254862b334e37ec59f6fa10b0f93ce5d03803c8d45e1661d4d13c821e49cc6",
+    "material": "Surge/T_S_Cable",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 55262,
+    "triangles": 12148,
+    "ao": 120160
+  },
+  "mill": {
+    "name": [
+      "绞线兽",
+      "Winch beast"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. Compact squat industrial magnetic mooring winch robot core. Torn red enamel main housing with a wide bright amber horizontal slit and broken white hazard stripes. Visible iron cable spool high on the back, massive toothed jaw at bottom front, black reinforced rubber lower body. Body alone, no wheels, no projecting side parts or limbs.",
+    "face_limit": 64000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-mill-1c4a3269/model.glb",
+    "raw_sha256": "bfacad360758e42f7c62693e7e77f243f7101429d9b4b03772135af84538311f",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Mill.fbx",
+    "fbx_sha256": "e2ba2f2c3874f900b4bba9c52d35b3d26f8746cd03d77c6198f417580b95512a",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Mill.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "eacf25a45e07fdac7e487c220beb45e492a690023745912cec32b6c8ad5b76c0",
+    "material": "Surge/T_S_Cable",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 61324,
+    "triangles": 15200,
+    "ao": 151120
+  },
+  "pump": {
+    "name": [
+      "泄压泵组",
+      "Pressure pump"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. One waist-high portable pneumatic marine pump for a salvage dock, cracked round analog pressure gauge at top, curved thick black hoses looped tight around a heavy golden yellow rounded steel compressor housing, exposed blue valve wheel and vent pipes, rusted skids, clear silhouette. No external floor or platform.",
+    "face_limit": 64000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-pump-601e380a/model.glb",
+    "raw_sha256": "2dc36c4fbb9d94e6352106b2637a62a3eeebefd3bf1ac862fc2dfdf7a04693f6",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Pump.fbx",
+    "fbx_sha256": "cbc14a65309566f8239faae8b6f0b62291a65b34e26619e550ec6cb16a317db2",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Pump.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "7482da6a7e3ef086031c62164b779a650aed058d6a85330a99d4e82cf8ecf613",
+    "material": "Surge/T_S_Cable",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 63136,
+    "triangles": 13026,
+    "ao": 128860
+  },
+  "ray": {
+    "name": [
+      "断翼鳐",
+      "Broken-wing ray"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. Manta ray shaped gliding machine made of discarded flat folded solar panels. Flat, wide, swept triangular chipped metal wings, lime green glass corrosive coolant reservoirs along a narrow central steel body, single small glowing chartreuse lens at the front, visible rivets. Broad black panel fins. Machine only, no propellers, no tail whip, no organic tissue.",
+    "face_limit": 76000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-ray-edb8ad31/model.glb",
+    "raw_sha256": "b83d61e2410ffb1d3ddf2a7e74975144877be1ab92a6fb46eacbdee7b199fe60",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Ray.fbx",
+    "fbx_sha256": "693332813c86c365d2a0c559da0ad6d1adf2b9ce87554f2b121c312f02d98869",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Ray.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "a80b3ff50a2a1a8ef44ad2f4c664f7e362ebf23a622a126c61099bdaf6e5c9d9",
+    "material": "Surge/T_S_Cable",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 74882,
+    "triangles": 15500,
+    "ao": 154800
+  },
+  "guard": {
+    "name": [
+      "盾牌手",
+      "Shield guard"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. Compact hulking armored flying security chassis built from an armored transformer. Front view, chest wider than high, one recessed round blue glass signal lamp in the exact front center, thick scuffed cobalt blue flank plating, exposed radiator fins, small warning chevrons. Chassis alone with flat side sockets for separate rotors, no shield, no wings, no limbs.",
+    "face_limit": 64000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-guard-e605da10/model.glb",
+    "raw_sha256": "e831087b3c91768fdd2f08cdd918d2da460027a8616e7725f892d7467d08b234",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Guard.fbx",
+    "fbx_sha256": "afdb97e72c13d750aafa4c78780ded7ea054ac674c61d139afef4c8e3139f039",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Guard.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "d92804892987b47c8925b8e84eb0c529d831cb4a6c20f52fa65da6dfa5b47158",
+    "material": "Surge/T_S_Crew",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 61464,
+    "triangles": 14948,
+    "ao": 146840
+  },
+  "scout": {
+    "name": [
+      "CRT 侦察机",
+      "CRT scout"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. Small boxy 1980s beige cathode ray tube computer monitor robot head. Black convex screen facing forward crossed by a thin glowing amber horizontal scan line, little chips in the glass, thick industrial metal corner protectors, screw heads, deep cooling fins underneath, exposed aged cream plastic back with vents. Heavy practical salvage tech, no stand, no limbs, no propellers.",
+    "face_limit": 64000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-scout-712139a9/model.glb",
+    "raw_sha256": "147c2db654e54fe5a0e59346fc521f8299f52a214fa833e9e03f61bcd23f3147",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Scout.fbx",
+    "fbx_sha256": "77be7386e36b8f44a3d6669de494c9fb9158229669fca644167f27da3d29c4aa",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Scout.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "591bcaa9549ccdae10a319ba7664d7a8b950510a4ddc425a3e21d288e8c511c5",
+    "material": "Surge/T_S_Crew",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 56354,
+    "triangles": 10600,
+    "ao": 105760
+  },
+  "spider": {
+    "name": [
+      "裂线蛛",
+      "Wire spider"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. Dense oblong armored abdomen chassis of a mechanical ambush spider made out of an old portable cassette deck. Low squat overhead armor, broad industrial burnt orange segmented hood, black rubber perimeter, small red front optical sensor, copper top heat vent, eight recessed sockets for legs. Body core alone without any legs, jaws or base.",
+    "face_limit": 64000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-spider-c97408b8/model.glb",
+    "raw_sha256": "4058e374e20cf374f32b6f4e48676feefd18b3fb2de54a4bb2f886b2b51b845a",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Spider.fbx",
+    "fbx_sha256": "17074529e243be7638c57263809d71944f0be90cf10d2744af3f897245c69403",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Spider.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "9236c58ad9de661eb5be5646406120ca4de1dedf276daae2ebccd17d49e4fe18",
+    "material": "Surge/T_S_Crew",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 63288,
+    "triangles": 13696,
+    "ao": 135560
+  },
+  "spire": {
+    "name": [
+      "针塔狙击手",
+      "Needle sniper"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. Vertical slender flying periscope drone body rebuilt from an old maritime rangefinder, a single large circular ruby red lens in the middle facing straight forward, off-white armored side housings, elongated downward needle keel, angular amber sun visor, thin brass fittings, no rotor blades or limbs.",
+    "face_limit": 64000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-spire-516ca2c2/model.glb",
+    "raw_sha256": "6528f1b759be8abdc89a75c657c7efe38a61c6b7b3d266835b94e09d2f85e8b6",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Spire.fbx",
+    "fbx_sha256": "252d4e7be24d3fe452743f85bd8f580f71422c8e1f2106c5383409178094eb25",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Spire.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "8c07a608103cb6779327d4479812f326b11495715149d87988159931a2fed812",
+    "material": "Surge/T_S_Crew",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 63704,
+    "triangles": 12200,
+    "ao": 121320
+  },
+  "baler": {
+    "name": [
+      "压缩电视方捆",
+      "Baled TVs"
+    ],
+    "text": "Single isolated full 3D environmental prop for a grounded industrial salvage FPS in a sunbleached e-waste shipbreaking harbor. Bold graphic novel realism. Broad readable paint panels, heavy dark ink seams, beveled edges, a few patches of salt and chipped enamel, hand painted highlights, deep graphite shadows. Plausible engineering and weight. No lettering, no people, no floor, no base display, no surroundings. A single tightly compressed mostly cubic shipping bale made of shattered beige vintage PC towers, cracked CRT monitors, old green circuit boards, densely tangled copper cable coils. Thick black steel binding straps wrap the whole cube. Clearly readable several glass screens at the front. Scuffed sharp corners. No pedestal.",
+    "face_limit": 64000,
+    "brief": "Dock07Run/SourceArt/Quay/Plan.md",
+    "source": "Dock07Run/SourceArt/Quay/tripo-out/quay-baler-aec3f0a0/model.glb",
+    "raw_sha256": "1b3e8dee5ff9f63662ea4cfd7ca24e425be2ff95f4b75a69123f3e112af771e3",
+    "mesh": "Dock07Run/SourceArt/Quay/SM_Q_Baler.fbx",
+    "fbx_sha256": "2c9e229e79b7c13de6425f5e46e06646c723065d6a5102d0fc55b4bd10279675",
+    "ue": "Dock07Run/Content/Dock07/Quay/SM_Q_Baler.uasset",
+    "ue_pack": "UE-02-World.zip",
+    "engine_sha256": "84a044e743c7f76805345a80c1e027993f84e80c5d047badb39da3aaa7e306ba",
+    "material": "Quay/T_Q_Haul",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-12-Harbour-Textures.zip",
+    "original": 60084,
+    "triangles": 25198,
+    "ao": 381600
+  },
+  "claw": {
+    "name": [
+      "龙门吊抓斗",
+      "Gantry claw"
+    ],
+    "text": "Single isolated full 3D environmental prop for a grounded industrial salvage FPS in a sunbleached e-waste shipbreaking harbor. Bold graphic novel realism. Broad readable paint panels, heavy dark ink seams, beveled edges, a few patches of salt and chipped enamel, hand painted highlights, deep graphite shadows. Plausible engineering and weight. No lettering, no people, no floor, no base display, no surroundings. A single huge suspended mechanical orange-peel scrap grappling claw in worn safety ochre and black diagonal hazard stripes. Just the grapple attachment with a chunky swivel eye on top, four thick articulated open pointed jaws below, chunky hydraulic cylinders, black cables curved around the hub. No crane, no ground, no chain.",
+    "face_limit": 64000,
+    "brief": "Dock07Run/SourceArt/Quay/Plan.md",
+    "source": "Dock07Run/SourceArt/Quay/tripo-out/quay-claw-798f0798/model.glb",
+    "raw_sha256": "8b9886e88d9a174c3c9712d173eb1df87316268d18b6942119958386cf14db46",
+    "mesh": "Dock07Run/SourceArt/Quay/SM_Q_Claw.fbx",
+    "fbx_sha256": "c8c7cc1b03b84704c1ac266bdd79a05440fed5106bb6a66e84e5441a81f495f7",
+    "ue": "Dock07Run/Content/Dock07/Quay/SM_Q_Claw.uasset",
+    "ue_pack": "UE-02-World.zip",
+    "engine_sha256": "45fd3f265a2d52c7ba6d0dcce07d9609972587b907944181172e057e21f55370",
+    "material": "Quay/T_Q_Haul",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-12-Harbour-Textures.zip",
+    "original": 63636,
+    "triangles": 13226,
+    "ao": 208928
+  },
+  "fork": {
+    "name": [
+      "电缆叉车",
+      "Cable forklift"
+    ],
+    "text": "Single isolated full 3D environmental prop for a grounded industrial salvage FPS in a sunbleached e-waste shipbreaking harbor. Bold graphic novel realism. Broad readable paint panels, heavy dark ink seams, beveled edges, a few patches of salt and chipped enamel, hand painted highlights, deep graphite shadows. Plausible engineering and weight. No lettering, no people, no floor, no base display, no surroundings. One chunky derelict ochre yellow dockyard forklift with four wide graphite rubber tires, dark open roll cage, seat, big counterweight, a vertical black lifting mast with two lowered short forward forks holding one large circular spool of thick teal copper cable. Weathered, old, practical. Side profile is key.",
+    "face_limit": 64000,
+    "brief": "Dock07Run/SourceArt/Quay/Plan.md",
+    "source": "Dock07Run/SourceArt/Quay/tripo-out/quay-fork-076851e5/model.glb",
+    "raw_sha256": "d20f57e5b089e1e5b3eba89cae00729e307f14106bf0223d403ec808df95699d",
+    "mesh": "Dock07Run/SourceArt/Quay/SM_Q_Fork.fbx",
+    "fbx_sha256": "a3b8c7d8d4eb6ca311654c46c0367cc0da7c4c321cd96338c267689738e48cb0",
+    "ue": "Dock07Run/Content/Dock07/Quay/SM_Q_Fork.uasset",
+    "ue_pack": "UE-02-World.zip",
+    "engine_sha256": "5eed61d0541b017096736ddef1c2be665185132ca232cbdc33c3b51811d7dde1",
+    "material": "Quay/T_Q_Haul",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-12-Harbour-Textures.zip",
+    "original": 59658,
+    "triangles": 19288,
+    "ao": 303424
+  },
+  "shredder": {
+    "name": [
+      "双辊破碎机",
+      "Twin-roll shredder"
+    ],
+    "text": "Single isolated full 3D environmental prop for a grounded industrial salvage FPS in a sunbleached e-waste shipbreaking harbor. Bold graphic novel realism. Broad readable paint panels, heavy dark ink seams, beveled edges, a few patches of salt and chipped enamel, hand painted highlights, deep graphite shadows. Plausible engineering and weight. No lettering, no people, no floor, no base display, no surroundings. Wide brutal jaw-shaped CRT recycling crusher. Large rectangular flared oxide-red hopper with rows of interlocking rusty toothed metal rollers inside, armored yellow safety stripes, three huge exposed hex bolts and a low ivory heavy industrial geared gearbox. Waist-high discharge chute, short four legs. Strong silhouette.",
+    "face_limit": 64000,
+    "brief": "Dock07Run/SourceArt/Quay/Plan.md",
+    "source": "Dock07Run/SourceArt/Quay/tripo-out/quay-shredder-a7d2b85b/model.glb",
+    "raw_sha256": "7792c514e4d004f52ce65da199cfa5aa2e6aa158c8db379e1f9bffbd9808ef10",
+    "mesh": "Dock07Run/SourceArt/Quay/SM_Q_Shredder.fbx",
+    "fbx_sha256": "77fb7f81a5f485c00d9b2f2e70511fb7242eb6d05d0f191e56dc135af799da1d",
+    "ue": "Dock07Run/Content/Dock07/Quay/SM_Q_Shredder.uasset",
+    "ue_pack": "UE-02-World.zip",
+    "engine_sha256": "67ddf7bdb2d31949134f3036a339dca347be90136565cb3c36fb967531594ac1",
+    "material": "Quay/T_Q_Haul",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-12-Harbour-Textures.zip",
+    "original": 62354,
+    "triangles": 14566,
+    "ao": 229728
+  },
+  "medic": {
+    "name": [
+      "双罐治疗机",
+      "Twin-tank medic"
+    ],
+    "text": "A single isolated game asset, original hovering field repair drone body made from a recycled industrial defibrillator and a pair of large vertical oxygen tanks. Mature graphic novel industrial sci-fi for a salt corroded electronics drydock. Front facing compact heavy symmetrical teal rescue casing, two tall ribbed mint-green pressure cylinders flanking one ivory rectangular first aid box, a large mint plus emblem on front, an amber inspection lamp at the front centre, black rubber hoses loop between the tanks, dark graphite underslung vent and scratched orange safety latches. Bold simple silhouette, thick bevels, black ink seams, broad chipped enamel, hand painted metal panels, worn steel. Body only with side sockets, no rotors, no arms, no wheels, no legs, no stand, no ground, no human, no letters.",
+    "face_limit": 58000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Medic_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-medic-18fa878e/model.glb",
+    "raw_sha256": "397f734eee09eca2d684fb466a00c7e23eeb49d5b551f096ae2e38d181e12cd5",
+    "mesh": "Dock07Run/SourceArt/Rescue/SM_T_Medic.fbx",
+    "fbx_sha256": "63a9af1b73c573199cae9879c1d7f831b007ae9ae0838075e9386ede02781647",
+    "ue": "Dock07Run/Content/Dock07/Rescue/SM_T_Medic.uasset",
+    "ue_pack": "UE-02-World.zip",
+    "engine_sha256": "839c2f1d025641cdc6cbbc81620f4baf7fe8e2359605fb0442ec5d4b2cf0e6b1",
+    "material": "Rescue/T_S_Medic",
+    "map_size": [
+      2048,
+      2048
+    ],
+    "bc_pack": "UE-12-Harbour-Textures.zip",
+    "original": 53088,
+    "triangles": 15498,
+    "ao": 370896
+  },
+  "choke": {
+    "name": [
+      "双室分流阀",
+      "Twin diverter"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. A black and rust orange double cylinder manifold with two stacked heavy steel compression chambers and an exposed brass valve lever. Long axis horizontal, compact industrial precision blast diverter with blackened vents and angular armor plates. Mechanical component only, no handle, no gun stock.",
+    "face_limit": 52000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-choke-cbe4a7bc/model.glb",
+    "raw_sha256": "9370fd0b9702d8c69fe837e4e49aa508bbc0f42fa6026048e808b30778a0f4e9",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Choke.fbx",
+    "fbx_sha256": "ddce551138f562fa4580a28a7921f922830aa6e3f9aa595908e6e5732b968a78",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Choke.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "314fb1fb02228c4f2ac93e5f29eeddde4a5b3cbdad727dc7b82193c3a93d3550",
+    "material": "Surge/T_S_Mods",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 51016,
+    "triangles": 10332,
+    "ao": 102840
+  },
+  "inductor": {
+    "name": [
+      "陶瓷感应器",
+      "Ceramic inductor"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. An elongated horizontal electromagnetic coil assembly made from stacked glazed cracked ivory ceramic insulator rings around a bright cyan conductor, tight windings of orange copper wire and heavy black steel clamps with exposed terminal studs. A compact external component only.",
+    "face_limit": 52000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-inductor-8ea0d6e0/model.glb",
+    "raw_sha256": "6b75a5f5b3be98e7439a0d691bcc0b406ded6bc49e10e7581de4b09610534d2e",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Inductor.fbx",
+    "fbx_sha256": "b52fc9bfabfbd00e749d994e07f176dfa9438e6fd4ec2fa66d265697ede31c0d",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Inductor.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "d6cb184e5416b5584e7e5220e45cb4f4af8043f4491d096b2967ff4220c78bb6",
+    "material": "Surge/T_S_Mods",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 51668,
+    "triangles": 10788,
+    "ao": 107360
+  },
+  "radiator": {
+    "name": [
+      "蓄热散热器",
+      "Heat exchanger"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. An industrial kiln heat exchanger assembly with four offset scorched steel cooling fins, a heavy dark red pressure vessel with black bands, armored slots revealing cherry red hot coils, a brass pressure relief valve and a short white ceramic coupling. Compact horizontal mechanical component only.",
+    "face_limit": 52000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-radiator-5e27fc8a/model.glb",
+    "raw_sha256": "6703e5ffc64a47fc2a41dd617087d5ce447bb453fabc81e446b50c696739b1b8",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Radiator.fbx",
+    "fbx_sha256": "9b919ad2c3a22dd990a2feb5db1c12f977c363a5ab9b451ba027286c34efade5",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Radiator.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "4aa7d83e3ec9e79caaa138befad7af58e53ff940aa0dc7d094211d41099157d4",
+    "material": "Surge/T_S_Mods",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 50634,
+    "triangles": 11682,
+    "ao": 116260
+  },
+  "survey": {
+    "name": [
+      "测距目镜",
+      "Rangefinder"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. An elongated rugged telescopic optical rangefinder module viewed from the side. Long black horizontal tube with a thick teal blue chipped clamp around the large ruby front lens, a smaller rear ocular, micrometer dials, rubber adjustment ridges, an ivory instrument readout on the side. Detached optical attachment only.",
+    "face_limit": 52000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-survey-9f3fe26f/model.glb",
+    "raw_sha256": "b532ca5b8a7c715845e73e16e8c1c227804e83361d25764ff9e34ccdbb08d81a",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Survey.fbx",
+    "fbx_sha256": "f9af20cdfa363ab842542561b89a0941edcc2ef528c6fbeb4d2b3a89ffbd9c38",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Survey.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "8953376c872410bdae2fefd2ae6bbe52c3682c8659bc3b1fab4c89ce436e1c6d",
+    "material": "Surge/T_S_Mods",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 51496,
+    "triangles": 8116,
+    "ao": 80840
+  },
+  "pistol": {
+    "name": [
+      "铆钉 P8 枪身",
+      "P8 frame"
+    ],
+    "text": "An original stylized FPS video game prop, single heavy industrial salvage pistol, built from a compact shipyard nail driver. Side profile facing left, horizontal flat top receiver, one broad square muzzle to the left, a dark sloping wrapped pistol grip and square trigger guard below the rear. Thick battered orange enamel sliding upper with chunky ivory side cheeks, brushed graphite lower steel and dark rubber grip, triangular diagonal safety paint, three small turquoise indicator slots, two big steel retaining screws. Strong angular bevels, distinct layered panels, precise black ink seams and chipped paint, oxidized bolts, gritty mature hand painted graphic novel aesthetic. Maintain an unmistakable short L-shaped handgun silhouette. Clean unobstructed flat top rail for separate iron sights. Complete isolated prop, no scope, no hands, no extra objects or lettering.",
+    "face_limit": 52000,
+    "brief": "Dock07Run/SourceArt/Tripo/Plan04.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-pistol-9ba9ae02/model.glb",
+    "raw_sha256": "b7df7fc279bcbcab355fb491474f0ef447b3f99aa576a1161e25df8839f06ff4",
+    "mesh": "Dock07Run/SourceArt/Breakers/SM_B_Pistol_Frame.fbx",
+    "fbx_sha256": "9cb1825ff41ffb9669e617bc8ccbbdaeec3974f9ba61a5d45b350f842dec337e",
+    "ue": "Dock07Run/Content/Dock07/Breakers/SM_B_Pistol_Frame.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "912d1b48e8cff09b7629a7796f88f00efbb7060bab18cfd85325b91774f9f21d",
+    "material": "Breakers/T_B_Pistol",
+    "map_size": [
+      2048,
+      2048
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 50634,
+    "triangles": 13198,
+    "ao": 315216
+  },
+  "rocket": {
+    "name": [
+      "破港 R4 外筒",
+      "R4 tube"
+    ],
+    "text": "Original stylized video game shoulder fired single tube rocket launcher casing, salvaged from a maritime rescue line thrower, strong long cylindrical silhouette. Side view, one broad hollow flared black barrel mouth facing left with a deep steel rim, thick armored engine tube, rear orange vent ring and shoulder pad on right. Chunky faded safety yellow cladding, battered ivory protective hoops, one dark vertical handle under middle, distressed black diagonal hazard paint, rust scratches, two narrow cyan coolant lights, big rivets, black ink panel seams, chipped layered enamel. Mature gritty graphic novel drydock salvage weapon with bold hard-surface planes. Flat short top rail, clear empty space above for separate optic. Complete isolated handheld game prop only, no scope, no projectiles, no human, no lettering, no stand.",
+    "face_limit": 68000,
+    "brief": "Dock07Run/SourceArt/Tripo/Plan04.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-rocket-c4f86232/model.glb",
+    "raw_sha256": "083f1c7cac6af7dd004206ebdf83e79c38231d56264883e77738483e162c009a",
+    "mesh": "Dock07Run/SourceArt/Breakers/SM_B_Rocket_Frame.fbx",
+    "fbx_sha256": "c7a319f642b853fc5755a941dafaccee586fcd872cced2063accff507674ec8e",
+    "ue": "Dock07Run/Content/Dock07/Breakers/SM_B_Rocket_Frame.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "e8c40ad2fab32ae575d136b5a4997701703329132e0ca373f8314fb5a05e605b",
+    "material": "Breakers/T_B_Rocket",
+    "map_size": [
+      2048,
+      2048
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 66552,
+    "triangles": 15200,
+    "ao": 364032
+  },
+  "bell": {
+    "name": [
+      "潮池过滤钟",
+      "Filter bell"
+    ],
+    "text": "Single isolated full 3D environmental prop for a grounded industrial salvage FPS in a sunbleached e-waste shipbreaking harbor. Bold graphic novel realism. Broad readable paint panels, heavy dark ink seams, beveled edges, a few patches of salt and chipped enamel, hand painted highlights, deep graphite shadows. Plausible engineering and weight. No lettering, no people, no floor, no base display, no surroundings. A heavy vertical sea-green enamel cylindrical seawater filtration tank on squat legs. Ivory porthole ring with large bolts, recessed round luminous turquoise glass window, orange elbow intake pipe and a thick brass release wheel at top. Industrial filtration rig with a distinctive bell-shaped cap, broad silhouette.",
+    "face_limit": 64000,
+    "brief": "Dock07Run/SourceArt/Quay/Plan.md",
+    "source": "Dock07Run/SourceArt/Quay/tripo-out/quay-bell-282617d6/model.glb",
+    "raw_sha256": "587bde2f10411fcee6876bc2300b93d06a1b0c503ba6c6eb85c847e2fa6d0fbd",
+    "mesh": "Dock07Run/SourceArt/Quay/SM_Q_Bell.fbx",
+    "fbx_sha256": "05bedc92286a3549f8580d392c3643587b51540c5a227224207a291408e6bd6b",
+    "ue": "Dock07Run/Content/Dock07/Quay/SM_Q_Bell.uasset",
+    "ue_pack": "UE-02-World.zip",
+    "engine_sha256": "792105a49a4f4857fc255035fd204e2ad50fc7421c2631891e415a9610383e8f",
+    "material": "Quay/T_Q_Sea",
+    "map_size": [
+      4096,
+      2048
+    ],
+    "bc_pack": "UE-12-Harbour-Textures.zip",
+    "original": 63504,
+    "triangles": 9352,
+    "ao": 149056
+  },
+  "skiff": {
+    "name": [
+      "搁浅拖船",
+      "Beached tug"
+    ],
+    "text": "Single isolated full 3D environmental prop for a grounded industrial salvage FPS in a sunbleached e-waste shipbreaking harbor. Bold graphic novel realism. Broad readable paint panels, heavy dark ink seams, beveled edges, a few patches of salt and chipped enamel, hand painted highlights, deep graphite shadows. Plausible engineering and weight. No lettering, no people, no floor, no base display, no surroundings. A small but very stocky ocean salvage tugboat. Whole hull. Faded turquoise lower steel hull, tar-black waterline, hanging rubber tire fenders around the flared bow, compact weathered ivory wheelhouse with orange roof, single tall red chimney with a white stripe, dark windows and radar antenna. No water.",
+    "face_limit": 64000,
+    "brief": "Dock07Run/SourceArt/Quay/Plan.md",
+    "source": "Dock07Run/SourceArt/Quay/tripo-out/quay-skiff-45d53135/model.glb",
+    "raw_sha256": "cfa450d4cf7041a674c3e7a36d40e615dfc1e8e8c7440fc444e0b1bc9932d10d",
+    "mesh": "Dock07Run/SourceArt/Quay/SM_Q_Skiff.fbx",
+    "fbx_sha256": "bdd5e2335224195bb5ef4049ba0e4d92c1a4c9cd5aff99ba37ee83132532bc6e",
+    "ue": "Dock07Run/Content/Dock07/Quay/SM_Q_Skiff.uasset",
+    "ue_pack": "UE-02-World.zip",
+    "engine_sha256": "e1b236dd99d3642062fb7c360ea5c9cdf1fdf2845d38c82d574230e79ccad598",
+    "material": "Quay/T_Q_Sea",
+    "map_size": [
+      4096,
+      2048
+    ],
+    "bc_pack": "UE-12-Harbour-Textures.zip",
+    "original": 62282,
+    "triangles": 19692,
+    "ao": 304960
+  },
+  "carapace": {
+    "name": [
+      "电子垃圾背壳",
+      "E-waste shell"
+    ],
+    "text": "A single isolated game asset, an original upcycled industrial object from an abandoned electronics drydock. Mature graphic novel hard surface style, heavy bevels, black ink seams, broad contrasting paint panels, chipped cream enamel, graphite steel and oxide orange, localized salt weathering, no pedestal, no backdrop, no letters, no human, physically plausible. A single imposing spiral hermit crab shell made entirely from interlocked wrecked ocean buoys, corroded shipping containers, satellite radio consoles, damaged ribbed cooling ducts and heavy cables. Side profile nautilus spiral is the dominant shape, square armor scales around rim. Massive battered industrial exoshell only, hollow opening at bottom. No animal, legs, claws or eyes.",
+    "face_limit": 124000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Plan.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-carapace-ea3fad8e/model.glb",
+    "raw_sha256": "1e925c1c4ce3e4c645ca396eafdfa09d71aa461567dcb6062b80a97b4224b4e6",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Carapace.fbx",
+    "fbx_sha256": "a98ca3cc1179a6abcd45aced9d8cb62a571016274b1a05fe1b4c8b530693ec40",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Carapace.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "855a3c2c15f8ae5522fc0b398d5820ba44385c03f08f2f078458e23372175c54",
+    "material": "Surge/T_S_Wreck",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 122234,
+    "triangles": 30750,
+    "ao": 306380
+  },
+  "crusher": {
+    "name": [
+      "液压重钳",
+      "Hydraulic pincer"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. A single isolated massive hermit crab pincer, fully visible. One open fist-shaped red crustacean claw with serrated opposing bites and asymmetrical chipped ivory teeth, retrofitted with a battered dark yellow heavy industrial hydraulic breaker, black pistons and thick braided pressure hoses. Wrist pivot on right, powerful curved pincers pointing left with open space between two tips, side view. Only the claw, no crab or arm.",
+    "face_limit": 80000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-crusher-cf6c6f80/model.glb",
+    "raw_sha256": "78fc9fe24726ad9fa53adc5125a0ae3ab575ad3e988a392b5dbf77e84ff83173",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Crusher.fbx",
+    "fbx_sha256": "e1f64a44648f76f85a11b671c79ee565c9f93dd8f4601e05fd0a5ab916e5e340",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Crusher.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "2e182187cd25406aeebcd4a703a27a29bb984bf05af1b000583285a855ff6ca8",
+    "material": "Surge/T_S_Wreck",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 79890,
+    "triangles": 17800,
+    "ao": 177600
+  },
+  "k7": {
+    "name": [
+      "K7 回收泵",
+      "K7 pump"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. A rectangular pressure pump assembly that sits on the side of an industrial vacuum recycler. Squat horizontal yellow chromate metal case with reinforced chamfered corners, round ivory analog dial in a brass bezel, curved thick black rubber hose arches from top to rear, three turquoise battery windows. A separate component only, no barrel or handle.",
+    "face_limit": 52000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-k7-b7ef3b47/model.glb",
+    "raw_sha256": "37c3a543744950aef0ca25cc2a5ad5c036bf6e154ee1d1a3e793f2068e247ed2",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_K7.fbx",
+    "fbx_sha256": "d4d0a1cc8b69a58d98ccee3e7dc19091905d9b5f1e5a2a6cdf7d346515fab58d",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_K7.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "09f65b1f8372616b07b801e8e678fd007c7ef2573bc0309e5ee0932c3d6da60d",
+    "material": "Surge/T_S_Wreck",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 46956,
+    "triangles": 10778,
+    "ao": 107060
+  },
+  "leviathan": {
+    "name": [
+      "寄居蟹本体",
+      "Hermit crab"
+    ],
+    "text": "One isolated original industrial game model from a corroded electronics recycling harbor, mature graphic novel hard surface aesthetic, heavy black recesses, crisp layered chipped painted steel panels, warm cream enamel, faded safety yellow, selectively exposed gunmetal, restrained rust at seams. No words, hands, people, stand, scene or floating parts. A colossal living hermit crab body seen from low front three-quarter view. Weathered vermilion shell plates and speckled pale orange crustacean legs. Wide menacing natural mouthparts, two small reflective amber eyes on raised stalks, three huge pairs of muscular crab walking legs in a spread stance. Scarred barnacles, abandoned electronics, black rubber cable bundles, brass diving machinery bolted around the body, stocky legs armored on top. Exclude both large front pincers and the big spiral back shell, these will be fitted as separate parts. Grounded realistic anatomy.",
+    "face_limit": 144000,
+    "brief": "Archive/Dock07/06_Jam/Tripo_H35_Second.md",
+    "source": "Dock07Run/SourceArt/Tripo/tripo-out/dock07-leviathan-fa2e9b2b/model.glb",
+    "raw_sha256": "e2c8395fea807f394b6eeef9746094fc683a665275a7c491f675be281597c43c",
+    "mesh": "Dock07Run/SourceArt/Surge/SM_T_Leviathan.fbx",
+    "fbx_sha256": "af7fe0464be3a54d87d65bad605166dbbdf55cfede6a3fae5c95f95d718429f0",
+    "ue": "Dock07Run/Content/Dock07/Surge/SM_T_Leviathan.uasset",
+    "ue_pack": "UE-03-Surge.zip",
+    "engine_sha256": "3d8061975ebd1975c07cc5439cb765e30dca3fde597822048dc2c65f8f8654e5",
+    "material": "Surge/T_S_Wreck",
+    "map_size": [
+      4096,
+      4096
+    ],
+    "bc_pack": "UE-10-Surge-Textures.zip",
+    "original": 143798,
+    "triangles": 35700,
+    "ao": 355120
+  }
+}

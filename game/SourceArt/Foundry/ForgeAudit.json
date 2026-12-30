@@ -1,0 +1,614 @@
+{
+  "parts": 28,
+  "triangles": 275926,
+  "routed": 19,
+  "branch_crossings": 0,
+  "rig": {
+    "Surge/T_S_Rig_BC.png": "f908298579ed8917106fa93fc6c8093d1bfb60e0d65236bc35c94ed8850119e9",
+    "Surge/T_S_Rig_ORM.png": "f613e772857fe096936df7bc8613bb39c7ac63c39a36561b42ccfe94f3dbba88",
+    "Surge/T_S_Rig_NRM.png": "82ddfcb7b904c97605788883ddd9647910655c7cd6b51f6a1bc3f5ffa675918e"
+  },
+  "frames": [
+    {
+      "model": "Pistol",
+      "texels": 2615412,
+      "shared": 11460,
+      "conflict": 408,
+      "gutter": 941395,
+      "coverage": {
+        "printed": 4646,
+        "gripped": 382879,
+        "grooved": 12949,
+        "colored": 1306794
+      },
+      "occlusion": "c89d3246bd1b7f233d5089ded921f26544a222ce448ae7b432aae7eb57478468",
+      "lamps": "50c9b66afb142e5a483b9dbc800e16f3e633f2a19bc923045aaa1f876d31ba36",
+      "lit": 4704,
+      "source": {
+        "T_B_Pistol_BC.png": "f77758d8419ef1975d564ba6b414651e3e6a43b589bb8079325f63ee36fcbecd",
+        "T_B_Pistol_ORM.png": "82539bdfedc9c85567075a893f99afc3d676e00b89226ba1e2fc1b20ac564ecf",
+        "T_B_Pistol_NRM.png": "89bd0be53edb75c0d5b4888dc1f5ee30f70ec58a2d9a7602d2febd2898a5eb78"
+      },
+      "result": {
+        "T_B_Pistol_BC.png": "6e1ffd5b131fa75b6a54a6f99b1ff4e40816cb5c92d1807fb21de73e4f4ff53f",
+        "T_B_Pistol_ORM.png": "9ee4940240222c2bfbb9c6fb202d7dda5868e5fc230099ada2a22edf8ed361fd",
+        "T_B_Pistol_NRM.png": "c8196a61517739112d209874e7644c7645b3bb3caca883034a9ef35fc24b9a79"
+      }
+    },
+    {
+      "model": "Rocket",
+      "texels": 2826161,
+      "shared": 8044,
+      "conflict": 1607,
+      "gutter": 648390,
+      "coverage": {
+        "printed": 13419,
+        "gripped": 52960,
+        "grooved": 77638,
+        "colored": 1037401
+      },
+      "occlusion": "49d2b239bad283a2daf0b2a2e01fd475da2011596d6bbc5e3ae34d75c8765598",
+      "lamps": "9caa699772240fafa5e6ea615f392efc0efe2200d7d9b65c71d6502f19a25444",
+      "lit": 7754,
+      "source": {
+        "T_B_Rocket_BC.png": "7d8c4eb0d4ad000a911a35d632d8a223a5df1d234396a1999fabad45a64fa7a5",
+        "T_B_Rocket_ORM.png": "ae8fcf27319f7375f70067f69d098515fe26c2e98b3529d1e3fbc9441ae38b06",
+        "T_B_Rocket_NRM.png": "22bf5c7779e84618aff96f2a834da41f0ad9a3c8ddfb369698cd0ea8b08d61f8"
+      },
+      "result": {
+        "T_B_Rocket_BC.png": "f9a1687010ef9b6b57d252484678aa68d8cebf1254c37c1618a2dc14f32c9940",
+        "T_B_Rocket_ORM.png": "38bd1799b854591e46fac7b544da4256eab4683aea41f7a44c74468c51fbbfa4",
+        "T_B_Rocket_NRM.png": "04875b3378632bfb8084f2f2a0e2f865661caccc1006e540b309c13ca952dd24"
+      }
+    }
+  ],
+  "maps": {
+    "T_V_Forge_BC.png": {
+      "width": 4096,
+      "height": 2048,
+      "channels": 3,
+      "sha256": "599174d5cf7f8f4201c8668465b1baf72bd9ab6003c9ba520d865558474d1b31"
+    },
+    "T_V_Forge_ORM.png": {
+      "width": 4096,
+      "height": 2048,
+      "channels": 3,
+      "sha256": "6a0558944b7a3a753e32dc523999c3fa1c8a363c60e981e7eb196b20deaaeb83",
+      "mean_roughness": 0.55852,
+      "mean_metallic": 0.34264
+    },
+    "T_V_Forge_NRM.png": {
+      "width": 4096,
+      "height": 2048,
+      "channels": 3,
+      "sha256": "ca924fe89c5d21d794c06df9053b6c618dcffee5e45b8d1b26387ea38c3d5a95",
+      "max_length_error": 0.00597,
+      "negative_z": 0
+    },
+    "T_B_Pistol_BC.png": {
+      "width": 2048,
+      "height": 2048,
+      "channels": 3,
+      "sha256": "6e1ffd5b131fa75b6a54a6f99b1ff4e40816cb5c92d1807fb21de73e4f4ff53f"
+    },
+    "T_B_Pistol_ORM.png": {
+      "width": 2048,
+      "height": 2048,
+      "channels": 4,
+      "sha256": "9ee4940240222c2bfbb9c6fb202d7dda5868e5fc230099ada2a22edf8ed361fd",
+      "mean_roughness": 0.47506,
+      "mean_metallic": 0.38994,
+      "occlusion_or_lamp_changed_pixels": 0
+    },
+    "T_B_Pistol_NRM.png": {
+      "width": 2048,
+      "height": 2048,
+      "channels": 3,
+      "sha256": "c8196a61517739112d209874e7644c7645b3bb3caca883034a9ef35fc24b9a79",
+      "max_length_error": 0.00659,
+      "negative_z": 0
+    },
+    "T_B_Rocket_BC.png": {
+      "width": 2048,
+      "height": 2048,
+      "channels": 3,
+      "sha256": "f9a1687010ef9b6b57d252484678aa68d8cebf1254c37c1618a2dc14f32c9940"
+    },
+    "T_B_Rocket_ORM.png": {
+      "width": 2048,
+      "height": 2048,
+      "channels": 4,
+      "sha256": "38bd1799b854591e46fac7b544da4256eab4683aea41f7a44c74468c51fbbfa4",
+      "mean_roughness": 0.52459,
+      "mean_metallic": 0.32557,
+      "occlusion_or_lamp_changed_pixels": 0
+    },
+    "T_B_Rocket_NRM.png": {
+      "width": 2048,
+      "height": 2048,
+      "channels": 3,
+      "sha256": "04875b3378632bfb8084f2f2a0e2f865661caccc1006e540b309c13ca952dd24",
+      "max_length_error": 0.00645,
+      "negative_z": 0
+    }
+  },
+  "uv": {
+    "Carbine_Frame": {
+      "file": "SM_S_Carbine_Frame.fbx",
+      "sha256": "f6ea985adc18551ea7b52e0afe5839c7c11853b26154fabb6b6dd67b762112f9",
+      "triangles": 25292,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ],
+      "labels": 252,
+      "special": 0,
+      "branch_crossings": 0
+    },
+    "Carbine_Mag": {
+      "file": "SM_S_Carbine_Mag.fbx",
+      "sha256": "249e95e1ee2eb24f34a22b0017df367d5f62f781c1a023b80dba3fa3fcf6543c",
+      "triangles": 624,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.935669
+        ]
+      ],
+      "labels": 24,
+      "special": 548,
+      "branch_crossings": 0
+    },
+    "Carbine_Hand": {
+      "file": "SM_S_Carbine_Hand.fbx",
+      "sha256": "e6cd7d2ca245248ce51458494ff782e3fec85a3b6298222b160252d199d57a21",
+      "triangles": 6324,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ]
+    },
+    "Carbine_Sight": {
+      "file": "SM_B_AimK7.fbx",
+      "sha256": "309e2d0086a36bebc79b685958f36bae75a09a505b2c1bd21463239174ba70ed",
+      "triangles": 5520,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.99707,
+          0.990479
+        ]
+      ],
+      "labels": 182,
+      "special": 2922,
+      "branch_crossings": 0
+    },
+    "Scatter_Frame": {
+      "file": "SM_S_Scatter_Frame.fbx",
+      "sha256": "cdd276d2d5d597d3f6ee57115bab90f6ebff7c04561380358564170088df07c3",
+      "triangles": 24800,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ],
+      "labels": 264,
+      "special": 0,
+      "branch_crossings": 0
+    },
+    "Scatter_Mag": {
+      "file": "SM_S_Scatter_Mag.fbx",
+      "sha256": "166b4734b3e9ad084dd28a593e59e3b6d3c572890d0d5e327eccc8a3d797ad8e",
+      "triangles": 4860,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.810669
+        ]
+      ],
+      "labels": 24,
+      "special": 4084,
+      "branch_crossings": 0
+    },
+    "Scatter_Hand": {
+      "file": "SM_S_Scatter_Hand.fbx",
+      "sha256": "671bf0d009e03bbf94768070e7497372326d291aef02961d41f7e112bbb68ed6",
+      "triangles": 6324,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ]
+    },
+    "Scatter_Sight": {
+      "file": "SM_B_Aim12.fbx",
+      "sha256": "226ed16ca8d3c3bea7ca153dfe516133983c80ceefe2473d9cd613eacdf167e6",
+      "triangles": 2920,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.997042,
+          0.990479
+        ]
+      ],
+      "labels": 122,
+      "special": 986,
+      "branch_crossings": 0
+    },
+    "Marksman_Frame": {
+      "file": "SM_S_Marksman_Frame.fbx",
+      "sha256": "0bb029cce679bb0baf09a940d64ea98adda8ed0de8eb96e919993b2d510741a0",
+      "triangles": 24304,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ],
+      "labels": 244,
+      "special": 0,
+      "branch_crossings": 0
+    },
+    "Marksman_Mag": {
+      "file": "SM_S_Marksman_Mag.fbx",
+      "sha256": "5386c91fa21ce4d97e12707bb21a259359af6b66255380331c5af4e048b1da30",
+      "triangles": 1000,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.810669
+        ]
+      ],
+      "labels": 24,
+      "special": 888,
+      "branch_crossings": 0
+    },
+    "Marksman_Hand": {
+      "file": "SM_S_Marksman_Hand.fbx",
+      "sha256": "5f10f87d2297a81b6aa1e0e70407591ed322fd24e5925ef2e9efe97591317d44",
+      "triangles": 6324,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ]
+    },
+    "Marksman_Sight": {
+      "file": "SM_B_AimM42.fbx",
+      "sha256": "d3e73add69259dce50d05fcbb3aabc3f689968a83fae41661a1f4bdda18954ea",
+      "triangles": 16036,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.996883,
+          0.990479
+        ]
+      ],
+      "labels": 122,
+      "special": 9614,
+      "branch_crossings": 0
+    },
+    "Tesla_Frame": {
+      "file": "SM_S_Tesla_Frame.fbx",
+      "sha256": "924ddc3951857ca137fb1d9e104f4cd71b16c6e6f99e7637d11d8e32b1eaa97d",
+      "triangles": 30576,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.994995
+        ]
+      ],
+      "labels": 3720,
+      "special": 0,
+      "branch_crossings": 0
+    },
+    "Tesla_Mag": {
+      "file": "SM_S_Tesla_Mag.fbx",
+      "sha256": "50e2041b6751d312e923138886067466ecf9ae120e16596c5109b413d053ffcf",
+      "triangles": 3652,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.994995
+        ]
+      ],
+      "labels": 240,
+      "special": 2384,
+      "branch_crossings": 0
+    },
+    "Tesla_Hand": {
+      "file": "SM_S_Tesla_Hand.fbx",
+      "sha256": "86349ccdba0748d457b93dc36d3ba7e21db07282a2a377a67cd7d9fe572462c2",
+      "triangles": 6324,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ]
+    },
+    "Tesla_Sight": {
+      "file": "SM_B_AimT9.fbx",
+      "sha256": "84e812bb9b22d02d9a0700f4e761afb57c1f72543a5623d1c6dd46f86afd9bd7",
+      "triangles": 7492,
+      "range": [
+        [
+          0.001953,
+          0.00293
+        ],
+        [
+          0.996751,
+          0.990479
+        ]
+      ],
+      "labels": 578,
+      "special": 1838,
+      "branch_crossings": 0
+    },
+    "Kiln_Frame": {
+      "file": "SM_S_Kiln_Frame.fbx",
+      "sha256": "88aa51f42f43731f23fa8fd1e03bd082257b3a9cf560eadcdcd27cb61d094d5d",
+      "triangles": 32556,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ],
+      "labels": 2636,
+      "special": 0,
+      "branch_crossings": 0
+    },
+    "Kiln_Mag": {
+      "file": "SM_S_Kiln_Mag.fbx",
+      "sha256": "cc92b227bf6ad827bcd7ec5c424847a23caedcde1229538224147652341d021e",
+      "triangles": 3096,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.996338,
+          0.994995
+        ]
+      ],
+      "labels": 168,
+      "special": 1956,
+      "branch_crossings": 0
+    },
+    "Kiln_Hand": {
+      "file": "SM_S_Kiln_Hand.fbx",
+      "sha256": "d0b9f29d7b5660a4b2afcdd2b6cc6cf8ddf360c6eb99ae34d41ba4ed424fae35",
+      "triangles": 6324,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ]
+    },
+    "Kiln_Sight": {
+      "file": "SM_B_AimF6.fbx",
+      "sha256": "44cafb9a8e974717db71d64b7b955c8fe1060e0a4387ed842ef449857d3e7dca",
+      "triangles": 3436,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.996669,
+          0.990479
+        ]
+      ],
+      "labels": 246,
+      "special": 1006,
+      "branch_crossings": 0
+    },
+    "Pistol_Frame": {
+      "file": "SM_B_Pistol_Frame.fbx",
+      "sha256": "9cb1825ff41ffb9669e617bc8ccbbdaeec3974f9ba61a5d45b350f842dec337e",
+      "triangles": 13198,
+      "range": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "Pistol_Mag": {
+      "file": "SM_B_Pistol_Mag.fbx",
+      "sha256": "762d70578dde94b1a6578a3403be837bc3c55f4e9fa9d762a65e2ada6da00d88",
+      "triangles": 1200,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.99005,
+          0.990479
+        ]
+      ],
+      "labels": 60,
+      "special": 500,
+      "branch_crossings": 0
+    },
+    "Pistol_Hand": {
+      "file": "SM_B_Pistol_Hand.fbx",
+      "sha256": "953555f1d486fff6b1aab12dca8b3fb7e1b221cf648c381db0b1689ef737033d",
+      "triangles": 6324,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ]
+    },
+    "Pistol_Sight": {
+      "file": "SM_B_AimP8.fbx",
+      "sha256": "0d00f084b33e2cc9fd0d3b9ba42b4179a68851d7796a59393815d841f068fe6d",
+      "triangles": 4364,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.996669,
+          0.990479
+        ]
+      ],
+      "labels": 304,
+      "special": 1672,
+      "branch_crossings": 0
+    },
+    "Rocket_Frame": {
+      "file": "SM_B_Rocket_Frame.fbx",
+      "sha256": "c7a319f642b853fc5755a941dafaccee586fcd872cced2063accff507674ec8e",
+      "triangles": 15200,
+      "range": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "Rocket_Mag": {
+      "file": "SM_B_Rocket_Mag.fbx",
+      "sha256": "fe3af98330db50d3655a82f3fee2034c1ad329168f57a983f8b5b03aa8abe60d",
+      "triangles": 2816,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.995916,
+          0.990479
+        ]
+      ],
+      "labels": 152,
+      "special": 1744,
+      "branch_crossings": 0
+    },
+    "Rocket_Hand": {
+      "file": "SM_B_Rocket_Hand.fbx",
+      "sha256": "747f712b5c5963ae618c77b5d3d5e14d5da07ceb7e5f1a0e67792d5b33f7ba94",
+      "triangles": 6324,
+      "range": [
+        [
+          0.001831,
+          0.001831
+        ],
+        [
+          0.998169,
+          0.998169
+        ]
+      ]
+    },
+    "Rocket_Sight": {
+      "file": "SM_B_AimR4.fbx",
+      "sha256": "4545a96276a38ea5f85f812708fe55ad4a8bd5e95949c631735881c652d6f4f8",
+      "triangles": 8716,
+      "range": [
+        [
+          0.00293,
+          0.00293
+        ],
+        [
+          0.99707,
+          1.060547
+        ]
+      ],
+      "labels": 444,
+      "special": 3412,
+      "branch_crossings": 0
+    }
+  }
+}

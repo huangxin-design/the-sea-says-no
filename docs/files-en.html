@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>File catalogue · The Sea Says No</title>
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="archive.css"><link rel="icon" href="stamp.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="bar"><header class="rail">
+<a class="brand" href="en.html"><img src="stamp.svg" alt="07" width="36" height="36">Back to Dock 07</a>
+<div class="rightnav"><a id="lang" class="mono" href="files.html">中文</a><a class="hub" href="https://github.com/huangxin-design/the-sea-says-no">GitHub ↗</a></div>
+</header></div>
+<main class="wrap">
+<section id="record">
+<div class="serial">D07　/　ARCHIVE　·　V0.6.0 R6.1</div>
+<h1>Production archive</h1>
+<p>To play, only the Windows ZIP is needed. For source assets try “Spider”, “Pistol” or “.blend”. The index also searches filenames inside archives.</p>
+<div id="summary"></div>
+</section>
+<section class="picker" aria-label="Filter files">
+<div class="finder"><input type="search" placeholder="Search files, models and textures…" aria-label="Search" id="query"><button type="button" id="clear">Clear ×</button></div>
+<div class="downloadtabs choice" id="types"></div>
+</section>
+<section class="listing">
+<div class="subtitle"><h2 id="sub"></h2><span id="match" class="mono" aria-live="polite"></span></div>
+<div id="note"></div>
+<div id="files"></div>
+</section>
+<section class="howto">
+<h2>Restoring the UE project</h2>
+<p>Use Unreal Engine 5.8.4 and the matching C++ toolchain. Extract UE-01 through UE-05 together into one empty folder for source, config, map and Content. Add all UE-06 to UE-14 files for the production assets and reviews.</p>
+<p>After cloning the repository, you can use Python 3.11+ from the repository root. The script checks SHA-256, stops on conflicting files and never launches the game.</p>
+<pre>python tools/fetch.py --set project --extract</pre>
+<p>Each ZIP can be extracted independently. Earlier captures and technical notes refer to their own builds.</p>
+<div class="refs"><a href="catalog/SHA256SUMS.txt" download>SHA-256 ↘</a><a href="catalog/members.json" download>File index ↘</a><a href="https://github.com/huangxin-design/the-sea-says-no/releases">GitHub Releases ↗</a></div>
+</section></main>
+<footer><div class="wrap"><span>© 2026　huangxin-design</span><a href="https://github.com/huangxin-design/the-sea-says-no/blob/main/CREDITS.md">Credits and rights ↗</a><a href="#record">Back to top ↑</a></div></footer>
+<script type="module" src="files.js"></script>
+</body></html>

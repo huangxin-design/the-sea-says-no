@@ -1,0 +1,65 @@
+{
+  "basis": {
+    "hardened": [],
+    "uv16": 5,
+    "uv32": 0,
+    "min_axis": 0.9999997615814209,
+    "corners": 39594
+  },
+  "name": "SM_B_Pistol_Frame",
+  "group": "Pistol",
+  "cell": 0,
+  "source": "dock07-pistol-9ba9ae02",
+  "original": 50634,
+  "reduced": 13198,
+  "triangles_saved_pct": 73.93,
+  "rays": 315216,
+  "radius": 0.02338,
+  "boundary_before": 4607,
+  "boundary_after": 4607,
+  "uv_min": [
+    0.0,
+    0.0
+  ],
+  "uv_max": [
+    1.0,
+    1.0
+  ],
+  "dimensions": [
+    0.06371346116065979,
+    0.29600000381469727,
+    0.20229773223400116
+  ],
+  "center": [
+    -7.80448317527771e-05,
+    0.10400000214576721,
+    -0.1321488618850708
+  ],
+  "ao": [
+    0.13,
+    0.5404,
+    0.885,
+    1.0,
+    1.0
+  ],
+  "dist_percent": [
+    0.0,
+    0.10454,
+    0.17597,
+    0.33014
+  ],
+  "emissivePixels": 4704,
+  "meanRoughness": 0.4751,
+  "dimensionsPx": [
+    2048,
+    2048
+  ],
+  "sourcePx": [
+    4096,
+    4096
+  ],
+  "normal": "DirectX",
+  "id": "H35-Pistol",
+  "glb_sha256": "b7df7fc279bcbcab355fb491474f0ef447b3f99aa576a1161e25df8839f06ff4",
+  "fbx_sha256": "9cb1825ff41ffb9669e617bc8ccbbdaeec3974f9ba61a5d45b350f842dec337e"
+}
