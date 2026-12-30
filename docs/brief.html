@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101b24">
+<meta property="og:title" content="大海拒收 · 雷潮 ｜ 互动项目册">
+<meta property="og:image" content="https://huangxin-design.github.io/the-sea-says-no/img/title.jpg">
+<meta name="description" content="看一分钟实机，拆开寄居蟹背上的三座中继，试听七把枪，再追踪一个 Tripo 机体从初模到关卡的全过程。">
+<title>互动项目册 · 大海拒收 · 雷潮</title>
+<link rel="stylesheet" href="brief.css">
+<link rel="icon" href="stamp.svg">
+</head>
+<body>
+<main>
+<div class="screen">
+  <div id="canvas"><img id="sheet" width="2560" height="1440" alt="大海拒收 · 雷潮" draggable="false"><div id="areas"></div></div>
+</div>
+<section id="transcript" aria-label="本页文字"></section>
+</main>
+<footer aria-label="项目册导航">
+  <a id="lobby" href="index.html" title="返回完整展厅"><img src="stamp.svg" alt="07" width="34" height="34"><span>作品展厅</span></a>
+  <nav>
+   <button id="prev" title="上一页（←）" aria-label="上一页">←</button>
+   <button id="index" aria-haspopup="dialog" aria-label="打开目录"><b id="page">01</b><span> / 13</span>　目录</button>
+   <button id="next" title="下一页（→）" aria-label="下一页">→</button>
+  </nav>
+  <div class="choices">
+    <button id="key"></button>
+    <a href="Stormbreak-Project-CN.pdf" target="_blank" rel="noopener" id="pdf">PDF ↗</a>
+    <button id="full" title="全屏浏览（F）">全屏</button>
+  </div>
+</footer>
+<dialog id="toc" aria-labelledby="catalogue">
+ <div class="heading"><strong id="catalogue">退货窗口　 /　 章节目录</strong><button id="return">关闭 ×</button></div>
+ <div id="list"></div>
+</dialog>
+<dialog id="focus" aria-label="查看本页内容">
+ <div class="heading">
+   <button id="back">← 返回项目册</button>
+   <strong id="subject"></strong>
+   <a id="expand" target="_blank" rel="noopener">单独打开 ↗</a>
+ </div>
+ <div id="content"></div>
+</dialog>
+<div role="status" id="message" class="sr"></div>
+<noscript>互动浏览需要 JavaScript。<a href="Stormbreak-Project-CN.pdf">下载 PDF</a></noscript>
+<script src="brief/data.js"></script><script src="brief.js"></script>
+</body>
+</html>

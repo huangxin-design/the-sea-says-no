@@ -335,6 +335,7 @@ function route(){
  zone(dest==='port'&&zones[+id-1]?Number(id)-1:0)
  if(dest==='lab'&&list('[data-spec]').some(b=>b.dataset.spec===id))lab(id)
  if(dest==='process'&&model?.group)processSheet(id)
+ if(dest==='receipt')requestAnimationFrame(()=>scroll($('receipt')))
  if(dest==='watch'){reel();return}
  if(dest==='shot'&&frames[+id-1]){shot(+id-1);return}
  const el={model:'desk',process:'desk',gun:'guns',port:'map',lab:'making'}[dest]
@@ -343,3 +344,7 @@ function route(){
 route()
 begin.observe(stage)
 window.addEventListener('hashchange',()=>{if(location.hash.includes('/')||location.hash==='#watch')route()})
+
+if(window.self!==window.top)document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&!document.fullscreenElement)window.parent.postMessage('return-to-pages','*')
+})

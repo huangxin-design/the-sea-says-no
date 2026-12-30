@@ -16,6 +16,8 @@ Treasure City proudly sends zero electronics to landfill. Nobody mentions the se
 
 You work the returns desk. Carry two guns through six combat zones, disable the three relays on the crab’s back and shut down the outfall pump. Your last job is to get it back to sea alive.
 
+**[Open the interactive case study (13 pages, Chinese)](https://huangxin-design.github.io/the-sea-says-no/brief.html)**　Select the crab to take it apart, compare two passes on Gate 07, or listen to the arc and flame weapons.
+
 ## 01　From Gate 07 to the seawall
 
 <a href="https://huangxin-design.github.io/the-sea-says-no/en.html#watch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/photos/relay.jpg"><img src="media/dock-07.webp" width="100%" alt="Gameplay preview. Open the reel with in-game audio and Mandarin or English captions."></picture></a>

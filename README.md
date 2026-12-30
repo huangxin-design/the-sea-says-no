@@ -16,6 +16,8 @@
 
 你在海洋退运处上班。带两把枪穿过六个交战区，拆掉蟹背的三座中继，关停排污泵。最后一件工作，是让它活着回到海里。
 
+**[打开 13 页互动项目册](https://huangxin-design.github.io/the-sea-says-no/brief.html)**　点图拆开寄居蟹的背壳，拖动查看 07 号门的两轮材质，或对比电弧与喷火的声音。
+
 ## 01　从 07 号门打到海堤
 
 <a href="https://huangxin-design.github.io/the-sea-says-no/#watch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/photos/relay.jpg"><img src="media/dock-07.webp" width="100%" alt="实机预览，点开播放带现场声音和中英字幕的完整剪辑"></picture></a>

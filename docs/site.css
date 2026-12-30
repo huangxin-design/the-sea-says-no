@@ -439,3 +439,6 @@ nav .book{color:var(--teal)}
  .gun-data .meter{padding-inline:4%}
  .meter>div{max-width:100%}
 }
+
+.brief-open{display:inline-block;color:var(--acid);font-size:clamp(15px,1.22vw,20px);line-height:1.6;font-weight:750;padding:5px 0;border-bottom:2px solid currentColor;margin-top:17px}
+.brief-open:hover{color:var(--teal)}

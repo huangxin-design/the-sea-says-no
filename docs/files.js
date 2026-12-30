@@ -73,3 +73,7 @@ $('files').onclick=async e=>{
 window.onhashchange=display
 $('query').value=new URLSearchParams(location.search).get('q')||''
 display()
+
+if(window.self!==window.top)document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&!document.fullscreenElement)window.parent.postMessage('return-to-pages','*')
+})
