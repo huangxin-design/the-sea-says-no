@@ -16,7 +16,7 @@
 
 你在海洋退运处上班。带两把枪穿过六个交战区，拆掉蟹背的三座中继，关停排污泵。最后一件工作，是让它活着回到海里。
 
-**[打开 13 页互动项目册](https://huangxin-design.github.io/the-sea-says-no/brief.html)**　点图拆开寄居蟹的背壳，拖动查看 07 号门的两轮材质，或对比电弧与喷火的声音。
+**[打开 13 页互动项目册](https://huangxin-design.github.io/the-sea-says-no/brief.html)**　·　[手机分享图](https://huangxin-design.github.io/the-sea-says-no/Stormbreak-Card-CN.jpg)　点图拆开寄居蟹的背壳，拖动查看 07 号门的两轮材质，或对比电弧与喷火的声音。
 
 ## 01　从 07 号门打到海堤
 
@@ -32,13 +32,13 @@
 
 [**下载 1080p60 成片 · CC**](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Stormbreak-Gameplay-60s-CC.mp4)　·　[22 张无损帧](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Stormbreak-Frames-1080p-PNG.zip)　·　[逐帧出处与剪辑表](workshop/capture.md)　·　[制作纪实 · 1440p](https://huangxin-design.github.io/the-sea-says-no/files.html#film)
 
-**版本说明**　实机剪辑和截图取自 huangxin-design 录制的 v0.5.6。可玩的版本是 **v0.6.0 R6.1**。下方新版模型、装配图和布景图来自工程与 Blender 离线渲染。
+**版本说明**　实机剪辑和截图取自 huangxin-design 录制的 v0.5.6。当前试玩版为 **v0.6.0 R6.1**。下方新版模型、装配图和布景图来自工程与 Blender 离线渲染。
 
 ## 02　首领的外壳，玩家的目标
 
 [![Hermit crab · 18-node relay rig](media/relay-rig.jpg)](https://huangxin-design.github.io/the-sea-says-no/#model/carrier)
 
-这只首领有两套轮廓。下面是活着的蟹，上面是能开火的废港。重钳制造贴地浪，双盘撒下浮雷，狂暴时主炮横扫。脚边还有抢修、放电和冰冻三种幼蟹。打身体也有效，想尽快停火，瞄准亮起的中继。
+寄居蟹背着半座废港。它想回海里，背上的设备却还在开火。重钳制造贴地浪，双盘撒下浮雷，狂暴时主炮横扫。脚边还有抢修、放电和冰冻三种幼蟹。命中身体也能造成伤害。想让炮火早点停下来，就瞄准亮起的中继。
 
 [**拖动滑杆拆开 18 个节点 ↗**](https://huangxin-design.github.io/the-sea-says-no/#model/carrier)　·　[本体](https://huangxin-design.github.io/the-sea-says-no/#model/leviathan)　·　[电子背壳](https://huangxin-design.github.io/the-sea-says-no/#model/carapace)　·　[液压钳](https://huangxin-design.github.io/the-sea-says-no/#model/crusher)　·　[机械幼蟹](https://huangxin-design.github.io/the-sea-says-no/#model/brood)
 
@@ -63,7 +63,7 @@
 | Blender | 按设计尺寸匹配轴向和枢轴，保护边界减面，再回查原始网格烘焙遮蔽 | [RebakeTripo.py](game/SourceArt/Workbench/RebakeTripo.py) |
 | Unreal Engine | 导入 FBX 及底色、ORM 和法线，分开驱动可动部件 | [Rigging.cpp](game/Source/Dock07Run/Rigging.cpp) |
 
-**1,638,898 → 388,482** 个三角面，减少 **76.3%**。统计只覆盖这 25 件部件。
+**1,638,898 → 388,482** 个三角面，减少 **76.3%**。统计范围为 25 件 Tripo 初模及对应的游戏网格。
 
 [37 个交互模型图鉴](workshop/assets.md)　·　[减面与烘焙记录](workshop/surface.md)　·　[111 张透明 PNG](https://huangxin-design.github.io/the-sea-says-no/files.html#studio)　·　[原始模型和贴图](https://huangxin-design.github.io/the-sea-says-no/files.html#assets)
 
@@ -73,7 +73,7 @@
 
 碎屏场里，正前方的电视机先吸引你的视线。右边传来金属爪声，左上方的断翼鳐开始俯冲。你可以往高处退，也可以等它们钻进黄棚，松开瞄准，按 **E** 让破碎机反冲。
 
-R6.1 把 **22 台主力和 44 台侧翼** 放进六段相连的场地。每个区域分别限制接战数和同时起手的数量。海堤上的寄居蟹和它放出的幼蟹另计。
+R6.1 把 **22 台主力和 44 台侧翼** 放进六段相连的场地。每个区域都限制参战的敌人数量，也限制同时准备攻击的敌人数。海堤上的寄居蟹和它放出的幼蟹另计。
 
 [![Gate 07 · Prototype and baked paint](docs/gallery/gate-study.jpg)](docs/gallery/gate-study.jpg)
 
@@ -81,11 +81,11 @@ R6.1 把 **22 台主力和 44 台侧翼** 放进六段相连的场地。每个�
 
 [对照最初的美术参考](docs/gallery/reference.jpg)　·　[07 号门剖面](https://huangxin-design.github.io/the-sea-says-no/#model/port-4)　·　[66 个驻点](docs/img/route.jpg)　·　[逐区地图与广播](https://huangxin-design.github.io/the-sea-says-no/#map)
 
-## 05　带哪两把枪下一个船坞
+## 05　七把枪，你带哪两把？
 
 [![Seven weapons, feed systems and P8 slide assembly](media/weapons.jpg)](https://huangxin-design.github.io/the-sea-says-no/#guns)
 
-试试给铆钉 P8 留最后一发，按 **R** 换匣。再把它打空。第二次，滑套挂住，弹匣到位，最后多出一下清脆的闭锁声。换到 T9，斜着插入的是电芯。换到 F6，先关掉罐阀。
+给铆钉 P8 留最后一发，按 **R** 换匣。下一轮打空再换，滑套会停在后方。新弹匣到位时，多了一声清脆的闭锁声。换成 T9，得沿斜轨推入电芯。拿起 F6，又得先关阀，再换罐。
 
 [拆开 P8](https://huangxin-design.github.io/the-sea-says-no/#model/arm-p8)　·　[试听开火、换弹与命中](https://huangxin-design.github.io/the-sea-says-no/#gun/p8)　·　[各型号和路线](workshop/field.md)　·　[换弹动作](docs/img/reload.jpg)　·　[后坐轨迹](docs/img/handling.jpg)　·　[弹着效果](docs/img/muzzle.jpg)
 
@@ -109,6 +109,6 @@ R6.1 把 **22 台主力和 44 台侧翼** 放进六段相连的场地。每个�
 
 **[下载 Windows x64 试玩包 · 1.11 GB](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip)**　　[下载 UE 工程与原件](https://huangxin-design.github.io/the-sea-says-no/files.html)　　[还原步骤](workshop/restore.md)　　[Release ↗](https://github.com/huangxin-design/the-sea-says-no/releases/tag/v0.6.0-r6.1)
 
-试玩只需 Windows ZIP。完整解压后手动打开 `Dock07_Windows/Dock07Run.exe`。Git 树可直接浏览源码和展台，UE 地图及大体积资产在 Releases 分包提供。
+试玩只需 Windows ZIP。完整解压后手动打开 `Dock07_Windows/Dock07Run.exe`。仓库中可直接浏览源码和展示模型。UE 地图和大型资产在 Releases 分包下载。
 
 试玩、实机成片、UE 核心工程和原始模型已就绪。早期制作档案正在分批上传，下载目录会标出尚未开放的文件。

@@ -6,13 +6,13 @@
 
 [![R6.1 opening formation · offline Blender study](../docs/img/first-wing.jpg)](../docs/img/first-wing.jpg)
 
-这张图按工程坐标离线摆放。**R6.1** 的 22 台主力各有两台侧翼。场地能见到 66 个独立警戒机驻点。场内按区域限制接战量，同时起手指可以一起进入攻击预警的数量。
+这张图按工程坐标在 Blender 中还原。**R6.1** 为 22 台主力机各配了两台侧翼机，合计 66 个警戒驻点。下表的接战上限是区域内同时参战的敌机数，同时预警是其中最多有几台可以一起准备攻击。
 
 ## 港区路线　/　Port route
 
 [![Harbour sections](../media/coast.jpg)](https://huangxin-design.github.io/the-sea-says-no/#map)
 
-| 区域 | 驻点 | 接战上限 | 同时起手 | 转移或反制 | 场内广播 |
+| 区域 | 驻点 | 接战上限 | 同时预警 | 转移或反制 | 场内广播 |
 | --- | ---: | ---: | ---: | --- | --- |
 | [01 碎屏场](https://huangxin-design.github.io/the-sea-says-no/#port/1) | 9 | 5 | 2 | 正面旧电视把你的视线钉在路中央。听右边的爪声，往左侧坡道退。等裂线蛛冲进来，按 E 让破碎机反冲，同时补弹。 | [▶ 旧电视已停播。里面的铅，还在往海里漏。](../docs/sound/glass.wav) |
 | [02 过滤潮池](https://huangxin-design.github.io/the-sea-says-no/#port/2) | 9 | 6 | 2 | 高架能绕开正面盾牌。沿着绿罐找到阀门，松开瞄准按 E，打断防护和治疗、补满护盾，还能开闸救出第一条鱼。 | [▶ 本港水质检测合格。取样地点，饮水机。](../docs/sound/sample.wav) |

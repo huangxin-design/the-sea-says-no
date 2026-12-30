@@ -300,7 +300,7 @@ function zone(i){
  const z=zones[i]
  select('[data-place]',el=>+el.dataset.place===i)
  $('zonepic').innerHTML=`<button class="proof" data-plate="${z.picture}"><img loading="lazy" src="${z.picture}.jpg" alt="${txt(z.name)}"><span>${number(i+1)}　 /　${txt(z.name)} ↗</span></button>`
- const rate=z.count?t(`驻点 ${z.count}　 /　 接战上限 ${z.cap}　 /　 同时起手 ${z.attack}`,`${z.count} SENTRIES　·　${z.cap} ACTIVE　·　${z.attack} WIND-UPS`):t('三座中继　 /　 三种幼蟹','3 RELAYS　·　3 CRAB DRONES')
+ const rate=z.count?t(`驻点 ${z.count}　 /　 接战上限 ${z.cap}　 /　 同时预警 ${z.attack}`,`${z.count} SENTRIES　·　${z.cap} ACTIVE　·　${z.attack} WIND-UPS`):t('三座中继　 /　 三种幼蟹','3 RELAYS　·　3 CRAB DRONES')
  $('zone').innerHTML=`<span class="tag">${rate}</span><h3>${txt(z.title)}</h3><p>${txt(z.text)}</p><div class="radio">${sound(z.cue,t('港务广播','Port radio'))}<p class="trans">“${txt(z.radio)}”</p></div><button class="under" data-to="${z.ex}">${t('立体查看','Inspect in 3D')} · ${txt(find(z.ex).name)} ↗</button>`
 }
 $('pins').innerHTML=zones.map((z,i)=>`<button class="pin mono" data-place="${i}" style="left:${z.x}%" aria-label="${txt(z.name)}">${number(i+1)}</button>`).join('')

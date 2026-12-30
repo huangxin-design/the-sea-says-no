@@ -16,7 +16,7 @@ Treasure City proudly sends zero electronics to landfill. Nobody mentions the se
 
 You work the returns desk. Carry two guns through six combat zones, disable the three relays on the crab’s back and shut down the outfall pump. Your last job is to get it back to sea alive.
 
-**[Open the interactive case study (13 pages, Chinese)](https://huangxin-design.github.io/the-sea-says-no/brief.html)**　Select the crab to take it apart, compare two passes on Gate 07, or listen to the arc and flame weapons.
+**[Open the interactive case study (13 pages, Chinese)](https://huangxin-design.github.io/the-sea-says-no/brief.html)**　·　[Mobile poster](https://huangxin-design.github.io/the-sea-says-no/Stormbreak-Card-CN.jpg)　Select the crab to take it apart, compare two passes on Gate 07, or listen to the arc and flame weapons.
 
 ## 01　From Gate 07 to the seawall
 
@@ -38,7 +38,7 @@ The preview above is silent. Play the 60-second cut with the sound on to hear th
 
 [![Hermit crab · 18-node relay rig](media/relay-rig.jpg)](https://huangxin-design.github.io/the-sea-says-no/en.html#model/carrier)
 
-There are two silhouettes to read here. The crab is alive. The scrapyard on its back can shoot. A heavy pincer sends low waves across the deck, twin dishes scatter mines and an enraged cannon sweeps high. Repair, shock and freeze drones nip at your heels. Body hits count. The lit relay is the fastest way to silence the rig.
+The crab wants to get back to sea. The scrapyard on its back is still shooting. A heavy pincer sends low waves across the deck, twin dishes scatter mines and an enraged cannon sweeps high. Repair, shock and freeze drones nip at your heels. Body hits count. The lit relay is the fastest way to silence the rig.
 
 [**Pull apart all 18 nodes ↗**](https://huangxin-design.github.io/the-sea-says-no/en.html#model/carrier)　·　[Body](https://huangxin-design.github.io/the-sea-says-no/en.html#model/leviathan)　·　[Shell](https://huangxin-design.github.io/the-sea-says-no/en.html#model/carapace)　·　[Pincer](https://huangxin-design.github.io/the-sea-says-no/en.html#model/crusher)　·　[Drone](https://huangxin-design.github.io/the-sea-says-no/en.html#model/brood)
 
