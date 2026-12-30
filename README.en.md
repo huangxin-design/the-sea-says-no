@@ -111,4 +111,4 @@ Recovered batteries and dismantled guns count individually. The first three batt
 
 For play, extract the entire Windows ZIP and start `Dock07_Windows/Dock07Run.exe` manually. Browse code and the exhibit here. The UE map and large assets are distributed in Releases.
 
-The game, reel, core Unreal project and source models are available. Historical material is uploading in batches. The catalogue marks pending items.
+All 55 release files, 19.30 GB in total, have been checked against GitHub’s byte counts and SHA-256 digests.
