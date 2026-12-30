@@ -1,6 +1,8 @@
 # 大海拒收 · 雷潮  /  The Sea Says No — Stormbreak
 
-![07 号电子废港的巨型寄居蟹和回收员](docs/img/title.jpg)
+[![大海拒收 · 雷潮｜观看 60 秒实机剪辑](docs/img/title.jpg)](docs/film/stormbreak.mp4)
+
+**[▶ 60 秒实机成片](docs/film/stormbreak.mp4)　｜　[实机截图](docs/photos)　｜　[关卡布置](docs/img/route.jpg)　｜　[武器拆解](docs/img/arsenal.jpg)　｜　[UE5 源码](game/Source/Dock07Run)**
 
 > “欢迎来到宝藏之城。这里的每一件垃圾，都曾是您的梦想。”
 
@@ -19,6 +21,20 @@
 实机帧来自作者录制的 v0.5.6。当前关卡的代码版本为 v0.6.0 R6.1。六个区域共 66 台警戒机，持枪上限两把，首领与幼蟹另计。
 
 [编队规则](game/Source/Dock07Run/Squad.h) · [枪械构成](game/Source/Dock07Run/Arsenal.h) · [动作与受击](game/Source/Dock07Run/HitResponse.cpp) · [烘焙脚本](game/SourceArt/Workbench) · [独立检查](game/Tests)
+
+## 六个作业区，三座中继
+
+![关卡开场与三机编队，离线场景摆放](docs/img/first-wing.jpg)
+
+当前版本的碎屏场。右方的裂线蛛逼你离开掩体，左上方的断翼鳐把酸液投向落点。上图采用关卡坐标和 Blender 离线布置。
+
+![从单机到侧翼，点击查看 66 个驻点](docs/img/route.jpg)
+
+## 七种武器只能带走两把
+
+![武器近景与换弹机构](docs/img/reload.jpg)
+
+[拆看机匣](docs/img/arsenal.jpg)　·　[后坐轨迹](docs/img/handling.jpg)　·　[开镜视野](docs/img/sights.jpg)　·　[不同元素的命中](docs/img/muzzle.jpg)　·　[受击反馈](docs/img/damage.jpg)
 
 ## 创作分工
 
