@@ -1,0 +1,191 @@
+[
+  {
+    "id": "carrier",
+    "nodes": 11,
+    "triangles": 116678,
+    "sources": [
+      "Surge/SM_T_Leviathan.fbx",
+      "Surge/SM_T_Carapace.fbx",
+      "Surge/SM_T_Crusher.fbx",
+      "Surge/SM_S_Cuff.fbx",
+      "Surge/SM_S_Carapace.fbx",
+      "Surge/SM_S_Dish.fbx",
+      "Surge/SM_S_Furnace.fbx"
+    ],
+    "angle": [
+      -27,
+      10
+    ],
+    "bytes": 9325288,
+    "sha256": "579c4ea79c318bf3aef30bf9696b3d9ad05156d3a418b6051ff51d449ac9d870"
+  },
+  {
+    "id": "arm-k7",
+    "nodes": 4,
+    "triangles": 42214,
+    "sources": [
+      "Surge/SM_S_Carbine_Frame.fbx",
+      "Surge/SM_T_K7.fbx",
+      "Surge/SM_S_Carbine_Mag.fbx",
+      "Breakers/SM_B_AimK7.fbx"
+    ],
+    "angle": [
+      -68,
+      12
+    ],
+    "bytes": 8903388,
+    "sha256": "70cee60cf0e0ff558c7c89aa4c6aa15b8abda6b3f4e5b2d15204df97b90a377f"
+  },
+  {
+    "id": "arm-12",
+    "nodes": 4,
+    "triangles": 42912,
+    "sources": [
+      "Surge/SM_S_Scatter_Frame.fbx",
+      "Surge/SM_T_Choke.fbx",
+      "Surge/SM_S_Scatter_Mag.fbx",
+      "Breakers/SM_B_Aim12.fbx"
+    ],
+    "angle": [
+      -68,
+      12
+    ],
+    "bytes": 9184628,
+    "sha256": "07353cb93ab017f01068a84de0ba69bf469cb8f104763a611fff5ed8c6c7c97a"
+  },
+  {
+    "id": "arm-m42",
+    "nodes": 4,
+    "triangles": 49456,
+    "sources": [
+      "Surge/SM_S_Marksman_Frame.fbx",
+      "Surge/SM_T_Survey.fbx",
+      "Surge/SM_S_Marksman_Mag.fbx",
+      "Breakers/SM_B_AimM42.fbx"
+    ],
+    "angle": [
+      -68,
+      12
+    ],
+    "bytes": 10545844,
+    "sha256": "9931c427cfa643c87e0f2d52a0b87a101e0a4c8d37e158b99e06ccd6be501d73"
+  },
+  {
+    "id": "arm-t9",
+    "nodes": 4,
+    "triangles": 52508,
+    "sources": [
+      "Surge/SM_S_Tesla_Frame.fbx",
+      "Surge/SM_T_Inductor.fbx",
+      "Surge/SM_S_Tesla_Mag.fbx",
+      "Breakers/SM_B_AimT9.fbx"
+    ],
+    "angle": [
+      -68,
+      12
+    ],
+    "bytes": 11036092,
+    "sha256": "740b17b8ce0d948cbc918f4554c6e3518584c826214f6bb5c296aeb8209c937c"
+  },
+  {
+    "id": "arm-f6",
+    "nodes": 4,
+    "triangles": 50770,
+    "sources": [
+      "Surge/SM_S_Kiln_Frame.fbx",
+      "Surge/SM_T_Radiator.fbx",
+      "Surge/SM_S_Kiln_Mag.fbx",
+      "Breakers/SM_B_AimF6.fbx"
+    ],
+    "angle": [
+      -68,
+      12
+    ],
+    "bytes": 10771736,
+    "sha256": "c3b437e3a3e98600f7ca408d990f4e4d28724d74cafe3320119301252cb29c8c"
+  },
+  {
+    "id": "arm-p8",
+    "nodes": 4,
+    "triangles": 20598,
+    "sources": [
+      "Foundry/SM_V_P8Base.fbx",
+      "Foundry/SM_V_P8Top.fbx",
+      "Breakers/SM_B_Pistol_Mag.fbx",
+      "Breakers/SM_B_AimP8.fbx"
+    ],
+    "angle": [
+      -68,
+      12
+    ],
+    "bytes": 5395592,
+    "sha256": "8cdd89ec2ed2eae41f0b347d6b2dc6e17971439a2d7637c2ef2eb249d356d07b"
+  },
+  {
+    "id": "arm-r4",
+    "nodes": 3,
+    "triangles": 26732,
+    "sources": [
+      "Breakers/SM_B_Rocket_Frame.fbx",
+      "Breakers/SM_B_Rocket_Mag.fbx",
+      "Breakers/SM_B_AimR4.fbx"
+    ],
+    "angle": [
+      -68,
+      12
+    ],
+    "bytes": 6500424,
+    "sha256": "f2c5d7a74e1631451dc0ce27e32f80106a34ecab8ce1320f748ea7a8d1f81e92"
+  },
+  {
+    "id": "port-1",
+    "nodes": 11,
+    "triangles": 270834,
+    "sources": [
+      "Quay/SM_Q_Breakers.fbx",
+      "Quay/SM_Q_Baler.fbx",
+      "Quay/SM_Q_Shredder.fbx"
+    ],
+    "angle": [
+      51,
+      28
+    ],
+    "bytes": 13786456,
+    "sha256": "e29f9b8b5c9c34bd5a4cfde745f583c6b26998f0ad1d498f66060c98989611ce"
+  },
+  {
+    "id": "port-2",
+    "nodes": 12,
+    "triangles": 262272,
+    "sources": [
+      "Quay/SM_Q_Intake.fbx",
+      "Quay/SM_Q_Baler.fbx",
+      "Quay/SM_Q_Bell.fbx",
+      "Quay/SM_Q_Skiff.fbx"
+    ],
+    "angle": [
+      55,
+      28
+    ],
+    "bytes": 16773832,
+    "sha256": "14d22f8effda46020eba59dbde903535fbe7f9e80cc79ecfaab5b834638be5d6"
+  },
+  {
+    "id": "port-3",
+    "nodes": 12,
+    "triangles": 285822,
+    "sources": [
+      "Quay/SM_Q_Gantry.fbx",
+      "Quay/SM_Q_Fork.fbx",
+      "Quay/SM_Q_Baler.fbx",
+      "Quay/SM_Q_Skiff.fbx",
+      "Quay/SM_Q_Claw.fbx"
+    ],
+    "angle": [
+      54,
+      28
+    ],
+    "bytes": 18583332,
+    "sha256": "b04f89e3bfa798311ab0e649b10f132a8668bfd8e0171b815c6b6ed5052de9d5"
+  }
+]
