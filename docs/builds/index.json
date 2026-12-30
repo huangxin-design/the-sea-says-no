@@ -1,23 +1,29 @@
 [
   {
     "id": "carrier",
-    "nodes": 11,
-    "triangles": 116678,
+    "nodes": 18,
+    "triangles": 149132,
     "sources": [
       "Surge/SM_T_Leviathan.fbx",
       "Surge/SM_T_Carapace.fbx",
+      "Fireline/SM_F_Rack_1.fbx",
+      "Fireline/SM_F_Rack_2.fbx",
+      "Fireline/SM_F_Rack_3.fbx",
+      "Fireline/SM_F_Eye_L.fbx",
+      "Surge/SM_S_Femur.fbx",
       "Surge/SM_T_Crusher.fbx",
       "Surge/SM_S_Cuff.fbx",
       "Surge/SM_S_Carapace.fbx",
       "Surge/SM_S_Dish.fbx",
-      "Surge/SM_S_Furnace.fbx"
+      "Surge/SM_S_Furnace.fbx",
+      "Fireline/SM_F_Eye_R.fbx"
     ],
     "angle": [
-      -27,
-      10
+      19,
+      12
     ],
-    "bytes": 9325288,
-    "sha256": "579c4ea79c318bf3aef30bf9696b3d9ad05156d3a418b6051ff51d449ac9d870"
+    "bytes": 19006492,
+    "sha256": "c7f5334979d1b682a3331705b6277b646c568d9477af2341b97389cb36360461"
   },
   {
     "id": "arm-k7",
@@ -115,8 +121,8 @@
       "Breakers/SM_B_AimP8.fbx"
     ],
     "angle": [
-      -68,
-      12
+      -70,
+      10
     ],
     "bytes": 5395592,
     "sha256": "8cdd89ec2ed2eae41f0b347d6b2dc6e17971439a2d7637c2ef2eb249d356d07b"
@@ -131,8 +137,8 @@
       "Breakers/SM_B_AimR4.fbx"
     ],
     "angle": [
-      -68,
-      12
+      -64,
+      15
     ],
     "bytes": 6500424,
     "sha256": "f2c5d7a74e1631451dc0ce27e32f80106a34ecab8ce1320f748ea7a8d1f81e92"
@@ -187,5 +193,19 @@
     ],
     "bytes": 18583332,
     "sha256": "b04f89e3bfa798311ab0e649b10f132a8668bfd8e0171b815c6b6ed5052de9d5"
+  },
+  {
+    "id": "port-4",
+    "nodes": 9,
+    "triangles": 83192,
+    "sources": [
+      "Print/SM_Run_Pier.fbx"
+    ],
+    "angle": [
+      26,
+      18
+    ],
+    "bytes": 18454756,
+    "sha256": "2ca7d08b088140eacf4c738ef07575b280298de1f2b249e439cf53361642727b"
   }
 ]
