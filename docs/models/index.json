@@ -1,0 +1,535 @@
+{
+  "assets": [
+    {
+      "id": "brood",
+      "title": "抢修蟹与放电蟹共用蟹甲",
+      "group": "Cable",
+      "cell": 2,
+      "fbx": "Surge/SM_T_Brood.fbx",
+      "material": "Surge/T_S_Cable",
+      "init": 55262,
+      "final": 12148,
+      "rays": 120160,
+      "dimensions": [
+        0.7685,
+        0.4859,
+        0.5589
+      ],
+      "bytes": 1608788,
+      "sha256": "848fb4ef64aee326219ef0afe332081aff5f50afecc1479488d9fd15358a707c",
+      "vertices": 14854,
+      "src_glb": "78ce576ab3267d13bdac8b30288106edc981373de20e8edb7fae654c16cd8c00",
+      "engine_sha256": "b43da7c8767304fc63bd852ac96b0cf5b5eba7290592440a3b7c96c362d118be"
+    },
+    {
+      "id": "mill",
+      "title": "绞线兽双卷盘主机",
+      "group": "Cable",
+      "cell": 0,
+      "fbx": "Surge/SM_T_Mill.fbx",
+      "material": "Surge/T_S_Cable",
+      "init": 61324,
+      "final": 15200,
+      "rays": 151120,
+      "dimensions": [
+        1.4168,
+        1.4216,
+        1.7685
+      ],
+      "bytes": 1608068,
+      "sha256": "d9036ea10c97db440533bc8b5ad5d373d443d7762f58194db110b6234982ae96",
+      "vertices": 16025,
+      "src_glb": "bfacad360758e42f7c62693e7e77f243f7101429d9b4b03772135af84538311f",
+      "engine_sha256": "e2ba2f2c3874f900b4bba9c52d35b3d26f8746cd03d77c6198f417580b95512a"
+    },
+    {
+      "id": "pump",
+      "title": "二层泄压弹射板泵组",
+      "group": "Cable",
+      "cell": 3,
+      "fbx": "Surge/SM_T_Pump.fbx",
+      "material": "Surge/T_S_Cable",
+      "init": 63136,
+      "final": 13026,
+      "rays": 128860,
+      "dimensions": [
+        0.7275,
+        1.1761,
+        0.9622
+      ],
+      "bytes": 1449744,
+      "sha256": "a9b47b28275c37fe77905ed84dff5676b98460be87ec3805306b9968e93390ba",
+      "vertices": 15283,
+      "src_glb": "2dc36c4fbb9d94e6352106b2637a62a3eeebefd3bf1ac862fc2dfdf7a04693f6",
+      "engine_sha256": "cbc14a65309566f8239faae8b6f0b62291a65b34e26619e550ec6cb16a317db2"
+    },
+    {
+      "id": "ray",
+      "title": "断翼鳐腐蚀翼身",
+      "group": "Cable",
+      "cell": 1,
+      "fbx": "Surge/SM_T_Ray.fbx",
+      "material": "Surge/T_S_Cable",
+      "init": 74882,
+      "final": 15500,
+      "rays": 154800,
+      "dimensions": [
+        1.5695,
+        0.5556,
+        1.3835
+      ],
+      "bytes": 1601124,
+      "sha256": "fc278d81e9a513c466f12af1f50245f1d739a1b873973e810d51916aad1ca418",
+      "vertices": 14102,
+      "src_glb": "b83d61e2410ffb1d3ddf2a7e74975144877be1ab92a6fb46eacbdee7b199fe60",
+      "engine_sha256": "693332813c86c365d2a0c559da0ad6d1adf2b9ce87554f2b121c312f02d98869"
+    },
+    {
+      "id": "guard",
+      "title": "盾牌手重装机体",
+      "group": "Crew",
+      "cell": 0,
+      "fbx": "Surge/SM_T_Guard.fbx",
+      "material": "Surge/T_S_Crew",
+      "init": 61464,
+      "final": 14948,
+      "rays": 146840,
+      "dimensions": [
+        1.4626,
+        1.4659,
+        1.3397
+      ],
+      "bytes": 1604216,
+      "sha256": "e33447f5eea66ca083be43160f291b5f7e59f50694eec791b2f81ace3d2c2a31",
+      "vertices": 18021,
+      "src_glb": "e831087b3c91768fdd2f08cdd918d2da460027a8616e7725f892d7467d08b234",
+      "engine_sha256": "afdb97e72c13d750aafa4c78780ded7ea054ac674c61d139afef4c8e3139f039"
+    },
+    {
+      "id": "scout",
+      "title": "入口 CRT 侦察机身",
+      "group": "Crew",
+      "cell": 3,
+      "fbx": "Surge/SM_T_Scout.fbx",
+      "material": "Surge/T_S_Crew",
+      "init": 56354,
+      "final": 10600,
+      "rays": 105760,
+      "dimensions": [
+        0.9345,
+        0.8149,
+        1.0358
+      ],
+      "bytes": 1278920,
+      "sha256": "dee920fb47a3ece07a9724d7abe1dacff77a938fc43d19bd37d0e6c2b6293853",
+      "vertices": 12445,
+      "src_glb": "147c2db654e54fe5a0e59346fc521f8299f52a214fa833e9e03f61bcd23f3147",
+      "engine_sha256": "77be7386e36b8f44a3d6669de494c9fb9158229669fca644167f27da3d29c4aa"
+    },
+    {
+      "id": "spider",
+      "title": "裂线蛛背壳和腹部机芯",
+      "group": "Crew",
+      "cell": 2,
+      "fbx": "Surge/SM_T_Spider.fbx",
+      "material": "Surge/T_S_Crew",
+      "init": 63288,
+      "final": 13696,
+      "rays": 135560,
+      "dimensions": [
+        0.8982,
+        0.5662,
+        1.0294
+      ],
+      "bytes": 1848152,
+      "sha256": "872942f5721f7fee5896138b3f886b303376fb78e71235436ab64fbd29ad99ba",
+      "vertices": 17157,
+      "src_glb": "4058e374e20cf374f32b6f4e48676feefd18b3fb2de54a4bb2f886b2b51b845a",
+      "engine_sha256": "17074529e243be7638c57263809d71944f0be90cf10d2744af3f897245c69403"
+    },
+    {
+      "id": "spire",
+      "title": "针塔狙击手光学机体",
+      "group": "Crew",
+      "cell": 1,
+      "fbx": "Surge/SM_T_Spire.fbx",
+      "material": "Surge/T_S_Crew",
+      "init": 63704,
+      "final": 12200,
+      "rays": 121320,
+      "dimensions": [
+        0.6374,
+        1.6306,
+        0.6838
+      ],
+      "bytes": 1420632,
+      "sha256": "afff83abd44d064b84e9bcc22c59a7db2c67741402850530d5a5dd19fe3d0f36",
+      "vertices": 12126,
+      "src_glb": "6528f1b759be8abdc89a75c657c7efe38a61c6b7b3d266835b94e09d2f85e8b6",
+      "engine_sha256": "252d4e7be24d3fe452743f85bd8f580f71422c8e1f2106c5383409178094eb25"
+    },
+    {
+      "id": "baler",
+      "title": "压缩电视方捆",
+      "group": "Haul",
+      "cell": 0,
+      "fbx": "Quay/SM_Q_Baler.fbx",
+      "material": "Quay/T_Q_Haul",
+      "init": 60084,
+      "final": 25198,
+      "rays": 381600,
+      "dimensions": [
+        1.7226,
+        1.5972,
+        1.7365
+      ],
+      "bytes": 2494032,
+      "sha256": "a717cf97b9df0315ca3fb2cf788a94e728838ead6d6ee7a11a95312af41e252c",
+      "vertices": 32161,
+      "src_glb": "1b3e8dee5ff9f63662ea4cfd7ca24e425be2ff95f4b75a69123f3e112af771e3",
+      "engine_sha256": "2c9e229e79b7c13de6425f5e46e06646c723065d6a5102d0fc55b4bd10279675"
+    },
+    {
+      "id": "claw",
+      "title": "龙门吊抓斗",
+      "group": "Haul",
+      "cell": 3,
+      "fbx": "Quay/SM_Q_Claw.fbx",
+      "material": "Quay/T_Q_Haul",
+      "init": 63636,
+      "final": 13226,
+      "rays": 208928,
+      "dimensions": [
+        2.6591,
+        4.1876,
+        2.6599
+      ],
+      "bytes": 1718176,
+      "sha256": "6a6185738be73a20bc821d18b0ffcf0f66def9b8318f013d2928b2d3d61c78f6",
+      "vertices": 15594,
+      "src_glb": "8b9886e88d9a174c3c9712d173eb1df87316268d18b6942119958386cf14db46",
+      "engine_sha256": "c8c7cc1b03b84704c1ac266bdd79a05440fed5106bb6a66e84e5441a81f495f7"
+    },
+    {
+      "id": "fork",
+      "title": "电缆搬运叉车",
+      "group": "Haul",
+      "cell": 1,
+      "fbx": "Quay/SM_Q_Fork.fbx",
+      "material": "Quay/T_Q_Haul",
+      "init": 59658,
+      "final": 19288,
+      "rays": 303424,
+      "dimensions": [
+        2.306,
+        3.264,
+        4.9478
+      ],
+      "bytes": 2147612,
+      "sha256": "3b61bf0e4cb5ad20ccbd8780cf876d0b9b402d82c88d6db01d75233b37bfa1c5",
+      "vertices": 23729,
+      "src_glb": "d20f57e5b089e1e5b3eba89cae00729e307f14106bf0223d403ec808df95699d",
+      "engine_sha256": "a3b8c7d8d4eb6ca311654c46c0367cc0da7c4c321cd96338c267689738e48cb0"
+    },
+    {
+      "id": "shredder",
+      "title": "碎屏场双辊破碎机",
+      "group": "Haul",
+      "cell": 2,
+      "fbx": "Quay/SM_Q_Shredder.fbx",
+      "material": "Quay/T_Q_Haul",
+      "init": 62354,
+      "final": 14566,
+      "rays": 229728,
+      "dimensions": [
+        5.3934,
+        3.6212,
+        2.8264
+      ],
+      "bytes": 1595972,
+      "sha256": "3b93bd23b8b8a3db8f15faf6ecf83c84644ebf78c4db4a285cc8da1357ced8eb",
+      "vertices": 17236,
+      "src_glb": "7792c514e4d004f52ce65da199cfa5aa2e6aa158c8db379e1f9bffbd9808ef10",
+      "engine_sha256": "77fb7f81a5f485c00d9b2f2e70511fb7242eb6d05d0f191e56dc135af799da1d"
+    },
+    {
+      "id": "medic",
+      "title": "治疗机双罐机体",
+      "group": "Medic",
+      "cell": 0,
+      "fbx": "Rescue/SM_T_Medic.fbx",
+      "material": "Rescue/T_S_Medic",
+      "init": 53088,
+      "final": 15498,
+      "rays": 370896,
+      "dimensions": [
+        1.1589,
+        1.19,
+        0.7323
+      ],
+      "bytes": 1789432,
+      "sha256": "02e11549b92cc3c4db370493a8bffc13a0cd8a5f6340540a02e3dad379655fe4",
+      "vertices": 18325,
+      "src_glb": "397f734eee09eca2d684fb466a00c7e23eeb49d5b551f096ae2e38d181e12cd5",
+      "engine_sha256": "63a9af1b73c573199cae9879c1d7f831b007ae9ae0838075e9386ede02781647"
+    },
+    {
+      "id": "choke",
+      "title": "破堤者双室分流阀",
+      "group": "Mods",
+      "cell": 0,
+      "fbx": "Surge/SM_T_Choke.fbx",
+      "material": "Surge/T_S_Mods",
+      "init": 51016,
+      "final": 10332,
+      "rays": 102840,
+      "dimensions": [
+        0.0639,
+        0.1132,
+        0.2324
+      ],
+      "bytes": 1457304,
+      "sha256": "e2e3719b4e251e099d99df195c5d262a21e13e1d3625d333fba6e658d5dbc0b5",
+      "vertices": 12489,
+      "src_glb": "9370fd0b9702d8c69fe837e4e49aa508bbc0f42fa6026048e808b30778a0f4e9",
+      "engine_sha256": "ddce551138f562fa4580a28a7921f922830aa6e3f9aa595908e6e5732b968a78"
+    },
+    {
+      "id": "inductor",
+      "title": "引雷栓陶瓷感应器",
+      "group": "Mods",
+      "cell": 2,
+      "fbx": "Surge/SM_T_Inductor.fbx",
+      "material": "Surge/T_S_Mods",
+      "init": 51668,
+      "final": 10788,
+      "rays": 107360,
+      "dimensions": [
+        0.0795,
+        0.0851,
+        0.244
+      ],
+      "bytes": 1636248,
+      "sha256": "6c0b412b222024d8aabd4ebb5b74b8c258e985f3961995cb66c4bdbbdf3303ba",
+      "vertices": 13233,
+      "src_glb": "6b75a5f5b3be98e7439a0d691bcc0b406ded6bc49e10e7581de4b09610534d2e",
+      "engine_sha256": "b52fc9bfabfbd00e749d994e07f176dfa9438e6fd4ec2fa66d265697ede31c0d"
+    },
+    {
+      "id": "radiator",
+      "title": "熔炉蓄热散热器",
+      "group": "Mods",
+      "cell": 3,
+      "fbx": "Surge/SM_T_Radiator.fbx",
+      "material": "Surge/T_S_Mods",
+      "init": 50634,
+      "final": 11682,
+      "rays": 116260,
+      "dimensions": [
+        0.1603,
+        0.0847,
+        0.0814
+      ],
+      "bytes": 1517420,
+      "sha256": "ebc96ea1a5584a9a3d019397b2cf9a9e4b29bcfcf3f065bb2ace4e76cf77d0cf",
+      "vertices": 13991,
+      "src_glb": "6703e5ffc64a47fc2a41dd617087d5ce447bb453fabc81e446b50c696739b1b8",
+      "engine_sha256": "9b919ad2c3a22dd990a2feb5db1c12f977c363a5ab9b451ba027286c34efade5"
+    },
+    {
+      "id": "survey",
+      "title": "远潮测距目镜",
+      "group": "Mods",
+      "cell": 1,
+      "fbx": "Surge/SM_T_Survey.fbx",
+      "material": "Surge/T_S_Mods",
+      "init": 51496,
+      "final": 8116,
+      "rays": 80840,
+      "dimensions": [
+        0.0687,
+        0.0703,
+        0.2432
+      ],
+      "bytes": 1255428,
+      "sha256": "3482828e4fef703c16b1da3ed9f3051cdc6e288016dbdb86f0fe1251545870bb",
+      "vertices": 9549,
+      "src_glb": "b532ca5b8a7c715845e73e16e8c1c227804e83361d25764ff9e34ccdbb08d81a",
+      "engine_sha256": "f9af20cdfa363ab842542561b89a0941edcc2ef528c6fbeb4d2b3a89ffbd9c38"
+    },
+    {
+      "id": "pistol",
+      "title": "铆钉 P8 半自动手枪",
+      "group": "Pistol",
+      "cell": 0,
+      "fbx": "Breakers/SM_B_Pistol_Frame.fbx",
+      "material": "Breakers/T_B_Pistol",
+      "init": 50634,
+      "final": 13198,
+      "rays": 315216,
+      "dimensions": [
+        0.0637,
+        0.2023,
+        0.296
+      ],
+      "bytes": 1781844,
+      "sha256": "7766290fc31c1f29901121def9d579d55f7300fb2e2ce5041a504313e61499a0",
+      "vertices": 13876,
+      "src_glb": "b7df7fc279bcbcab355fb491474f0ef447b3f99aa576a1161e25df8839f06ff4",
+      "engine_sha256": "9cb1825ff41ffb9669e617bc8ccbbdaeec3974f9ba61a5d45b350f842dec337e"
+    },
+    {
+      "id": "rocket",
+      "title": "破港 R4 火箭炮",
+      "group": "Rocket",
+      "cell": 0,
+      "fbx": "Breakers/SM_B_Rocket_Frame.fbx",
+      "material": "Breakers/T_B_Rocket",
+      "init": 66552,
+      "final": 15200,
+      "rays": 364032,
+      "dimensions": [
+        0.1866,
+        0.317,
+        0.6647
+      ],
+      "bytes": 1521424,
+      "sha256": "d32340f3ef78635f38a9aa3c9cbd2b576af289fa952b5f4e8f83b1a91b27a227",
+      "vertices": 13458,
+      "src_glb": "083f1c7cac6af7dd004206ebdf83e79c38231d56264883e77738483e162c009a",
+      "engine_sha256": "c7a319f642b853fc5755a941dafaccee586fcd872cced2063accff507674ec8e"
+    },
+    {
+      "id": "bell",
+      "title": "潮池过滤钟",
+      "group": "Sea",
+      "cell": 1,
+      "fbx": "Quay/SM_Q_Bell.fbx",
+      "material": "Quay/T_Q_Sea",
+      "init": 63504,
+      "final": 9352,
+      "rays": 149056,
+      "dimensions": [
+        2.7644,
+        3.6785,
+        2.7584
+      ],
+      "bytes": 956184,
+      "sha256": "8186ae78cd93f148af11a5efc704e08613fc66ba6e67ccb3f91747cf99b2d33b",
+      "vertices": 10574,
+      "src_glb": "587bde2f10411fcee6876bc2300b93d06a1b0c503ba6c6eb85c847e2fa6d0fbd",
+      "engine_sha256": "05bedc92286a3549f8580d392c3643587b51540c5a227224207a291408e6bd6b"
+    },
+    {
+      "id": "skiff",
+      "title": "搁浅拖船",
+      "group": "Sea",
+      "cell": 0,
+      "fbx": "Quay/SM_Q_Skiff.fbx",
+      "material": "Quay/T_Q_Sea",
+      "init": 62282,
+      "final": 19692,
+      "rays": 304960,
+      "dimensions": [
+        5.7834,
+        8.22,
+        14.2066
+      ],
+      "bytes": 2074668,
+      "sha256": "40d889da609e524f1ac979662b7928a4afacdc6f8e8836f74bd04d91097722c6",
+      "vertices": 24022,
+      "src_glb": "cfa450d4cf7041a674c3e7a36d40e615dfc1e8e8c7440fc444e0b1bc9932d10d",
+      "engine_sha256": "bdd5e2335224195bb5ef4049ba0e4d92c1a4c9cd5aff99ba37ee83132532bc6e"
+    },
+    {
+      "id": "carapace",
+      "title": "寄居蟹背部电子垃圾装甲",
+      "group": "Wreck",
+      "cell": 1,
+      "fbx": "Surge/SM_T_Carapace.fbx",
+      "material": "Surge/T_S_Wreck",
+      "init": 122234,
+      "final": 30750,
+      "rays": 306380,
+      "dimensions": [
+        7.2439,
+        7.5303,
+        7.8556
+      ],
+      "bytes": 2217056,
+      "sha256": "3c950676d9e40accb861b509d3cdbf06be4188b144668dbe20ba0d22b5c77952",
+      "vertices": 27673,
+      "src_glb": "1e925c1c4ce3e4c645ca396eafdfa09d71aa461567dcb6062b80a97b4224b4e6",
+      "engine_sha256": "a98ca3cc1179a6abcd45aced9d8cb62a571016274b1a05fe1b4c8b530693ec40"
+    },
+    {
+      "id": "crusher",
+      "title": "非对称重型液压钳",
+      "group": "Wreck",
+      "cell": 2,
+      "fbx": "Surge/SM_T_Crusher.fbx",
+      "material": "Surge/T_S_Wreck",
+      "init": 79890,
+      "final": 17800,
+      "rays": 177600,
+      "dimensions": [
+        2.4399,
+        4.0237,
+        4.8289
+      ],
+      "bytes": 1592320,
+      "sha256": "216051c5b525e27ea111a2a9e4cea7d0f019ea8f5640ef4375a26522f6736da6",
+      "vertices": 16414,
+      "src_glb": "78fc9fe24726ad9fa53adc5125a0ae3ab575ad3e988a392b5dbf77e84ff83173",
+      "engine_sha256": "e1f64a44648f76f85a11b671c79ee565c9f93dd8f4601e05fd0a5ab916e5e340"
+    },
+    {
+      "id": "k7",
+      "title": "K7 步枪回收泵",
+      "group": "Wreck",
+      "cell": 3,
+      "fbx": "Surge/SM_T_K7.fbx",
+      "material": "Surge/T_S_Wreck",
+      "init": 46956,
+      "final": 10778,
+      "rays": 107060,
+      "dimensions": [
+        0.0702,
+        0.111,
+        0.1395
+      ],
+      "bytes": 1340812,
+      "sha256": "e288b9caddb44beb4e96c04e86a5a1f0db3d6c9578dbad44b8648607c22fd237",
+      "vertices": 12640,
+      "src_glb": "37c3a543744950aef0ca25cc2a5ad5c036bf6e154ee1d1a3e793f2068e247ed2",
+      "engine_sha256": "d4d0a1cc8b69a58d98ccee3e7dc19091905d9b5f1e5a2a6cdf7d346515fab58d"
+    },
+    {
+      "id": "leviathan",
+      "title": "寄居蟹本体与足甲",
+      "group": "Wreck",
+      "cell": 0,
+      "fbx": "Surge/SM_T_Leviathan.fbx",
+      "material": "Surge/T_S_Wreck",
+      "init": 143798,
+      "final": 35700,
+      "rays": 355120,
+      "dimensions": [
+        11.7516,
+        5.3505,
+        5.6946
+      ],
+      "bytes": 2542492,
+      "sha256": "2a41025d2ccb9650ec9168ea72e804baae0a28761a1f352de50f97242649c70b",
+      "vertices": 32565,
+      "src_glb": "e2c8395fea807f394b6eeef9746094fc683a665275a7c491f675be281597c43c",
+      "engine_sha256": "af7fe0464be3a54d87d65bad605166dbbdf55cfede6a3fae5c95f95d718429f0"
+    }
+  ],
+  "totals": {
+    "init": 1638898,
+    "final": 388482,
+    "rays": 5045720,
+    "bytes": 42058068
+  }
+}
