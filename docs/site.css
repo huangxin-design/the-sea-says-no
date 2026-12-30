@@ -421,3 +421,21 @@ button.proof:hover img{filter:brightness(1.11)}
  .record p{font-size:14px}
  .stages img{height:clamp(120px,33vw,230px)}
 }
+
+.poster-options{display:flex;align-items:center;gap:23px}
+.poster-options .play-link{gap:7px;white-space:nowrap}
+.poster-options>a{min-height:33px;text-shadow:1px 1px 2px #101b24}
+nav .book{color:var(--teal)}
+@media(min-width:981px){nav .book{display:none}}
+@media(max-width:980px) and (min-width:721px){.teaser-book{display:none}}
+@media(max-width:720px){.poster-options{gap:12px;flex-wrap:wrap;justify-content:flex-end}}
+@media(max-width:440px){.poster-options{gap:0;flex-direction:column;align-items:start}.poster-options>a{min-height:29px}.teaser-book{font-size:13px}}
+
+@media(max-width:400px){
+ .zonebody,.gun-detail{grid-template-columns:minmax(0,1fr)}
+ #zone,#zonepic,#sounds,.player,.listen{min-width:0}
+ #zone,#sounds{overflow-wrap:anywhere}
+ .player{white-space:normal}
+ .gun-data .meter{padding-inline:4%}
+ .meter>div{max-width:100%}
+}

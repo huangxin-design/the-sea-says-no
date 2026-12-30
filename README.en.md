@@ -4,7 +4,7 @@
 
 # The Sea Says No · Stormbreak
 
-**[▶ Watch gameplay ](https://huangxin-design.github.io/the-sea-says-no/en.html#watch)　 /　 [ Windows build ↓ ](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip)　 /　 [ Explore in 3D ](https://huangxin-design.github.io/the-sea-says-no/en.html#model/carrier)　 /　 [ Source archive ](https://huangxin-design.github.io/the-sea-says-no/files-en.html)　 /　 [ 中文 ](README.md)**
+**[▶ Watch gameplay](https://huangxin-design.github.io/the-sea-says-no/en.html#watch)　 /　 [Project book (中文)](https://huangxin-design.github.io/the-sea-says-no/Stormbreak-Project-CN.pdf)　 /　 [Windows build ↓](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip)　 /　 [Explore in 3D](https://huangxin-design.github.io/the-sea-says-no/en.html#model/carrier)　 /　 [Archive](https://huangxin-design.github.io/the-sea-says-no/files-en.html)　 /　 [中文](README.md)**
 
 [huangxin-design](https://github.com/huangxin-design)　 ·　 Unreal Engine 5.8.4　 ·　 Tripo H3.5　 ·　 Blender　 ·　 An FPS about e-waste
 

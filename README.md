@@ -4,7 +4,7 @@
 
 # 大海拒收 · 雷潮
 
-**[▶ 60 秒实机 ](https://huangxin-design.github.io/the-sea-says-no/#watch)　 /　 [ Windows 试玩 ↓ ](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip)　 /　 [ 拆解 3D 模型 ](https://huangxin-design.github.io/the-sea-says-no/#model/carrier)　 /　 [ 制作档案 ](https://huangxin-design.github.io/the-sea-says-no/files.html)　 /　 [ English ](README.en.md)**
+**[▶ 60 秒实机](https://huangxin-design.github.io/the-sea-says-no/#watch)　 /　 [项目册 PDF](https://huangxin-design.github.io/the-sea-says-no/Stormbreak-Project-CN.pdf)　 /　 [Windows 试玩 ↓](https://github.com/huangxin-design/the-sea-says-no/releases/download/v0.6.0-r6.1/Dock07_Storm_v060_R6_1_Windows.zip)　 /　 [拆解 3D 模型](https://huangxin-design.github.io/the-sea-says-no/#model/carrier)　 /　 [制作档案](https://huangxin-design.github.io/the-sea-says-no/files.html)　 /　 [English](README.en.md)**
 
 [huangxin-design](https://github.com/huangxin-design)　 ·　 Unreal Engine 5.8.4　 ·　 Tripo H3.5　 ·　 Blender　 ·　 环保主题 FPS
 
@@ -49,7 +49,7 @@
 
 </details>
 
-## 03　先看泥模，再看蓝漆
+## 03　先看白模，再看蓝漆
 
 [![Shield guard · Clay, base colour, PBR and texture channels](media/guard-finish.jpg)](https://huangxin-design.github.io/the-sea-says-no/#lab/guard)
 
