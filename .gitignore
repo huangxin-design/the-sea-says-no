@@ -1,0 +1,12 @@
+**/Saved/
+**/Intermediate/
+**/DerivedDataCache/
+**/Binaries/
+**/__pycache__/
+*.pyc
+*.blend1
+*.env
+.vs/
+*.sln
+*.pdb
+.DS_Store
